@@ -199,8 +199,9 @@
       const cur = evaluate(on);
       el('circle', { cx: x(cur.removed), cy: y(cur.fpd), r: 7, fill: 'var(--accent)', stroke: 'var(--surface)', 'stroke-width': 2 }, svg);
       const lx = x(cur.removed), ly = y(cur.fpd);
-      const toLeft = lx > m.l + iw - 96;
-      text(svg, lx + (toLeft ? -14 : 14), ly + 4, 'Your policy', 'label', toLeft ? 'end' : 'start');
+      // near the right edge the frontier arrives from the upper left, so label below it
+      if (lx > m.l + iw - 96) text(svg, lx + 6, ly + 26, 'Your policy', 'label', 'end');
+      else text(svg, lx + 14, ly + 4, 'Your policy', 'label', 'start');
 
       // hover: nearest combination; click to apply it
       const hit = el('rect', { x: m.l - 8, y: m.t - 8, width: iw + 16, height: ih + 16, fill: 'transparent' }, svg);

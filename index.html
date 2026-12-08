@@ -509,12 +509,14 @@
             </p>
           </div>
 
-          <div class="panel frame" data-embed="demos/gael.html" data-embed-title="Gael interactive demo" data-embed-height="880">
+          <div class="panel frame frame-shot" data-embed="demos/gael.html" data-embed-title="Gael interactive demo" data-embed-height="880">
             <div class="frame-poster">
-              <div class="frame-poster-inner">
-                <img src="assets/img/projects/gael-logo.png" alt="" width="64" height="64" />
-                <p class="frame-poster-title">Gael desktop app</p>
-                <p class="frame-poster-sub">The full interface with a sample ledger of six ETFs across three brokers. Runs locally in your browser.</p>
+              <picture>
+                <source srcset="assets/img/projects/gael-preview.webp" type="image/webp" />
+                <img class="frame-shot-img" src="assets/img/projects/gael-preview.jpg" alt="Gael's dashboard: portfolio overview across three brokers with total value, unrealized P&amp;L, allocation by strategy, and two strategies flagged for action" width="1600" height="1000" loading="lazy" decoding="async" />
+              </picture>
+              <div class="frame-shot-bar">
+                <p>The full interface, running on a sample ledger of six ETFs across three brokers</p>
                 <button class="btn btn-primary embed-load" type="button">
                   <svg class="icon" aria-hidden="true"><use href="#i-play"/></svg>Run the demo
                 </button>
@@ -566,7 +568,7 @@
               </dl>
               <div class="chart" id="fee-chart" role="img" aria-label="Portfolio value over time with and without the advisory fee"></div>
             </div>
-            <p class="panel-note">Constant annual return, compounded yearly, with the fee charged on assets each year.<sup><a class="fn" href="#note-10" data-note="10">10</a></sup></p>
+            <p class="panel-note">Constant annual return, compounded yearly, with the fee charged on assets each year<sup><a class="fn" href="#note-10" data-note="10">10</a></sup></p>
           </div>
         </article>
 
@@ -598,7 +600,7 @@
             <div class="frame-poster">
               <div class="frame-poster-inner">
                 <p class="frame-poster-title">Sponsorship Explorer</p>
-                <p class="frame-poster-sub">Employer leaderboard with certification rate, real-new-position share, and H-1B to green card pipeline status.</p>
+                <p class="frame-poster-sub">Employer leaderboard with certification rate, real-new-position share, and H-1B to green card pipeline status</p>
                 <button class="btn btn-primary embed-load" type="button">
                   <svg class="icon" aria-hidden="true"><use href="#i-play"/></svg>Load it here
                 </button>
@@ -636,7 +638,7 @@
               <span class="clock-cap">concerts since 2012, 87 artists<sup><a class="fn" href="#note-12" data-note="12">12</a></sup></span>
             </figcaption>
             <div class="chart" id="concert-chart" role="img" aria-label="Concerts attended per year, 2012 to 2026. Peak of 19 in 2019."></div>
-            <p class="clock-foot">Most seen: Metallica and Molotov, four times each.</p>
+            <p class="clock-foot">Most seen: Metallica and Molotov, four times each</p>
           </figure>
 
           <figure class="clock-side reveal">
@@ -645,7 +647,7 @@
               <span class="clock-cap">hours streamed since 2013<sup><a class="fn" href="#note-13" data-note="13">13</a></sup></span>
             </figcaption>
             <ol class="bars" id="stream-list" aria-label="Most-streamed artists by hours"></ol>
-            <p class="clock-foot">Most-played track: Tom Sawyer by Rush, 134 listens.</p>
+            <p class="clock-foot">Most-played track: Tom Sawyer by Rush, 134 listens</p>
           </figure>
         </div>
 
@@ -658,7 +660,7 @@
             <div class="frame-poster">
               <div class="frame-poster-inner">
                 <p class="frame-poster-title">The band on Spotify</p>
-                <p class="frame-poster-sub">Spotify's player loads only when you ask for it.</p>
+                <p class="frame-poster-sub">Spotify's player loads only when you ask for it</p>
                 <button class="btn btn-primary embed-load" type="button">
                   <svg class="icon" aria-hidden="true"><use href="#i-play"/></svg>Load the playlist
                 </button>

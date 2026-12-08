@@ -190,7 +190,6 @@ a { color: inherit; text-decoration: none; }
 .btn-primary {
   background: var(--fg);
   color: var(--on-fg);
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.14);
 }
 .btn-primary:hover { background: color-mix(in srgb, var(--fg) 88%, var(--bg)); }
 .btn-ghost {
@@ -336,10 +335,9 @@ sup { line-height: 0; vertical-align: 0.5em; font-size: 0.62em; }
   right: var(--gutter);
   min-width: 220px;
   padding: 8px;
-  background: var(--surface);
-  border: 1px solid var(--line);
+  background: var(--raised);
+  border: 1px solid var(--line2);
   border-radius: var(--r-lg);
-  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.25);
   display: grid;
   gap: 2px;
 }
@@ -1052,9 +1050,7 @@ sup { line-height: 0; vertical-align: 0.5em; font-size: 0.62em; }
   display: grid;
   place-items: center;
   padding: 48px 24px;
-  background:
-    radial-gradient(circle at 1px 1px, var(--line2) 1px, transparent 1.2px) 0 0 / 16px 16px,
-    var(--surface);
+  background: var(--surface);
 }
 .frame-poster-inner {
   display: grid;
@@ -1070,6 +1066,34 @@ sup { line-height: 0; vertical-align: 0.5em; font-size: 0.62em; }
 .frame-poster-inner img { border-radius: 14px; }
 .frame-poster-title { font-family: var(--serif); font-size: 32px; line-height: 1.05; }
 .frame-poster-sub { font-size: 14px; color: var(--fg2); line-height: 1.55; margin-bottom: 8px; }
+.frame-shot .frame-poster {
+  display: block;
+  min-height: 0;
+  padding: 0;
+  background: #eef2f7;
+}
+.frame-shot-img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 8 / 5;
+  object-fit: cover;
+  object-position: top left;
+}
+.frame-shot-bar {
+  display: flex;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 16px 24px;
+  background: var(--surface);
+  border-top: 1px solid var(--line);
+  font-size: 14px;
+  color: var(--fg2);
+}
 .frame iframe {
   display: block;
   width: 100%;
@@ -1371,6 +1395,8 @@ sup { line-height: 0; vertical-align: 0.5em; font-size: 0.62em; }
   .panel > .panel-note { padding: 16px; }
   .frame-poster { min-height: 360px; padding: 32px 16px; }
   .frame-poster-inner { padding: 24px 20px; }
+  .frame-shot .frame-poster { min-height: 0; padding: 0; }
+  .frame-shot-bar { flex-direction: column; align-items: stretch; padding: 16px; }
 
   .bars li { grid-template-columns: 112px minmax(0, 1fr) 40px; }
   .clock-main .chart { height: 240px; }

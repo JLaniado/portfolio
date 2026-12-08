@@ -1,86 +1,742 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="ink">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>Jaime Laniado Cohen</title>
-  <meta name="description" content="Credit risk, FP&amp;A, and AI-native financial tools — career background, side projects, and hobbies." />
-  <link rel="stylesheet" href="assets/css/tokens.css" />
-  <link rel="stylesheet" href="assets/css/base.css" />
-  <link rel="stylesheet" href="assets/css/main.css" />
+  <meta name="description" content="Tepper MBA 2027 joining NVIDIA Data Center FP&amp;A. Five years building credit and forecasting models at Nubank, Klar, and Kontempo." />
+  <meta name="theme-color" content="#100F0D" />
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+  <link rel="canonical" href="https://jlaniado.github.io/portfolio/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Jaime Laniado Cohen" />
+  <meta property="og:description" content="Tepper MBA 2027 joining NVIDIA Data Center FP&amp;A. Five years building credit and forecasting models at Nubank, Klar, and Kontempo." />
+  <meta property="og:image" content="https://jlaniado.github.io/portfolio/assets/img/og.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="preload" href="assets/fonts/instrument-serif-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="assets/css/site.css" />
+  <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
-  <nav class="site-nav">
-    <div class="wrap">
-      <a href="index.html" class="mark">Jaime Laniado Cohen</a>
-      <ul>
-        <li><a class="nav-link" href="experience.html">Experience</a></li>
-        <li><a class="nav-link" href="projects.html">Projects</a></li>
-        <li><a class="nav-link" href="hobbies.html">Hobbies</a></li>
-        <li><a class="nav-link" href="contact.html">Contact</a></li>
-      </ul>
-    </div>
-  </nav>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-out" viewBox="0 0 24 24"><path d="M8 16 16 8M9 8h7v7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 8h16M4 16h16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3.5" y="5.5" width="17" height="13" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></symbol>
+  </svg>
 
-  <main>
-    <!-- ============ HERO ============ -->
-    <header class="hero wrap" id="top">
-      <span class="eyebrow">Credit Risk &middot; FP&amp;A &middot; AI Systems</span>
-      <h1>Jaime Laniado Cohen</h1>
-      <p class="positioning">
-        I build data and AI systems for lending decisions. Underwriting models running at scale.
-        A multi-agent workflow that cut review time from 25 minutes to 4.
-      </p>
-      <p class="sub-line">FP&amp;A MBA Intern at NVIDIA &middot; MBA Candidate, Tepper School of Business</p>
-      <div class="cta-row">
-        <a class="btn" href="resume/Jaime_Laniado_Cohen_Resume.pdf" download>Download resume</a>
-        <a class="link-quiet" href="https://www.linkedin.com/in/jaimelan/" target="_blank" rel="noopener">LinkedIn &nearr;</a>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav" id="nav">
+    <div class="nav-inner">
+      <a class="brand" href="#top" aria-label="Jaime Laniado Cohen, back to top">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        <span class="brand-name">Jaime Laniado Cohen</span>
+      </a>
+      <nav class="nav-links" aria-label="Sections">
+        <a href="#ch-2020" data-section="top">Ledger</a>
+        <a href="#record" data-section="record">Record</a>
+        <a href="#exhibits" data-section="exhibits">Exhibits</a>
+        <a href="#off-the-clock" data-section="off-the-clock">Off the clock</a>
+        <a href="#contact" data-section="contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="btn btn-quiet btn-sm" href="resume/Jaime_Laniado_Cohen_Resume.pdf" download>
+          <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>Résumé
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-sheet" aria-label="Open menu">
+          <svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg>
+        </button>
       </div>
-      <span class="scroll-cue">Scroll</span>
-    </header>
+    </div>
+    <div class="nav-sheet" id="nav-sheet" hidden>
+      <a href="#ch-2020">Ledger</a>
+      <a href="#record">Record</a>
+      <a href="#exhibits">Exhibits</a>
+      <a href="#off-the-clock">Off the clock</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </header>
 
-    <!-- ============ SECTION LINKS ============ -->
-    <section id="section-links">
-      <div class="wrap">
-        <div class="section-head reveal">
-          <h2>Where to go from here</h2>
+  <main id="main">
+    <!-- ============================================================
+         LEDGER: hero + five chapters over one sticky 4,000-dot canvas
+         ============================================================ -->
+    <section class="ledger" id="top" data-theme="ink" aria-label="Introduction and career">
+      <div class="ledger-sticky" aria-hidden="true">
+        <canvas class="ledger-canvas" id="ledger-canvas"></canvas>
+        <div class="ledger-caption" id="ledger-caption">
+          <span class="key"><i></i><span id="ledger-key">1,000 people</span></span>
+          <span class="ledger-caption-text" id="ledger-caption-text"></span>
         </div>
-        <div class="link-cards reveal">
-          <a class="link-card" href="experience.html">
-            <span class="link-card-title">Experience</span>
-            <p>Click on a role to see what I actually did there.</p>
-            <span class="link-card-cta">View experience &rarr;</span>
-          </a>
-          <a class="link-card" href="projects.html">
-            <span class="link-card-title">Projects</span>
-            <p>Things I've built, running live, not screenshots.</p>
-            <span class="link-card-cta">View projects &rarr;</span>
-          </a>
-          <a class="link-card" href="hobbies.html">
-            <span class="link-card-title">Hobbies</span>
-            <p>Music, photography, and everything outside of work.</p>
-            <span class="link-card-cta">View hobbies &rarr;</span>
-          </a>
-          <a class="link-card" href="contact.html">
-            <span class="link-card-title">Contact</span>
-            <p>LinkedIn, email, and my résumé.</p>
-            <span class="link-card-cta">Get in touch &rarr;</span>
+        <div class="ledger-progress" id="ledger-progress">
+          <span></span><span></span><span></span><span></span><span></span><span></span>
+        </div>
+      </div>
+
+      <div class="ledger-steps">
+        <!-- Step 0: hero -->
+        <div class="step step-hero" data-layout="hero"
+             data-key="1,000 people"
+             data-caption="4,000 dots. 3,000 for the customers my first model underwrote at Nubank, 1,000 for those approved under my framework at Klar.">
+          <div class="step-body hero">
+            <div class="hero-id">
+              <picture>
+                <source srcset="assets/img/profile/jaime-avatar.webp" type="image/webp" />
+                <img class="hero-avatar" src="assets/img/profile/jaime-avatar.jpg" alt="" width="64" height="64" fetchpriority="high" />
+              </picture>
+              <p class="hero-status">
+                <span>MBA 2027, Carnegie Mellon Tepper School of Business</span>
+                <span>Joining NVIDIA Data Center FP&amp;A in 2027</span>
+              </p>
+            </div>
+            <h1 class="hero-name">Jaime<br />Laniado Cohen</h1>
+            <p class="hero-lede">I like problems where a better model changes a decision: who gets credit, what a quarter will look like, where capital should go.</p>
+            <p class="hero-sub">Five years in credit risk at Nubank, Klar, and Kontempo. Last summer I built the model NVIDIA's Data Center FP&amp;A team uses to forecast GPU revenue by enterprise vertical.</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#ch-2020">
+                Read the ledger<svg class="icon" aria-hidden="true"><use href="#i-down"/></svg>
+              </a>
+              <a class="btn btn-ghost" href="resume/Jaime_Laniado_Cohen_Resume.pdf" download>
+                <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>Download résumé
+              </a>
+            </div>
+            <dl class="figures figures-hero">
+              <div>
+                <dt><span class="fig">~15%</span></dt>
+                <dd>of NVIDIA's ~$280B Data Center business in the forecast model I deployed<sup><a class="fn" href="#note-1" data-note="1">1</a></sup></dd>
+              </div>
+              <div>
+                <dt><span class="fig">$100M</span></dt>
+                <dd>credit facility secured with the risk analytics I built at Klar<sup><a class="fn" href="#note-2" data-note="2">2</a></sup></dd>
+              </div>
+              <div>
+                <dt><span class="fig">25 to 4</span></dt>
+                <dd>minutes of CEO review per company after my underwriting workflow at Kontempo<sup><a class="fn" href="#note-3" data-note="3">3</a></sup></dd>
+              </div>
+            </dl>
+            <p class="sr-only">Visual: a grid of 4,000 dots, each standing for 1,000 people. 3,000 dots represent the 3 million customers underwritten by the first model I built at Nubank, and 1,000 represent the roughly 1 million approved under my framework at Klar. Source in note 4.</p>
+          </div>
+        </div>
+
+        <!-- Step 1: Nubank 2020 -->
+        <article class="step" id="ch-2020" data-layout="nubank20"
+                 data-key="1,000 customers"
+                 data-caption="3,000 dots: customers underwritten by the first-generation model.">
+          <div class="step-body chapter">
+            <p class="chapter-meta"><span class="chapter-year">2020</span><span>Nubank, Mexico City</span><span>Business Analyst Intern</span></p>
+            <h2 class="chapter-title">The first model</h2>
+            <p>I joined the credit strategy and underwriting squad when Nubank's credit card in Mexico was still new. I developed its first-generation credit risk model, which underwrote more than 3 million customers.</p>
+            <p>I also evaluated a foundational A/B test that extended offers to applicants Nubank had previously rejected. The portfolio grew 16% and margin improved 4.8%.<sup><a class="fn" href="#note-5" data-note="5">5</a></sup></p>
+            <dl class="figures">
+              <div><dt><span class="fig">3M+</span></dt><dd>customers underwritten</dd></div>
+              <div><dt><span class="fig">16%</span></dt><dd>portfolio growth from the A/B test</dd></div>
+              <div><dt><span class="fig">4.8%</span></dt><dd>margin improvement</dd></div>
+            </dl>
+            <p class="sr-only">Visual: the 3,000 Nubank dots stay lit and the 1,000 Klar dots dim.</p>
+          </div>
+        </article>
+
+        <!-- Step 2: Klar 2022 -->
+        <article class="step" id="ch-2022" data-layout="klar22"
+                 data-key="1,000 customers"
+                 data-caption="The 1,000 red dots: customers approved under the valuation-based framework.">
+          <div class="step-body chapter">
+            <p class="chapter-meta"><span class="chapter-year">2022</span><span>Klar, Mexico City</span><span>Analyst, promoted from Jr. Analyst</span></p>
+            <h2 class="chapter-title">A million approvals and a $100M facility</h2>
+            <p>Klar is Mexico's largest independent digital bank. I built the valuation-based underwriting framework that approved about 1 million customers, on top of ETL pipelines I wrote in SQL and dbt with curated tables in S3 and Redshift.</p>
+            <p>The risk and financial analyses I built for institutional lenders secured a $100M credit facility.<sup><a class="fn" href="#note-2" data-note="2">2</a></sup> I also turned A/B test results into pricing and credit-limit elasticity curves, then used DCF-based optimization to maximize risk-adjusted margin.</p>
+            <dl class="figures">
+              <div><dt><span class="fig">~1M</span></dt><dd>customers approved</dd></div>
+              <div><dt><span class="fig">$100M</span></dt><dd>credit facility secured</dd></div>
+            </dl>
+            <p class="sr-only">Visual: the 1,000 Klar dots separate from the Nubank block and turn red.</p>
+          </div>
+        </article>
+
+        <!-- Step 3: Nubank 2023 (scale) -->
+        <article class="step" id="ch-2023" data-layout="scale"
+                 data-key="1,000 customers"
+                 data-caption="Same scale. The faint field is 100M customers, Nubank's base. The red corner is the 4M from 2020 to 2023.">
+          <div class="step-body chapter">
+            <p class="chapter-meta"><span class="chapter-year">2023</span><span>Nubank, remote</span><span>Credit Risk Management Senior Analyst</span></p>
+            <h2 class="chapter-title">Models that went into the earnings report</h2>
+            <p>I went back to Nubank to work on a customer base of more than 100 million. My cohort models and driver analyses informed four quarterly earnings reports, and I partnered with Finance and Investor Relations on the earnings-call narrative.<sup><a class="fn" href="#note-6" data-note="6">6</a></sup></p>
+            <p>Every month I produced the Risk Appetite Statement KPIs that the CRO and senior leadership reviewed. Refactoring the Scala queries on Databricks into modular, unit-tested functions cut manual reporting hours by 92%.<sup><a class="fn" href="#note-7" data-note="7">7</a></sup></p>
+            <dl class="figures">
+              <div><dt><span class="fig">100M+</span></dt><dd>customer base</dd></div>
+              <div><dt><span class="fig">4</span></dt><dd>quarterly earnings reports</dd></div>
+              <div><dt><span class="fig">92%</span></dt><dd>fewer manual reporting hours</dd></div>
+            </dl>
+            <p class="sr-only">Visual: a faint field of 100,000 dots, one per 1,000 customers, with the earlier 4,000 dots shrunk into a small red square in its corner.</p>
+          </div>
+        </article>
+
+        <!-- Step 4: Kontempo 2024 -->
+        <article class="step" id="ch-2024" data-layout="kontempo"
+                 data-key="1 business"
+                 data-caption="500 dots, one for each business that received a credit line.">
+          <div class="step-body chapter">
+            <p class="chapter-meta"><span class="chapter-year">2024</span><span>Kontempo, Mexico City</span><span>Credit Manager</span></p>
+            <h2 class="chapter-title">Credit, end to end</h2>
+            <p>Kontempo is an early-stage B2B buy now, pay later fintech that raised US$32.7M. I ran the whole credit function: the KYC and KYB process, the policies and models, and the credit committee that assigned lines to more than 500 businesses.</p>
+            <p>CEO review used to take 25 minutes per company. I built a multi-agent LLM workflow, with specialist agents and an agentic CRO that reach consensus, to parse unstructured SME financials. Review dropped to 4 minutes.<sup><a class="fn" href="#note-3" data-note="3">3</a></sup></p>
+            <p>My scorecard combined decision-tree cutoffs with logistic regression at 0.78 AUC. The policies supported $6M a month in financing, defaults fell 9% year over year while the portfolio grew about 300%, and credit fee revenue grew 5x.<sup><a class="fn" href="#note-8" data-note="8">8</a></sup></p>
+            <dl class="figures">
+              <div><dt><span class="fig">$6M</span></dt><dd>monthly B2B financing</dd></div>
+              <div><dt><span class="fig">9%</span></dt><dd>fewer defaults, year over year</dd></div>
+              <div><dt><span class="fig">5x</span></dt><dd>credit fee revenue</dd></div>
+            </dl>
+            <figure class="quote">
+              <blockquote><p>Very bright, analytical, asks great questions.</p></blockquote>
+              <figcaption>Matthew Meehan, Founder and CEO, Kontempo</figcaption>
+            </figure>
+            <p class="sr-only">Visual: 500 larger red dots in a grid, one per business.</p>
+          </div>
+        </article>
+
+        <!-- Step 5: NVIDIA 2026 -->
+        <article class="step" id="ch-2026" data-layout="nvidia"
+                 data-key="~$70M of revenue"
+                 data-caption="4,000 dots for a ~$280B business, about $70M each. The 600 in red, 15%, are what my model forecasts.">
+          <div class="step-body chapter">
+            <p class="chapter-meta"><span class="chapter-year">2026</span><span>NVIDIA, Santa Clara</span><span>FP&amp;A MBA Intern, Data Center</span></p>
+            <h2 class="chapter-title">Forecasting the Data Center business</h2>
+            <p>I joined the Data Center FP&amp;A team and deployed a production model that projects quarterly GPU revenue and product mix across 17 enterprise verticals, about 15% of a ~$280B business.<sup><a class="fn" href="#note-1" data-note="1">1</a></sup> It uses hierarchical time-series reconciliation, so the vertical forecasts add up to a consistent total.</p>
+            <p>The planning process it replaced was manual and ran once a year. The pipeline now refreshes the long-range forecast every month with no added headcount. I return full-time in 2027.</p>
+            <dl class="figures">
+              <div><dt><span class="fig">17</span></dt><dd>enterprise verticals</dd></div>
+              <div><dt><span class="fig">~15%</span></dt><dd>of a ~$280B business</dd></div>
+              <div><dt><span class="fig">12x</span></dt><dd>refreshes a year, up from 1</dd></div>
+            </dl>
+            <p class="sr-only">Visual: 4,000 dots for NVIDIA's Data Center business, with 600 red dots marking the 15% my model covers.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         THE RECORD
+         ============================================================ -->
+    <section class="section record" id="record" data-theme="paper" aria-labelledby="record-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="section-index">Record</p>
+          <h2 class="section-title" id="record-title">The full record</h2>
+          <p class="section-lede">One line per role, most recent first. Open a row for the scope, results, and tools.</p>
+        </header>
+
+        <div class="ledger-table reveal" role="list">
+          <div class="lt-head" aria-hidden="true">
+            <span>Years</span><span>Firm</span><span>Role</span><span>Location</span><span></span>
+          </div>
+
+          <details class="lt-row" role="listitem" open>
+            <summary>
+              <span class="lt-years">2026</span>
+              <span class="lt-firm">NVIDIA</span>
+              <span class="lt-role">FP&amp;A MBA Intern, Data Center</span>
+              <span class="lt-loc">Santa Clara, CA</span>
+              <svg class="icon lt-chev" aria-hidden="true"><use href="#i-chevron"/></svg>
+            </summary>
+            <div class="lt-body">
+              <div>
+                <h3>Scope</h3>
+                <p>Built the quantitative model FP&amp;A uses to project quarterly GPU revenue and product mix by enterprise vertical, and the methodology behind long-term enterprise sales forecasts for the Data Center business.</p>
+              </div>
+              <div>
+                <h3>Results</h3>
+                <ul>
+                  <li>Production model across 17 enterprise verticals, about 15% of the ~$280B Data Center business</li>
+                  <li>A yearly manual planning process replaced by an automated monthly pipeline, with no added headcount</li>
+                  <li>Returning full-time in 2027</li>
+                </ul>
+              </div>
+              <div>
+                <h3>Tools</h3>
+                <p>Python, hierarchical time-series reconciliation, AI engineering</p>
+              </div>
+            </div>
+          </details>
+
+          <details class="lt-row" role="listitem">
+            <summary>
+              <span class="lt-years">2024 to 2025</span>
+              <span class="lt-firm">Kontempo</span>
+              <span class="lt-role">Credit Manager</span>
+              <span class="lt-loc">Mexico City</span>
+              <svg class="icon lt-chev" aria-hidden="true"><use href="#i-chevron"/></svg>
+            </summary>
+            <div class="lt-body">
+              <div>
+                <h3>Scope</h3>
+                <p>Early-stage B2B BNPL fintech, raised US$32.7M. Owned the pipeline of SME applications for factoring lines, designed the KYC and KYB process and the application funnel, evaluated data providers, and built the policies, models, and analytics behind underwriting, pricing, collections, and monitoring. Led credit committee.</p>
+              </div>
+              <div>
+                <h3>Results</h3>
+                <ul>
+                  <li>CEO review time per company cut from 25 to 4 minutes with a multi-agent LLM underwriting workflow</li>
+                  <li>Credit scorecard at 0.78 AUC, combining decision-tree cutoffs with logistic regression</li>
+                  <li>$6M a month in B2B financing, defaults down 9% YoY at about 300% portfolio growth</li>
+                  <li>Credit fee revenue up 5x YoY; credit lines assigned to 500+ businesses</li>
+                  <li>Profitability and unit economics forecasts with the CEO and Finance that shaped capital strategy</li>
+                </ul>
+              </div>
+              <div>
+                <h3>Tools</h3>
+                <p>Python, LLM agents, logistic regression, decision trees, Excel</p>
+              </div>
+            </div>
+          </details>
+
+          <details class="lt-row" role="listitem">
+            <summary>
+              <span class="lt-years">2023 to 2024</span>
+              <span class="lt-firm">Nubank</span>
+              <span class="lt-role">Credit Risk Management Senior Analyst</span>
+              <span class="lt-loc">Remote</span>
+              <svg class="icon lt-chev" aria-hidden="true"><use href="#i-chevron"/></svg>
+            </summary>
+            <div class="lt-body">
+              <div>
+                <h3>Scope</h3>
+                <p>Owned the credit guidance pipeline for the Mexican credit card business. Produced the KPIs declared every month in the Risk Appetite Statement and led the investigations that explained their moves to the executive committee.</p>
+              </div>
+              <div>
+                <h3>Results</h3>
+                <ul>
+                  <li>Cohort models and driver analyses informing four quarterly earnings reports across a 100M+ customer base</li>
+                  <li>Earnings-call narratives with Finance and Investor Relations</li>
+                  <li>Manual reporting hours cut 92%, with real-time performance tracking</li>
+                </ul>
+              </div>
+              <div>
+                <h3>Tools</h3>
+                <p>Scala, Apache Spark, Databricks, Python</p>
+              </div>
+            </div>
+          </details>
+
+          <details class="lt-row" role="listitem">
+            <summary>
+              <span class="lt-years">2022 to 2023</span>
+              <span class="lt-firm">Klar</span>
+              <span class="lt-role">Analyst, promoted from Jr. Analyst</span>
+              <span class="lt-loc">Mexico City</span>
+              <svg class="icon lt-chev" aria-hidden="true"><use href="#i-chevron"/></svg>
+            </summary>
+            <div class="lt-body">
+              <div>
+                <h3>Scope</h3>
+                <p>Mexico's largest independent digital bank, raised ~US$350M, 3M customers in 4 years. Built the models and cohort analytics that let the credit and debit products scale, and tuned the financial models behind underwriting, initial limits, line growth, and interest rates.</p>
+              </div>
+              <div>
+                <h3>Results</h3>
+                <ul>
+                  <li>Valuation-based underwriting framework approving ~1M customers</li>
+                  <li>Risk and financial analyses for institutional lenders that secured a $100M credit facility</li>
+                  <li>Clustering model for credit segmentation</li>
+                  <li>Pricing and credit-limit elasticity curves with DCF-based optimization of risk-adjusted margin</li>
+                </ul>
+              </div>
+              <div>
+                <h3>Tools</h3>
+                <p>SQL, dbt, Amazon S3, Redshift, Python</p>
+              </div>
+            </div>
+          </details>
+
+          <details class="lt-row" role="listitem">
+            <summary>
+              <span class="lt-years">2020 to 2022</span>
+              <span class="lt-firm">Nubank</span>
+              <span class="lt-role">Business Analyst Intern</span>
+              <span class="lt-loc">Mexico City</span>
+              <svg class="icon lt-chev" aria-hidden="true"><use href="#i-chevron"/></svg>
+            </summary>
+            <div class="lt-body">
+              <div>
+                <h3>Scope</h3>
+                <p>Credit strategy and underwriting squad of the then-new Mexican credit card. Monitored customer cohorts, built the analytics to do it, and proposed underwriting and initial-limit policies.</p>
+              </div>
+              <div>
+                <h3>Results</h3>
+                <ul>
+                  <li>First-generation credit risk model underwriting 3M+ customers</li>
+                  <li>A/B test on previously rejected applicants: 16% portfolio growth, 4.8% margin improvement</li>
+                </ul>
+              </div>
+              <div>
+                <h3>Tools</h3>
+                <p>SQL, Python, Apache Spark</p>
+              </div>
+            </div>
+          </details>
+
+          <details class="lt-row" role="listitem">
+            <summary>
+              <span class="lt-years">2019</span>
+              <span class="lt-firm">Deloitte</span>
+              <span class="lt-role">Innovation Summer Associate</span>
+              <span class="lt-loc">Tel Aviv</span>
+              <svg class="icon lt-chev" aria-hidden="true"><use href="#i-chevron"/></svg>
+            </summary>
+            <div class="lt-body">
+              <div>
+                <h3>Scope</h3>
+                <p>Market research and client stakeholder management for innovation engagements.</p>
+              </div>
+              <div>
+                <h3>Results</h3>
+                <ul>
+                  <li>Assessed partnership pilots through market analysis to guide clients' innovation strategy</li>
+                </ul>
+              </div>
+              <div>
+                <h3>Tools</h3>
+                <p>Market analysis</p>
+              </div>
+            </div>
+          </details>
+        </div>
+
+        <div class="record-grid">
+          <div class="record-block reveal">
+            <h3 class="block-title">Education</h3>
+            <dl class="edu">
+              <div>
+                <dt>Carnegie Mellon University, Tepper School of Business</dt>
+                <dd>MBA, STEM designated, May 2027. Finance, Business Analytics, and Strategy. President of the Adam Smith Society chapter; Graduate Finance Association; Business and Technology Club; Graduate Teaching Assistant. MBA Merit Scholarship and LunaCap Foundation Scholar.</dd>
+              </div>
+              <div>
+                <dt>Tecnológico de Monterrey</dt>
+                <dd>BA, Economics and Finance, December 2022</dd>
+              </div>
+              <div>
+                <dt>EU Business School, Munich</dt>
+                <dd>Certificate in International Business, Magna Cum Laude, May 2022</dd>
+              </div>
+            </dl>
+          </div>
+          <div class="record-block reveal">
+            <h3 class="block-title">Toolkit</h3>
+            <dl class="kit">
+              <div><dt>Code</dt><dd>Python, SQL, Scala, R</dd></div>
+              <div><dt>Data</dt><dd>Spark, Databricks, dbt, Redshift, S3, Git, Power BI, Excel and VBA</dd></div>
+              <div><dt>Methods</dt><dd>Time-series forecasting, regression, decision trees, random forests, clustering, A/B testing, multi-agent LLM workflows</dd></div>
+              <div><dt>Finance</dt><dd>Financial modeling, forecasting, unit economics, credit portfolio analysis, ECL modeling</dd></div>
+              <div><dt>Advisory</dt><dd>30+ sessions advising firms and hedge funds on B2C and SMB credit strategy for fintech</dd></div>
+              <div><dt>Languages</dt><dd>Spanish and English, working Portuguese and Hebrew. Mexican and EU citizen.</dd></div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         EXHIBITS
+         ============================================================ -->
+    <section class="section exhibits" id="exhibits" data-theme="paper" aria-labelledby="exhibits-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="section-index">Exhibits</p>
+          <h2 class="section-title" id="exhibits-title">Built on my own time</h2>
+          <p class="section-lede">Three of these run right here in your browser on illustrative data. The fourth runs on 1.28 million real federal filings.</p>
+        </header>
+
+        <!-- Exhibit 1: Underwriting policy -->
+        <article class="exhibit reveal" id="exhibit-underwriting" aria-labelledby="ex1-title">
+          <div class="exhibit-head">
+            <p class="exhibit-no">Exhibit 1</p>
+            <h3 class="exhibit-title" id="ex1-title">Credit policy optimization</h3>
+            <div class="exhibit-copy">
+              <p>A reusable framework that mines plain-language credit rules from a shallow decision tree, ranks them by how much first payment default (FPD) they remove per point of approvals lost, and simulates them one by one and together. In the reference case, six rules cut FPD from 25.0% to 22.9% while keeping 93% of applicants.</p>
+              <p>Switch the rules on and off. The red point is your policy; the line is the path you get adding rules in order of efficiency.</p>
+            </div>
+            <p class="exhibit-links">
+              <a class="link" href="https://github.com/JLaniado/underwriting_policy_optimization_framework" target="_blank" rel="noopener">View code on GitHub<svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a>
+              <span class="tags">Python, decision trees, credit risk</span>
+            </p>
+          </div>
+
+          <div class="panel uw" id="uw">
+            <div class="uw-rules">
+              <div class="uw-rules-head">
+                <span>Rule</span><span class="num">Removed</span><span class="num">Segment FPD</span>
+              </div>
+              <ol class="uw-list" id="uw-list"></ol>
+              <div class="uw-actions">
+                <button class="btn btn-quiet btn-sm" type="button" data-uw="all">All six</button>
+                <button class="btn btn-quiet btn-sm" type="button" data-uw="none">None</button>
+              </div>
+            </div>
+            <div class="uw-out">
+              <dl class="stats" id="uw-stats">
+                <div><dt>FPD</dt><dd><span class="stat" id="uw-fpd">22.9%</span><span class="delta" id="uw-fpd-d">2.1 pts below baseline</span></dd></div>
+                <div><dt>Applicants kept</dt><dd><span class="stat" id="uw-kept">93.0%</span><span class="delta" id="uw-kept-d">12,745 removed</span></dd></div>
+                <div><dt>Bad accounts avoided</dt><dd><span class="stat" id="uw-bad">6,811</span><span class="delta" id="uw-bad-d">of 45,615</span></dd></div>
+                <div><dt>Good accounts lost</dt><dd><span class="stat" id="uw-good">5,934</span><span class="delta" id="uw-good-d">of 136,847</span></dd></div>
+              </dl>
+              <div class="chart" id="uw-chart" role="img" aria-label="Trade-off between applicants removed and first payment default"></div>
+            </div>
+            <p class="panel-note">Illustrative rules and segment sizes, calibrated to reproduce the framework's published example outcome. Segments are treated as mutually exclusive.<sup><a class="fn" href="#note-9" data-note="9">9</a></sup></p>
+          </div>
+        </article>
+
+        <!-- Exhibit 2: Gael -->
+        <article class="exhibit reveal" id="exhibit-gael" aria-labelledby="ex2-title">
+          <div class="exhibit-head">
+            <p class="exhibit-no">Exhibit 2</p>
+            <h3 class="exhibit-title" id="ex2-title">
+              <img class="exhibit-logo" src="assets/img/projects/gael-logo.png" alt="" width="40" height="40" />
+              Gael, investing by strategy across brokers
+            </h3>
+            <div class="exhibit-copy">
+              <p>I invest through several Mexican and US brokers and couldn't see my real allocation. In Gael you log each trade once, and it works out what to buy or sell to get back on target. It never trades for you.</p>
+              <p>Cost basis and P&amp;L aren't stored anywhere. They're recalculated from the transaction ledger every time, so a stock split never corrupts the history, and a pytest suite covers the money math: FIFO lots, splits, time-weighted return, and P&amp;L reconciliation.</p>
+            </div>
+            <p class="exhibit-links">
+              <span class="tags">Python, FastAPI, React and TypeScript, Electron, SQLite</span>
+              <span class="tags">Private repository</span>
+            </p>
+          </div>
+
+          <div class="panel frame" data-embed="demos/gael.html" data-embed-title="Gael interactive demo" data-embed-height="880">
+            <div class="frame-poster">
+              <div class="frame-poster-inner">
+                <img src="assets/img/projects/gael-logo.png" alt="" width="64" height="64" />
+                <p class="frame-poster-title">Gael desktop app</p>
+                <p class="frame-poster-sub">The full interface with a sample ledger of six ETFs across three brokers. Runs locally in your browser.</p>
+                <button class="btn btn-primary embed-load" type="button">
+                  <svg class="icon" aria-hidden="true"><use href="#i-play"/></svg>Run the demo
+                </button>
+              </div>
+            </div>
+          </div>
+          <p class="panel-note">Interactive recreation with a fabricated sample ledger. The real app is a local-first Electron, FastAPI, and SQLite tool that runs on my machine.</p>
+        </article>
+
+        <!-- Exhibit 3: Fee drag / CTGAN -->
+        <article class="exhibit reveal" id="exhibit-fees" aria-labelledby="ex3-title">
+          <div class="exhibit-head">
+            <p class="exhibit-no">Exhibit 3</p>
+            <h3 class="exhibit-title" id="ex3-title">What a 1% fee costs, and the notebook I use instead</h3>
+            <div class="exhibit-copy">
+              <p>I replaced a robo-advisor that charged 1% of assets a year with a notebook I run twice a year. It replicates Fintual's published method (Peña et al., 2024, a modified CTGAN-plus-features approach to optimal asset allocation): a CTGAN generates synthetic return scenarios and the optimizer allocates across them, with All Weather principles and MXN and USD in mind.</p>
+              <p>The output is a buy and sell list in both currencies. The calculator shows why it was worth building.</p>
+            </div>
+            <p class="exhibit-links">
+              <span class="tags">Python, CTGAN, portfolio optimization, Jupyter</span>
+              <span class="tags">Private repository</span>
+            </p>
+          </div>
+
+          <div class="panel fee" id="fee">
+            <form class="fee-inputs" id="fee-form" onsubmit="return false">
+              <label class="range">
+                <span class="range-top"><span>Starting balance</span><output id="fee-p-out">$100,000</output></span>
+                <input type="range" id="fee-p" min="10000" max="1000000" step="10000" value="100000" />
+              </label>
+              <label class="range">
+                <span class="range-top"><span>Years</span><output id="fee-n-out">20</output></span>
+                <input type="range" id="fee-n" min="5" max="40" step="1" value="20" />
+              </label>
+              <label class="range">
+                <span class="range-top"><span>Annual return</span><output id="fee-r-out">8.0%</output></span>
+                <input type="range" id="fee-r" min="2" max="12" step="0.5" value="8" />
+              </label>
+              <label class="range">
+                <span class="range-top"><span>Advisory fee</span><output id="fee-f-out">1.00%</output></span>
+                <input type="range" id="fee-f" min="0.25" max="2" step="0.05" value="1" />
+              </label>
+            </form>
+            <div class="fee-out">
+              <dl class="stats stats-3">
+                <div><dt>Without the fee</dt><dd><span class="stat" id="fee-a">$466,096</span></dd></div>
+                <div><dt>With the fee</dt><dd><span class="stat" id="fee-b">$386,968</span></dd></div>
+                <div class="is-accent"><dt>Lost to fees</dt><dd><span class="stat" id="fee-c">$79,127</span><span class="delta" id="fee-c-d">17% of the fee-free balance</span></dd></div>
+              </dl>
+              <div class="chart" id="fee-chart" role="img" aria-label="Portfolio value over time with and without the advisory fee"></div>
+            </div>
+            <p class="panel-note">Constant annual return, compounded yearly, with the fee charged on assets each year.<sup><a class="fn" href="#note-10" data-note="10">10</a></sup></p>
+          </div>
+        </article>
+
+        <!-- Exhibit 4: H-1B -->
+        <article class="exhibit reveal" id="exhibit-h1b" aria-labelledby="ex4-title">
+          <div class="exhibit-head">
+            <p class="exhibit-no">Exhibit 4</p>
+            <h3 class="exhibit-title" id="ex4-title">Who actually sponsors MBA hires</h3>
+            <div class="exhibit-copy">
+              <p>International MBA students need employers who will sponsor a visa. I consolidated the Department of Labor's H-1B and PERM disclosure files, 1,023,639 LCA records and 259,489 PERM records, into an explorer Tepper students can filter by occupation, industry, state, and wage level.<sup><a class="fn" href="#note-11" data-note="11">11</a></sup></p>
+              <p>Most of the work was data hygiene. DOL ships some years as one CSV and others as four quarterly XLSX files, and one quarter wrapped nearly every text cell in an Excel keep-as-text formula, which silently broke occupation classification for about 13% of the LCA data until I traced it.</p>
+            </div>
+            <p class="exhibit-links">
+              <a class="link" href="https://jlaniado.github.io/h1b_analysis/" target="_blank" rel="noopener">Open the explorer<svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a>
+              <a class="link" href="https://github.com/JLaniado/h1b_analysis" target="_blank" rel="noopener">View code on GitHub<svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a>
+            </p>
+          </div>
+
+          <div class="h1b-findings">
+            <dl class="figures figures-paper">
+              <div><dt><span class="fig">1.28M</span></dt><dd>federal filings, FY2025 through FY2026 Q3</dd></div>
+              <div><dt><span class="fig">1.1GB to 270MB</span></dt><dd>after consolidation and compression, shipped as a GitHub Release</dd></div>
+              <div><dt><span class="fig">~54%</span></dt><dd>of MBA-relevant H-1B filings are a first-time hire at that employer</dd></div>
+              <div><dt><span class="fig">~14%</span></dt><dd>of MBA-relevant PERM filings are for someone not already on staff</dd></div>
+            </dl>
+          </div>
+
+          <div class="panel frame frame-tall" data-embed="https://jlaniado.github.io/h1b_analysis/" data-embed-title="H-1B and PERM Sponsorship Explorer" data-embed-height="920">
+            <div class="frame-poster">
+              <div class="frame-poster-inner">
+                <p class="frame-poster-title">Sponsorship Explorer</p>
+                <p class="frame-poster-sub">Employer leaderboard with certification rate, real-new-position share, and H-1B to green card pipeline status.</p>
+                <button class="btn btn-primary embed-load" type="button">
+                  <svg class="icon" aria-hidden="true"><use href="#i-play"/></svg>Load it here
+                </button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <div class="also reveal">
+          <h3 class="block-title">Also built</h3>
+          <a class="also-row" href="https://jlaniado.github.io/parents-are-human/" target="_blank" rel="noopener">
+            <span class="also-name">Parents Are Human, web edition</span>
+            <span class="also-desc">An unofficial, bilingual web version of a conversation card game, with four shuffled decks and history. React, TypeScript, Vite.</span>
+            <span class="also-go">Play it<svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></span>
           </a>
         </div>
       </div>
     </section>
+
+    <!-- ============================================================
+         OFF THE CLOCK
+         ============================================================ -->
+    <section class="section clock" id="off-the-clock" data-theme="ink" aria-labelledby="clock-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="section-index">Off the clock</p>
+          <h2 class="section-title" id="clock-title">Mostly music</h2>
+          <p class="section-lede">Music takes most of my time outside work, and I keep the data on it too.</p>
+        </header>
+
+        <div class="clock-grid">
+          <figure class="clock-main reveal">
+            <figcaption>
+              <span class="fig fig-xl">115</span>
+              <span class="clock-cap">concerts since 2012, 87 artists<sup><a class="fn" href="#note-12" data-note="12">12</a></sup></span>
+            </figcaption>
+            <div class="chart" id="concert-chart" role="img" aria-label="Concerts attended per year, 2012 to 2026. Peak of 19 in 2019."></div>
+            <p class="clock-foot">Most seen: Metallica and Molotov, four times each.</p>
+          </figure>
+
+          <figure class="clock-side reveal">
+            <figcaption>
+              <span class="fig fig-xl">6,187</span>
+              <span class="clock-cap">hours streamed since 2013<sup><a class="fn" href="#note-13" data-note="13">13</a></sup></span>
+            </figcaption>
+            <ol class="bars" id="stream-list" aria-label="Most-streamed artists by hours"></ol>
+            <p class="clock-foot">Most-played track: Tom Sawyer by Rush, 134 listens.</p>
+          </figure>
+        </div>
+
+        <div class="band reveal">
+          <div class="band-copy">
+            <h3 class="block-title">The band</h3>
+            <p class="band-lede">I co-founded an indie rock band and write songs for it. It has more than 10,000 fans.</p>
+          </div>
+          <div class="panel frame frame-spotify" data-embed="https://open.spotify.com/embed/playlist/0ehiK06s3d0YIN95HrJzvj?utm_source=generator&amp;theme=0" data-embed-title="The band's playlist on Spotify" data-embed-height="352" data-embed-allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture">
+            <div class="frame-poster">
+              <div class="frame-poster-inner">
+                <p class="frame-poster-title">The band on Spotify</p>
+                <p class="frame-poster-sub">Spotify's player loads only when you ask for it.</p>
+                <button class="btn btn-primary embed-load" type="button">
+                  <svg class="icon" aria-hidden="true"><use href="#i-play"/></svg>Load the playlist
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <dl class="facts reveal">
+          <div><dt>Festival</dt><dd>Spent three years running a youth music festival in Mexico City</dd></div>
+          <div><dt>Volunteering</dt><dd>Humanitarian aid for Ukrainian refugees in Przemyśl, Poland, May 2022</dd></div>
+          <div><dt>Fellowship</dt><dd>Birthright Excel Fellow, one of about 1,400</dd></div>
+          <div><dt>Court</dt><dd>Padel</dd></div>
+          <div><dt>Reading</dt><dd>The Economist, the FT, and the WSJ</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         CONTACT + NOTES
+         ============================================================ -->
+    <section class="section contact" id="contact" data-theme="ink" aria-labelledby="contact-title">
+      <div class="wrap">
+        <div class="contact-main reveal">
+          <div class="contact-text">
+            <p class="section-index">Contact</p>
+            <h2 class="contact-title" id="contact-title">Email is the fastest way to reach me</h2>
+            <div class="contact-actions">
+              <a class="btn btn-primary btn-lg" id="email-link" href="#contact" data-u="jlaniado" data-d="tepper.cmu.edu">
+                <svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg><span id="email-text">Email me</span>
+              </a>
+              <a class="btn btn-ghost btn-lg" href="https://www.linkedin.com/in/jaimelan/" target="_blank" rel="noopener">
+                LinkedIn<svg class="icon" aria-hidden="true"><use href="#i-out"/></svg>
+              </a>
+              <a class="btn btn-ghost btn-lg" href="resume/Jaime_Laniado_Cohen_Resume.pdf" download>
+                <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>Résumé, PDF
+              </a>
+            </div>
+          </div>
+          <figure class="contact-portrait">
+            <picture>
+              <source srcset="assets/img/profile/jaime-portrait.webp" type="image/webp" />
+              <img src="assets/img/profile/jaime-portrait.jpg" alt="Portrait of Jaime Laniado Cohen" width="800" height="1000" loading="lazy" decoding="async" />
+            </picture>
+          </figure>
+        </div>
+
+        <aside class="notes" id="notes" aria-labelledby="notes-title">
+          <h3 class="block-title" id="notes-title">Notes to the figures</h3>
+          <ol class="notes-list">
+            <li id="note-1">NVIDIA, summer 2026 internship. Production forecasting model covering 17 enterprise verticals, about 15% of NVIDIA's ~$280B Data Center business.</li>
+            <li id="note-2">Klar, 2022 to 2023. Risk and financial analyses presented to institutional lenders, which secured a $100M credit facility.</li>
+            <li id="note-3">Kontempo, 2024 to 2025. CEO review time per company, before and after the multi-agent LLM workflow (specialist agents plus an agentic CRO reaching consensus).</li>
+            <li id="note-4">3M+ customers underwritten by Nubank's first-generation credit risk model (2020 to 2022) and ~1M approved under Klar's valuation-based framework (2022 to 2023), drawn at 1,000 people per dot.</li>
+            <li id="note-5">Foundational A/B test extending credit offers to previously rejected applicants, Nubank Mexico.</li>
+            <li id="note-6">Nubank, July 2023 to July 2024. Cohort models and driver analyses informing four quarterly earnings reports.</li>
+            <li id="note-7">Reduction in manual hours for recurring credit reporting after refactoring Scala queries on Databricks (Apache Spark).</li>
+            <li id="note-8">Defaults down 9% year over year while the portfolio grew about 300% year over year; credit fee revenue up 5x year over year.</li>
+            <li id="note-9">Baseline and final figures match the framework's example: 182,462 applicants, 45,615 bad and 136,847 good accounts.</li>
+            <li id="note-10">Illustrative arithmetic, not investment advice. Ignores taxes, contributions, and trading costs.</li>
+            <li id="note-11">DOL OFLC disclosure data, FY2025 and FY2026 through Q3. The explorer covers the highest-volume MBA-relevant occupations.</li>
+            <li id="note-12">setlist.fm log, 2012 to 2026. Festival sets count as separate shows.</li>
+            <li id="note-13">Spotify streaming history, 2013 to 2026. A listen counts at 30 seconds or more.</li>
+          </ol>
+        </aside>
+
+        <footer class="footer">
+          <span>&copy; 2026 Jaime Laniado Cohen</span>
+          <span>Figures come from my résumé and project repositories. Exhibits marked illustrative run on sample data.</span>
+        </footer>
+      </div>
+    </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="wrap">
-      <span class="fine-print">&copy; 2026 Jaime Laniado Cohen</span>
-      <div class="links">
-        <a class="link-quiet" href="https://www.linkedin.com/in/jaimelan/" target="_blank" rel="noopener">LinkedIn</a>
-        <a class="link-quiet" href="resume/Jaime_Laniado_Cohen_Resume.pdf" download>Resume</a>
-      </div>
-    </div>
-  </footer>
+  <div class="fn-pop" id="fn-pop" role="tooltip" hidden></div>
 
-  <script src="assets/js/main.js"></script>
+  <script src="assets/js/site.js" defer></script>
+  <script src="assets/js/ledger.js" defer></script>
+  <script src="assets/js/exhibits.js" defer></script>
 </body>
 </html>

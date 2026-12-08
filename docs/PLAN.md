@@ -2,13 +2,20 @@
 
 ## Status
 
-The site is complete as a single page: ledger hero with six chapters, record, four exhibits, music section with the band's playlist, contact with portrait, and footnoted sources. It renders without console errors at 1440 and 390 pixels wide, and the interactive pieces were exercised in Chromium.
+The site is live on GitHub Pages from `main`. It is one page: the ledger with six chapters, the record, four exhibits, music with the band's playlist, contact with a message form, and footnoted notes. It renders without console errors at 1440 and 390 pixels wide.
 
-## Before going public
+## Privacy pass (December 2026)
 
-1. Confirm the Kontempo quote with Matthew Meehan.
-2. Decide whether the résumé PDF should keep the phone number.
-3. Enable GitHub Pages from `main` / root, then check the Open Graph card with a link preview (LinkedIn's Post Inspector works).
+- Phone number removed from the résumé PDF.
+- Company results removed from the page: customer counts, revenue, funding, and model metrics. The ledger now shows illustrations of each model's method.
+- The Kontempo quote is attributed to Matthew Meehan's public LinkedIn recommendation.
+
+## Open items
+
+1. Activate the contact form. The first message sent through it triggers a FormSubmit confirmation email to the Tepper inbox; click the link once. FormSubmit then offers a random alias that can replace the address in `data-u` and `data-d`.
+2. The downloadable résumé still lists company results. Decide whether the public copy should be a shorter version.
+3. Older commits in this public repository still contain the phone number and the removed figures. Purging them needs a history rewrite and a force push.
+4. Check the Open Graph card with a link preview (LinkedIn's Post Inspector works).
 
 ## Next steps worth doing
 

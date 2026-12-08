@@ -165,6 +165,61 @@
     });
   });
 
+  /* ---------- contact form ---------- */
+  // Static site: messages go through FormSubmit, which forwards them to my inbox.
+  const form = document.getElementById('contact-form');
+  if (form && form.dataset.u && form.dataset.d) {
+    const to = form.dataset.u + '@' + form.dataset.d;
+    const status = document.getElementById('cf-status');
+    const btn = form.querySelector('button[type="submit"]');
+    const say = (html) => { status.innerHTML = html; };
+    const fallback = `Couldn't send it from here. Email me at <a href="mailto:${to}">${to}</a> instead.`;
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const fields = Array.from(form.querySelectorAll('input[required], textarea[required]'));
+      let ok = true;
+      fields.forEach((f) => {
+        const bad = !f.value.trim() || (f.type === 'email' && !f.checkValidity());
+        f.closest('.cf-field').classList.toggle('is-invalid', bad);
+        if (bad && ok) { f.focus(); ok = false; }
+      });
+      if (!ok) { say('Please fill in your name, a valid email, and a message.'); return; }
+      if (form.elements._honey.value) return;
+
+      const data = Object.fromEntries(new FormData(form));
+      delete data._honey;
+      data._subject = 'Portfolio message from ' + data.name;
+      data._template = 'table';
+      data._replyto = data.email;
+
+      btn.disabled = true;
+      say('Sending');
+      try {
+        const res = await fetch('https://formsubmit.co/ajax/' + encodeURIComponent(to), {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+          body: JSON.stringify(data)
+        });
+        const out = await res.json().catch(() => ({}));
+        if (res.ok && String(out.success) === 'true') {
+          form.reset();
+          say('Sent. It is in my inbox now.');
+        } else {
+          say(fallback);
+        }
+      } catch (err) {
+        say(fallback);
+      } finally {
+        btn.disabled = false;
+      }
+    });
+    form.addEventListener('input', (e) => {
+      const f = e.target.closest('.cf-field');
+      if (f) f.classList.remove('is-invalid');
+    });
+  }
+
   /* ---------- email ---------- */
   const mail = document.getElementById('email-link');
   if (mail && mail.dataset.u && mail.dataset.d) {

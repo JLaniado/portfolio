@@ -68,13 +68,13 @@
 
   <main id="main">
     <!-- ============================================================
-         LEDGER: hero + five chapters over one sticky 4,000-dot canvas
+         LEDGER: hero + five chapters over one sticky dot canvas (illustrations, no company data)
          ============================================================ -->
     <section class="ledger" id="top" data-theme="ink" aria-label="Introduction and career">
       <div class="ledger-sticky" aria-hidden="true">
         <canvas class="ledger-canvas" id="ledger-canvas"></canvas>
         <div class="ledger-caption" id="ledger-caption">
-          <span class="key"><i></i><span id="ledger-key">1,000 people</span></span>
+          <span class="key"><i></i><span id="ledger-key">Illustration</span></span>
           <span class="ledger-caption-text" id="ledger-caption-text"></span>
         </div>
         <div class="ledger-progress" id="ledger-progress">
@@ -85,8 +85,8 @@
       <div class="ledger-steps">
         <!-- Step 0: hero -->
         <div class="step step-hero" data-layout="hero"
-             data-key="1,000 people"
-             data-caption="4,000 dots. 3,000 for the customers my first model underwrote at Nubank, 1,000 for those approved under my framework at Klar.">
+             data-key="Illustration"
+             data-caption="Each chapter redraws these dots to show how the model I built there works. Drawn for this page, with no company data.">
           <div class="step-body hero">
             <div class="hero-id">
               <picture>
@@ -100,7 +100,7 @@
             </div>
             <h1 class="hero-name">Jaime<br />Laniado Cohen</h1>
             <p class="hero-lede">I like problems where a better model changes a decision: who gets credit, what a quarter will look like, where capital should go.</p>
-            <p class="hero-sub">Five years in credit risk at Nubank, Klar, and Kontempo. Last summer I built the model NVIDIA's Data Center FP&amp;A team uses to forecast GPU revenue by enterprise vertical.</p>
+            <p class="hero-sub">Five years in credit risk at Nubank, Klar, and Kontempo. Last summer I built a revenue forecasting model for NVIDIA's Data Center FP&amp;A team.<sup><a class="fn" href="#note-1" data-note="1">1</a></sup></p>
             <div class="hero-actions">
               <a class="btn btn-primary" href="#ch-2020">
                 Read the ledger<svg class="icon" aria-hidden="true"><use href="#i-down"/></svg>
@@ -109,115 +109,87 @@
                 <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>Download résumé
               </a>
             </div>
-            <dl class="figures figures-hero">
-              <div>
-                <dt><span class="fig">~15%</span></dt>
-                <dd>of NVIDIA's ~$280B Data Center business in the forecast model I deployed<sup><a class="fn" href="#note-1" data-note="1">1</a></sup></dd>
-              </div>
-              <div>
-                <dt><span class="fig">$100M</span></dt>
-                <dd>credit facility secured with the risk analytics I built at Klar<sup><a class="fn" href="#note-2" data-note="2">2</a></sup></dd>
-              </div>
-              <div>
-                <dt><span class="fig">25 to 4</span></dt>
-                <dd>minutes of CEO review per company after my underwriting workflow at Kontempo<sup><a class="fn" href="#note-3" data-note="3">3</a></sup></dd>
-              </div>
-            </dl>
-            <p class="sr-only">Visual: a grid of 4,000 dots, each standing for 1,000 people. 3,000 dots represent the 3 million customers underwritten by the first model I built at Nubank, and 1,000 represent the roughly 1 million approved under my framework at Klar. Source in note 4.</p>
+            <div class="hero-firms">
+              <p class="hero-firms-label">Where I've worked</p>
+              <ul>
+                <li>NVIDIA</li><li>Kontempo</li><li>Nubank</li><li>Klar</li><li>Deloitte</li>
+              </ul>
+            </div>
+            <p class="sr-only">Visual: a grid of dots that each chapter redraws to illustrate how that model works. The shapes are illustrative and contain no company data.</p>
           </div>
         </div>
 
         <!-- Step 1: Nubank 2020 -->
         <article class="step" id="ch-2020" data-layout="nubank20"
-                 data-key="1,000 customers"
-                 data-caption="3,000 dots: customers underwritten by the first-generation model.">
+                 data-key="1 applicant"
+                 data-caption="Illustration. Applicants ranked by model score; the dim ones fall below the cutoff. Red is the slice just under it that an A/B test offered credit to.">
           <div class="step-body chapter">
             <p class="chapter-meta"><span class="chapter-year">2020</span><span>Nubank, Mexico City</span><span>Business Analyst Intern</span></p>
             <h2 class="chapter-title">The first model</h2>
-            <p>I joined the credit strategy and underwriting squad when Nubank's credit card in Mexico was still new. I developed its first-generation credit risk model, which underwrote more than 3 million customers.</p>
-            <p>I also evaluated a foundational A/B test that extended offers to applicants Nubank had previously rejected. The portfolio grew 16% and margin improved 4.8%.<sup><a class="fn" href="#note-5" data-note="5">5</a></sup></p>
-            <dl class="figures">
-              <div><dt><span class="fig">3M+</span></dt><dd>customers underwritten</dd></div>
-              <div><dt><span class="fig">16%</span></dt><dd>portfolio growth from the A/B test</dd></div>
-              <div><dt><span class="fig">4.8%</span></dt><dd>margin improvement</dd></div>
-            </dl>
-            <p class="sr-only">Visual: the 3,000 Nubank dots stay lit and the 1,000 Klar dots dim.</p>
+            <p>I joined the credit strategy and underwriting squad when Nubank's credit card in Mexico was still new, and developed its first-generation credit risk model.</p>
+            <p>I also evaluated a foundational A/B test that extended offers to applicants Nubank had previously rejected, monitored customer cohorts, and proposed underwriting and initial-limit policies.</p>
+            <p class="chapter-tools"><span>Tools</span>SQL, Python, Apache Spark</p>
+            <p class="sr-only">Visual: dots sorted by score, with those below the cutoff dimmed and a red band just below the cutoff for the A/B test.</p>
           </div>
         </article>
 
         <!-- Step 2: Klar 2022 -->
         <article class="step" id="ch-2022" data-layout="klar22"
-                 data-key="1,000 customers"
-                 data-caption="The 1,000 red dots: customers approved under the valuation-based framework.">
+                 data-key="1 applicant"
+                 data-caption="Illustration. Each dot is sized by the applicant's expected value. Approve where it is positive; red marks the most valuable tenth.">
           <div class="step-body chapter">
             <p class="chapter-meta"><span class="chapter-year">2022</span><span>Klar, Mexico City</span><span>Analyst, promoted from Jr. Analyst</span></p>
-            <h2 class="chapter-title">A million approvals and a $100M facility</h2>
-            <p>Klar is Mexico's largest independent digital bank. I built the valuation-based underwriting framework that approved about 1 million customers, on top of ETL pipelines I wrote in SQL and dbt with curated tables in S3 and Redshift.</p>
-            <p>The risk and financial analyses I built for institutional lenders secured a $100M credit facility.<sup><a class="fn" href="#note-2" data-note="2">2</a></sup> I also turned A/B test results into pricing and credit-limit elasticity curves, then used DCF-based optimization to maximize risk-adjusted margin.</p>
-            <dl class="figures">
-              <div><dt><span class="fig">~1M</span></dt><dd>customers approved</dd></div>
-              <div><dt><span class="fig">$100M</span></dt><dd>credit facility secured</dd></div>
-            </dl>
-            <p class="sr-only">Visual: the 1,000 Klar dots separate from the Nubank block and turn red.</p>
+            <h2 class="chapter-title">Underwriting by customer value</h2>
+            <p>At Klar, a Mexican digital bank, I built a valuation-based underwriting framework: approve an applicant when their expected value to the bank is positive. It ran on ETL pipelines I wrote in SQL and dbt, with curated tables in S3 and Redshift.</p>
+            <p>I prepared risk and financial analyses for institutional lenders, and turned A/B test results into pricing and credit-limit elasticity curves, then used DCF-based optimization to maximize risk-adjusted margin.</p>
+            <p class="chapter-tools"><span>Tools</span>SQL, dbt, Amazon S3, Redshift, Python</p>
+            <p class="sr-only">Visual: dots of different sizes for expected value, with negative-value applicants shrunk away and the top tenth in red.</p>
           </div>
         </article>
 
-        <!-- Step 3: Nubank 2023 (scale) -->
-        <article class="step" id="ch-2023" data-layout="scale"
-                 data-key="1,000 customers"
-                 data-caption="Same scale. The faint field is 100M customers, Nubank's base. The red corner is the 4M from 2020 to 2023.">
+        <!-- Step 3: Nubank 2023 (cohorts) -->
+        <article class="step" id="ch-2023" data-layout="cohorts"
+                 data-key="1 cohort-month"
+                 data-caption="Illustration. Each row is a month of new customers, each column a month on book. Red deepens as losses mature, which is what a cohort model forecasts.">
           <div class="step-body chapter">
             <p class="chapter-meta"><span class="chapter-year">2023</span><span>Nubank, remote</span><span>Credit Risk Management Senior Analyst</span></p>
             <h2 class="chapter-title">Models that went into the earnings report</h2>
-            <p>I went back to Nubank to work on a customer base of more than 100 million. My cohort models and driver analyses informed four quarterly earnings reports, and I partnered with Finance and Investor Relations on the earnings-call narrative.<sup><a class="fn" href="#note-6" data-note="6">6</a></sup></p>
-            <p>Every month I produced the Risk Appetite Statement KPIs that the CRO and senior leadership reviewed. Refactoring the Scala queries on Databricks into modular, unit-tested functions cut manual reporting hours by 92%.<sup><a class="fn" href="#note-7" data-note="7">7</a></sup></p>
-            <dl class="figures">
-              <div><dt><span class="fig">100M+</span></dt><dd>customer base</dd></div>
-              <div><dt><span class="fig">4</span></dt><dd>quarterly earnings reports</dd></div>
-              <div><dt><span class="fig">92%</span></dt><dd>fewer manual reporting hours</dd></div>
-            </dl>
-            <p class="sr-only">Visual: a faint field of 100,000 dots, one per 1,000 customers, with the earlier 4,000 dots shrunk into a small red square in its corner.</p>
+            <p>I went back to Nubank to own the credit guidance pipeline for the Mexican credit card. My cohort models and driver analyses informed quarterly earnings reports, and I partnered with Finance and Investor Relations on the earnings-call narrative.</p>
+            <p>Every month I produced the Risk Appetite Statement KPIs that the CRO and senior leadership reviewed. I also refactored the Scala queries on Databricks into modular, unit-tested functions, which took most of the manual work out of recurring reporting.</p>
+            <p class="chapter-tools"><span>Tools</span>Scala, Apache Spark, Databricks, Python</p>
+            <p class="sr-only">Visual: a staircase of dots, one row per monthly cohort, shading toward red as each cohort ages.</p>
           </div>
         </article>
 
         <!-- Step 4: Kontempo 2024 -->
         <article class="step" id="ch-2024" data-layout="kontempo"
                  data-key="1 business"
-                 data-caption="500 dots, one for each business that received a credit line.">
+                 data-caption="Illustration. Businesses sorted into five risk grades by the scorecard. Red is the grade the policy declines.">
           <div class="step-body chapter">
             <p class="chapter-meta"><span class="chapter-year">2024</span><span>Kontempo, Mexico City</span><span>Credit Manager</span></p>
             <h2 class="chapter-title">Credit, end to end</h2>
-            <p>Kontempo is an early-stage B2B buy now, pay later fintech that raised US$32.7M. I ran the whole credit function: the KYC and KYB process, the policies and models, and the credit committee that assigned lines to more than 500 businesses.</p>
-            <p>CEO review used to take 25 minutes per company. I built a multi-agent LLM workflow, with specialist agents and an agentic CRO that reach consensus, to parse unstructured SME financials. Review dropped to 4 minutes.<sup><a class="fn" href="#note-3" data-note="3">3</a></sup></p>
-            <p>My scorecard combined decision-tree cutoffs with logistic regression at 0.78 AUC. The policies supported $6M a month in financing, defaults fell 9% year over year while the portfolio grew about 300%, and credit fee revenue grew 5x.<sup><a class="fn" href="#note-8" data-note="8">8</a></sup></p>
-            <dl class="figures">
-              <div><dt><span class="fig">$6M</span></dt><dd>monthly B2B financing</dd></div>
-              <div><dt><span class="fig">9%</span></dt><dd>fewer defaults, year over year</dd></div>
-              <div><dt><span class="fig">5x</span></dt><dd>credit fee revenue</dd></div>
-            </dl>
+            <p>Kontempo is an early-stage B2B buy now, pay later fintech. I ran the whole credit function: the KYC and KYB process, the policies and models, and the credit committee that assigned credit lines to small and mid-size businesses.</p>
+            <p>I built a multi-agent LLM workflow, with specialist agents and an agentic CRO that reach consensus, to parse unstructured SME financials, which made the CEO's review of each company much faster. My scorecard combined decision-tree cutoffs with logistic regression, and I built the profitability and unit economics forecasts with the CEO and Finance that shaped capital strategy.</p>
+            <p class="chapter-tools"><span>Tools</span>Python, LLM agents, logistic regression, decision trees</p>
             <figure class="quote">
               <blockquote><p>Very bright, analytical, asks great questions.</p></blockquote>
-              <figcaption>Matthew Meehan, Founder and CEO, Kontempo</figcaption>
+              <figcaption>Matthew Meehan, Founder and CEO, Kontempo, in a LinkedIn recommendation<sup><a class="fn" href="#note-7" data-note="7">7</a></sup></figcaption>
             </figure>
-            <p class="sr-only">Visual: 500 larger red dots in a grid, one per business.</p>
+            <p class="sr-only">Visual: dots grouped into five columns, one per risk grade, with the declined grade in red.</p>
           </div>
         </article>
 
         <!-- Step 5: NVIDIA 2026 -->
         <article class="step" id="ch-2026" data-layout="nvidia"
-                 data-key="~$70M of revenue"
-                 data-caption="4,000 dots for a ~$280B business, about $70M each. The 600 in red, 15%, are what my model forecasts.">
+                 data-key="Illustration"
+                 data-caption="Illustration. Quarterly revenue stacked by vertical. The red quarters are the forecast, reconciled so the verticals add up to the total.">
           <div class="step-body chapter">
             <p class="chapter-meta"><span class="chapter-year">2026</span><span>NVIDIA, Santa Clara</span><span>FP&amp;A MBA Intern, Data Center</span></p>
             <h2 class="chapter-title">Forecasting the Data Center business</h2>
-            <p>I joined the Data Center FP&amp;A team and deployed a production model that projects quarterly GPU revenue and product mix across 17 enterprise verticals, about 15% of a ~$280B business.<sup><a class="fn" href="#note-1" data-note="1">1</a></sup> It uses hierarchical time-series reconciliation, so the vertical forecasts add up to a consistent total.</p>
-            <p>The planning process it replaced was manual and ran once a year. The pipeline now refreshes the long-range forecast every month with no added headcount. I return full-time in 2027.</p>
-            <dl class="figures">
-              <div><dt><span class="fig">17</span></dt><dd>enterprise verticals</dd></div>
-              <div><dt><span class="fig">~15%</span></dt><dd>of a ~$280B business</dd></div>
-              <div><dt><span class="fig">12x</span></dt><dd>refreshes a year, up from 1</dd></div>
-            </dl>
-            <p class="sr-only">Visual: 4,000 dots for NVIDIA's Data Center business, with 600 red dots marking the 15% my model covers.</p>
+            <p>I joined the Data Center FP&amp;A team and built a production model that projects quarterly GPU revenue and product mix by enterprise vertical. It uses hierarchical time-series reconciliation, so the vertical forecasts add up to a consistent total.</p>
+            <p>I also automated the pipeline that refreshes the long-range forecast. I return full-time in 2027.</p>
+            <p class="chapter-tools"><span>Tools</span>Python, hierarchical time-series reconciliation, AI engineering</p>
+            <p class="sr-only">Visual: stacked columns of dots by quarter, with the forecast quarters in red.</p>
           </div>
         </article>
       </div>
@@ -255,8 +227,8 @@
               <div>
                 <h3>Results</h3>
                 <ul>
-                  <li>Production model across 17 enterprise verticals, about 15% of the ~$280B Data Center business</li>
-                  <li>A yearly manual planning process replaced by an automated monthly pipeline, with no added headcount</li>
+                  <li>Production forecasting model for GPU revenue and product mix by enterprise vertical</li>
+                  <li>Automated pipeline that refreshes the long-range forecast</li>
                   <li>Returning full-time in 2027</li>
                 </ul>
               </div>
@@ -278,15 +250,14 @@
             <div class="lt-body">
               <div>
                 <h3>Scope</h3>
-                <p>Early-stage B2B BNPL fintech, raised US$32.7M. Owned the pipeline of SME applications for factoring lines, designed the KYC and KYB process and the application funnel, evaluated data providers, and built the policies, models, and analytics behind underwriting, pricing, collections, and monitoring. Led credit committee.</p>
+                <p>Early-stage B2B buy now, pay later fintech. Owned the pipeline of SME applications for factoring lines, designed the KYC and KYB process and the application funnel, evaluated data providers, and built the policies, models, and analytics behind underwriting, pricing, collections, and monitoring. Led credit committee.</p>
               </div>
               <div>
                 <h3>Results</h3>
                 <ul>
-                  <li>CEO review time per company cut from 25 to 4 minutes with a multi-agent LLM underwriting workflow</li>
-                  <li>Credit scorecard at 0.78 AUC, combining decision-tree cutoffs with logistic regression</li>
-                  <li>$6M a month in B2B financing, defaults down 9% YoY at about 300% portfolio growth</li>
-                  <li>Credit fee revenue up 5x YoY; credit lines assigned to 500+ businesses</li>
+                  <li>Multi-agent LLM underwriting workflow that sped up the CEO's review of each company</li>
+                  <li>Credit scorecard combining decision-tree cutoffs with logistic regression</li>
+                  <li>Credit policies for underwriting, pricing, collections, and monitoring as the portfolio grew</li>
                   <li>Profitability and unit economics forecasts with the CEO and Finance that shaped capital strategy</li>
                 </ul>
               </div>
@@ -313,9 +284,9 @@
               <div>
                 <h3>Results</h3>
                 <ul>
-                  <li>Cohort models and driver analyses informing four quarterly earnings reports across a 100M+ customer base</li>
+                  <li>Cohort models and driver analyses informing quarterly earnings reports</li>
                   <li>Earnings-call narratives with Finance and Investor Relations</li>
-                  <li>Manual reporting hours cut 92%, with real-time performance tracking</li>
+                  <li>Refactored reporting code that removed most manual work and added real-time performance tracking</li>
                 </ul>
               </div>
               <div>
@@ -336,13 +307,13 @@
             <div class="lt-body">
               <div>
                 <h3>Scope</h3>
-                <p>Mexico's largest independent digital bank, raised ~US$350M, 3M customers in 4 years. Built the models and cohort analytics that let the credit and debit products scale, and tuned the financial models behind underwriting, initial limits, line growth, and interest rates.</p>
+                <p>Mexican digital bank. Built the models and cohort analytics that let the credit and debit products scale, and tuned the financial models behind underwriting, initial limits, line growth, and interest rates.</p>
               </div>
               <div>
                 <h3>Results</h3>
                 <ul>
-                  <li>Valuation-based underwriting framework approving ~1M customers</li>
-                  <li>Risk and financial analyses for institutional lenders that secured a $100M credit facility</li>
+                  <li>Valuation-based underwriting framework</li>
+                  <li>Risk and financial analyses for institutional lenders</li>
                   <li>Clustering model for credit segmentation</li>
                   <li>Pricing and credit-limit elasticity curves with DCF-based optimization of risk-adjusted margin</li>
                 </ul>
@@ -370,8 +341,8 @@
               <div>
                 <h3>Results</h3>
                 <ul>
-                  <li>First-generation credit risk model underwriting 3M+ customers</li>
-                  <li>A/B test on previously rejected applicants: 16% portfolio growth, 4.8% margin improvement</li>
+                  <li>First-generation credit risk model for the Mexican credit card</li>
+                  <li>Evaluation of a foundational A/B test extending offers to previously rejected applicants</li>
                 </ul>
               </div>
               <div>
@@ -487,7 +458,7 @@
               </dl>
               <div class="chart" id="uw-chart" role="img" aria-label="Trade-off between applicants removed and first payment default"></div>
             </div>
-            <p class="panel-note">Illustrative rules and segment sizes, calibrated to reproduce the framework's published example outcome. Segments are treated as mutually exclusive.<sup><a class="fn" href="#note-9" data-note="9">9</a></sup></p>
+            <p class="panel-note">Illustrative rules and segment sizes, calibrated to reproduce the framework's published example outcome. Segments are treated as mutually exclusive.<sup><a class="fn" href="#note-2" data-note="2">2</a></sup></p>
           </div>
         </article>
 
@@ -568,7 +539,7 @@
               </dl>
               <div class="chart" id="fee-chart" role="img" aria-label="Portfolio value over time with and without the advisory fee"></div>
             </div>
-            <p class="panel-note">Constant annual return, compounded yearly, with the fee charged on assets each year<sup><a class="fn" href="#note-10" data-note="10">10</a></sup></p>
+            <p class="panel-note">Constant annual return, compounded yearly, with the fee charged on assets each year<sup><a class="fn" href="#note-3" data-note="3">3</a></sup></p>
           </div>
         </article>
 
@@ -578,7 +549,7 @@
             <p class="exhibit-no">Exhibit 4</p>
             <h3 class="exhibit-title" id="ex4-title">Who actually sponsors MBA hires</h3>
             <div class="exhibit-copy">
-              <p>International MBA students need employers who will sponsor a visa. I consolidated the Department of Labor's H-1B and PERM disclosure files, 1,023,639 LCA records and 259,489 PERM records, into an explorer Tepper students can filter by occupation, industry, state, and wage level.<sup><a class="fn" href="#note-11" data-note="11">11</a></sup></p>
+              <p>International MBA students need employers who will sponsor a visa. I consolidated the Department of Labor's H-1B and PERM disclosure files, 1,023,639 LCA records and 259,489 PERM records, into an explorer Tepper students can filter by occupation, industry, state, and wage level.<sup><a class="fn" href="#note-4" data-note="4">4</a></sup></p>
               <p>Most of the work was data hygiene. DOL ships some years as one CSV and others as four quarterly XLSX files, and one quarter wrapped nearly every text cell in an Excel keep-as-text formula, which silently broke occupation classification for about 13% of the LCA data until I traced it.</p>
             </div>
             <p class="exhibit-links">
@@ -635,7 +606,7 @@
           <figure class="clock-main reveal">
             <figcaption>
               <span class="fig fig-xl">115</span>
-              <span class="clock-cap">concerts since 2012, 87 artists<sup><a class="fn" href="#note-12" data-note="12">12</a></sup></span>
+              <span class="clock-cap">concerts since 2012, 87 artists<sup><a class="fn" href="#note-5" data-note="5">5</a></sup></span>
             </figcaption>
             <div class="chart" id="concert-chart" role="img" aria-label="Concerts attended per year, 2012 to 2026. Peak of 19 in 2019."></div>
             <p class="clock-foot">Most seen: Metallica and Molotov, four times each</p>
@@ -644,7 +615,7 @@
           <figure class="clock-side reveal">
             <figcaption>
               <span class="fig fig-xl">6,187</span>
-              <span class="clock-cap">hours streamed since 2013<sup><a class="fn" href="#note-13" data-note="13">13</a></sup></span>
+              <span class="clock-cap">hours streamed since 2013<sup><a class="fn" href="#note-6" data-note="6">6</a></sup></span>
             </figcaption>
             <ol class="bars" id="stream-list" aria-label="Most-streamed artists by hours"></ol>
             <p class="clock-foot">Most-played track: Tom Sawyer by Rush, 134 listens</p>
@@ -708,28 +679,52 @@
           </figure>
         </div>
 
+        <div class="contact-form reveal">
+          <div class="contact-form-copy">
+            <h3 class="block-title">Send a message</h3>
+            <p>It goes straight to my inbox. Leave an email address if you'd like a reply.</p>
+          </div>
+          <form class="panel cf" id="contact-form" data-u="jlaniado" data-d="tepper.cmu.edu" novalidate>
+            <div class="cf-row">
+              <label class="cf-field">
+                <span>Name</span>
+                <input type="text" name="name" autocomplete="name" required maxlength="120" />
+              </label>
+              <label class="cf-field">
+                <span>Email</span>
+                <input type="email" name="email" autocomplete="email" required maxlength="200" />
+              </label>
+            </div>
+            <label class="cf-field">
+              <span>Message</span>
+              <textarea name="message" rows="5" required maxlength="5000"></textarea>
+            </label>
+            <label class="cf-honey" aria-hidden="true">Leave this empty <input type="text" name="_honey" tabindex="-1" autocomplete="off" /></label>
+            <div class="cf-actions">
+              <button class="btn btn-primary" type="submit">
+                <svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>Send message
+              </button>
+              <p class="cf-status" id="cf-status" role="status" aria-live="polite"></p>
+            </div>
+          </form>
+        </div>
+
         <aside class="notes" id="notes" aria-labelledby="notes-title">
           <h3 class="block-title" id="notes-title">Notes to the figures</h3>
           <ol class="notes-list">
-            <li id="note-1">NVIDIA, summer 2026 internship. Production forecasting model covering 17 enterprise verticals, about 15% of NVIDIA's ~$280B Data Center business.</li>
-            <li id="note-2">Klar, 2022 to 2023. Risk and financial analyses presented to institutional lenders, which secured a $100M credit facility.</li>
-            <li id="note-3">Kontempo, 2024 to 2025. CEO review time per company, before and after the multi-agent LLM workflow (specialist agents plus an agentic CRO reaching consensus).</li>
-            <li id="note-4">3M+ customers underwritten by Nubank's first-generation credit risk model (2020 to 2022) and ~1M approved under Klar's valuation-based framework (2022 to 2023), drawn at 1,000 people per dot.</li>
-            <li id="note-5">Foundational A/B test extending credit offers to previously rejected applicants, Nubank Mexico.</li>
-            <li id="note-6">Nubank, July 2023 to July 2024. Cohort models and driver analyses informing four quarterly earnings reports.</li>
-            <li id="note-7">Reduction in manual hours for recurring credit reporting after refactoring Scala queries on Databricks (Apache Spark).</li>
-            <li id="note-8">Defaults down 9% year over year while the portfolio grew about 300% year over year; credit fee revenue up 5x year over year.</li>
-            <li id="note-9">Baseline and final figures match the framework's example: 182,462 applicants, 45,615 bad and 136,847 good accounts.</li>
-            <li id="note-10">Illustrative arithmetic, not investment advice. Ignores taxes, contributions, and trading costs.</li>
-            <li id="note-11">DOL OFLC disclosure data, FY2025 and FY2026 through Q3. The explorer covers the highest-volume MBA-relevant occupations.</li>
-            <li id="note-12">setlist.fm log, 2012 to 2026. Festival sets count as separate shows.</li>
-            <li id="note-13">Spotify streaming history, 2013 to 2026. A listen counts at 30 seconds or more.</li>
+            <li id="note-1">The ledger visuals illustrate how each model works. The shapes are drawn for this page and contain no company data; results stay on my résumé.</li>
+            <li id="note-2">Baseline and final figures match the framework's public example: 182,462 applicants, 45,615 bad and 136,847 good accounts.</li>
+            <li id="note-3">Illustrative arithmetic, not investment advice. Ignores taxes, contributions, and trading costs.</li>
+            <li id="note-4">DOL OFLC disclosure data, FY2025 and FY2026 through Q3. The explorer covers the highest-volume MBA-relevant occupations.</li>
+            <li id="note-5">setlist.fm log, 2012 to 2026. Festival sets count as separate shows.</li>
+            <li id="note-6">Spotify streaming history, 2013 to 2026. A listen counts at 30 seconds or more.</li>
+            <li id="note-7">From Matthew Meehan's public recommendation on my LinkedIn profile.</li>
           </ol>
         </aside>
 
         <footer class="footer">
           <span>&copy; 2026 Jaime Laniado Cohen</span>
-          <span>Figures come from my résumé and project repositories. Exhibits marked illustrative run on sample data.</span>
+          <span>The ledger shows illustrations, not company data. Exhibits marked illustrative run on sample data.</span>
         </footer>
       </div>
     </section>

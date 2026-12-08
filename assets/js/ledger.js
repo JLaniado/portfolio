@@ -1,12 +1,13 @@
 /* The ledger: 4,000 dots that re-lay themselves for each chapter.
  *
- * Units are true in every layout and the caption always says what one dot is:
- *   hero      4,000 dots  = 3M+ Nubank customers + ~1M Klar customers (1,000 people each)
- *   nubank20  3,000 lit   = customers underwritten by the first-generation model
- *   klar22    1,000 red   = customers approved under the valuation-based framework
- *   scale     100,000-dot field = Nubank's 100M+ base, same unit; the 4,000 shrink into its corner
- *   kontempo  500 dots    = one per business that received a credit line
- *   nvidia    4,000 dots  = ~$280B Data Center business (~$70M each); 600 red = the ~15% forecast
+ * Every layout illustrates how that job's model works. The shapes are drawn
+ * for this page from a seeded random generator and carry no company data:
+ *   hero      a plain grid
+ *   nubank20  applicants ranked by score; below the cutoff dims, the A/B slice turns red
+ *   klar22    dots sized by expected value; negative value shrinks, top tenth red
+ *   cohorts   vintage triangle, one row per monthly cohort, red deepening with age
+ *   kontempo  businesses in five risk grades; the declined grade is red
+ *   nvidia    quarterly revenue stacked by vertical; forecast quarters red
  *
  * Motion runs only while a transition is in flight, then the loop stops.
  */
@@ -25,10 +26,32 @@
 
   const N = 4000;
   const COLS = 80, ROWS = 50;           // base grid, aspect 1.6
-  const FCOLS = 400, FROWS = 250;       // 100,000-dot field, same aspect
-  const NUBANK = 3000;                  // first 3,000 particles
-  const NV_CUT = 3400;                  // particles >= this are the NVIDIA 15%
-  const BUSINESSES = 500;
+  const FCOLS = 400, FROWS = 250;       // optional background field (unused by current layouts)
+
+  // seeded random, so the illustrations look the same on every visit
+  function seeded(seed) {
+    return () => {
+      seed |= 0; seed = (seed + 0x6d2b79f5) | 0;
+      let t = Math.imul(seed ^ (seed >>> 15), 1 | seed);
+      t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+      return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+    };
+  }
+  const rnd = seeded(20200601);
+  const SCORE = new Float32Array(4000), VALUE = new Float32Array(4000);
+  for (let i = 0; i < 4000; i++) {
+    SCORE[i] = rnd();
+    // skewed expected value: most small, a long positive tail, some negative
+    const u = rnd(), v = rnd();
+    VALUE[i] = Math.pow(u, 2.2) * 1.4 - 0.32 + (v - 0.5) * 0.12;
+  }
+  const rankBy = (arr) => {
+    const idx = Array.from(arr, (_, i) => i).sort((a, b) => arr[a] - arr[b]);
+    const rank = new Int32Array(arr.length);
+    idx.forEach((p, k) => { rank[p] = k; });
+    return rank;
+  };
+  const SCORE_RANK = rankBy(SCORE), VALUE_RANK = rankBy(VALUE);
 
   const rootStyle = getComputedStyle(document.documentElement);
   const DOT = rgb(rootStyle.getPropertyValue('--ink-dot').trim() || '#efe9de');
@@ -92,11 +115,9 @@
     fieldReady = false;
   }
 
-  function gridPos(i) {
-    // column-major so waves sweep left to right
-    if (i < NUBANK) return [Math.floor(i / ROWS), i % ROWS];
-    const k = i - NUBANK;
-    return [60 + Math.floor(k / ROWS), k % ROWS];
+  function gridPos(k) {
+    // column-major, so waves sweep left to right
+    return [Math.floor(k / ROWS), k % ROWS];
   }
 
   function buildField() {
@@ -118,6 +139,7 @@
   }
 
   /* ---------- layouts ---------- */
+  const hide = (i) => set(i, X[i], Y[i], 0, 0, C[i]);
   const layouts = {
     hero() {
       const cell = R.w / COLS, s = cell * 0.56;
@@ -127,56 +149,93 @@
       }
       return 0;
     },
+    // applicants ranked by score, lowest on the left
     nubank20() {
       const cell = R.w / COLS, s = cell * 0.56;
+      const CUT = 24, AB = 18; // columns below CUT are declined; AB..CUT-1 is the test slice
       for (let i = 0; i < N; i++) {
-        const [c, r] = gridPos(i);
-        const on = i < NUBANK;
-        set(i, R.x + (c + 0.5) * cell, R.y + (r + 0.5) * cell, s, on ? 0.95 : 0.12, 0);
+        const [c, r] = gridPos(SCORE_RANK[i]);
+        const declined = c < CUT, test = c >= AB && c < CUT;
+        set(i, R.x + (c + 0.5) * cell, R.y + (r + 0.5) * cell, s, test ? 1 : declined ? 0.16 : 0.92, test ? 1 : 0);
       }
       return 0;
     },
+    // same ranking idea, now by expected value, with size showing the value
     klar22() {
-      const cell = R.w / (COLS + 2), s = cell * 0.56;
-      const offY = (R.h - ROWS * cell) / 2;
+      const cell = R.w / COLS;
+      const vmax = 1.1;
       for (let i = 0; i < N; i++) {
-        const [c, r] = gridPos(i);
-        const klar = i >= NUBANK;
-        const cx = c + (klar ? 2 : 0);
-        set(i, R.x + (cx + 0.5) * cell, R.y + offY + (r + 0.5) * cell, s, klar ? 1 : 0.3, klar ? 1 : 0);
+        const k = VALUE_RANK[i];
+        const [c, r] = gridPos(k);
+        const v = VALUE[i];
+        const top = k >= N * 0.9;
+        const s = v <= 0 ? cell * 0.18 : cell * (0.3 + 0.52 * Math.min(v / vmax, 1));
+        set(i, R.x + (c + 0.5) * cell, R.y + (r + 0.5) * cell, s, v <= 0 ? 0.18 : top ? 1 : 0.9, top ? 1 : 0);
       }
       return 0;
     },
-    scale() {
-      const f = R.w / FCOLS, s = Math.max(f * 0.78, 1);
-      for (let i = 0; i < N; i++) {
-        const [c, r] = gridPos(i);
-        set(i, R.x + (c + 0.5) * f, R.y + (r + 0.5) * f, s, 1, 1);
-      }
-      return 1;
-    },
-    kontempo() {
-      const kc = 25, kr = 20;
-      const cell = Math.min(R.w / kc, R.h / kr);
-      const ox = R.x + (R.w - kc * cell) / 2, oy = R.y + (R.h - kr * cell) / 2;
-      const s = cell * 0.46;
-      for (let i = 0; i < N; i++) {
-        if (i < BUSINESSES) {
-          const c = Math.floor(i / kr), r = i % kr;
-          set(i, ox + (c + 0.5) * cell, oy + (r + 0.5) * cell, s, 1, 1);
-        } else {
-          set(i, X[i], Y[i], 0, 0, C[i]);
+    // vintage triangle: row = cohort, column = months on book
+    cohorts() {
+      const cell = R.w / COLS, s = cell * 0.6;
+      const cr = seeded(2023);
+      const tilt = new Float32Array(ROWS);
+      for (let r = 0; r < ROWS; r++) tilt[r] = 0.75 + cr() * 0.5;
+      let k = 0;
+      for (let r = 0; r < ROWS; r++) {
+        const len = Math.max(1, Math.round(COLS - r * 1.56));
+        for (let c = 0; c < len && k < N; c++, k++) {
+          const age = Math.min(1, Math.pow(c / 64, 1.25) * tilt[r]);
+          set(k, R.x + (c + 0.5) * cell, R.y + (r + 0.5) * cell, s, 0.3 + 0.7 * age, age);
         }
       }
+      for (; k < N; k++) hide(k);
       return 0;
     },
+    // businesses in five risk grades, ten across, stacked from the baseline
+    kontempo() {
+      const GRADES = [96, 142, 128, 84, 50], W = 10, GAP = 3;
+      const cols = GRADES.length * W + (GRADES.length - 1) * GAP;
+      const maxRows = Math.ceil(Math.max(...GRADES) / W);
+      const cell = Math.min(R.w / cols, R.h / (maxRows + 1));
+      const ox = R.x + (R.w - cols * cell) / 2;
+      const base = R.y + R.h - cell * 0.5;
+      const s = cell * 0.62;
+      let k = 0;
+      GRADES.forEach((n, g) => {
+        const gx = ox + g * (W + GAP) * cell;
+        const declined = g === GRADES.length - 1;
+        for (let j = 0; j < n; j++, k++) {
+          const c = j % W, r = Math.floor(j / W);
+          set(k, gx + (c + 0.5) * cell, base - r * cell, s, declined ? 1 : 0.92, declined ? 1 : 0);
+        }
+      });
+      for (; k < N; k++) hide(k);
+      return 0;
+    },
+    // quarterly revenue stacked by vertical; the last four quarters are the forecast
     nvidia() {
-      const cell = R.w / COLS, s = cell * 0.56;
-      for (let i = 0; i < N; i++) {
-        const [c, r] = gridPos(i);
-        const lit = i >= NV_CUT;
-        set(i, R.x + (c + 0.5) * cell, R.y + (r + 0.5) * cell, s, lit ? 1 : 0.34, lit ? 1 : 0);
+      const Q = 16, W = 4, GAP = 1, FORECAST = 12;
+      const cols = Q * (W + GAP) - GAP;
+      const heights = [];
+      for (let q = 0; q < Q; q++) heights.push(Math.round(5 + 40 * Math.pow(q / (Q - 1), 1.7)));
+      const cell = Math.min(R.w / cols, R.h / (Math.max(...heights) + 1));
+      const ox = R.x + (R.w - cols * cell) / 2;
+      const base = R.y + R.h - cell * 0.5;
+      const s = cell * 0.6;
+      const SHARE = [0.42, 0.28, 0.18, 0.12], ALPHA = [0.95, 0.68, 0.48, 0.32];
+      let k = 0;
+      for (let q = 0; q < Q; q++) {
+        const h = heights[q], qx = ox + q * (W + GAP) * cell;
+        const fc = q >= FORECAST;
+        let band = 0, acc = SHARE[0];
+        for (let r = 0; r < h; r++) {
+          while (band < SHARE.length - 1 && r >= Math.round(h * acc)) { band++; acc += SHARE[band]; }
+          for (let c = 0; c < W && k < N; c++, k++) {
+            set(k, qx + (c + 0.5) * cell, base - r * cell, s, ALPHA[band], fc ? 1 : 0);
+          }
+        }
       }
+      for (; k < N; k++) hide(k);
       return 0;
     }
   };

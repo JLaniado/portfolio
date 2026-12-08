@@ -1,6 +1,6 @@
 # Design system
 
-The site should read like a well-made annual report written by one person: quiet chrome, exact numbers, and one moment people remember. That moment is the ledger at the top.
+The site should read like a well-made annual report written by one person: quiet chrome, careful words, and one moment people remember. That moment is the ledger at the top.
 
 ## Direction
 
@@ -44,16 +44,18 @@ All text pairs were checked at 4.5:1 or better. The accent marks one thing per v
 
 4,000 particles drawn with `fillRect` on one canvas, DPR capped at 2. Each chapter is a layout function that sets a target position, size, opacity, and color mix for every particle. Transitions run about 1.1 seconds with an ease-out and a left-to-right wave delay, and the animation loop stops once everything settles. With reduced motion, layouts snap.
 
-| Step | Unit | What happens |
-|---|---|---|
-| Hero | 1,000 people | 3,000 Nubank dots and 1,000 Klar dots ink in |
-| Nubank 2020 | 1,000 customers | the 3,000 stay lit, Klar dims |
-| Klar 2022 | 1,000 customers | the 1,000 split off and turn accent |
-| Nubank 2023 | 1,000 customers | a 100,000-dot field fades in; the 4,000 shrink into its corner |
-| Kontempo 2024 | 1 business | 500 larger dots, one per business with a credit line |
-| NVIDIA 2026 | ~$70M of revenue | 4,000 dots for ~$280B; the 600 the model forecasts turn accent |
+Every layout is an illustration of how a model works, drawn from seeded random numbers. None of it is company data: no customer counts, revenue, or funding appear anywhere on the page.
 
-The caption under the canvas always names the unit, so no layout overstates a number.
+| Step | Key | What it shows |
+|---|---|---|
+| Hero | Illustration | a plain grid |
+| Nubank 2020 | 1 applicant | applicants ranked by score; below the cutoff dims, the A/B test slice turns accent |
+| Klar 2022 | 1 applicant | dots sized by expected value; the most valuable tenth turns accent |
+| Nubank 2023 | 1 cohort-month | a vintage triangle; accent deepens as losses mature |
+| Kontempo 2024 | 1 business | five risk grades from the scorecard; the declined grade turns accent |
+| NVIDIA 2026 | Illustration | sixteen quarters stacked by vertical; the forecast quarters turn accent |
+
+Each caption starts with "Illustration." so no reader takes a shape for a real number.
 
 ## Charts
 
@@ -77,4 +79,4 @@ One accent per chart, thin marks, a recessive grid, direct labels only where the
 - Verdict first, numbers inside sentences, plain words.
 - No em or en dashes, no "not X but Y", no arrows in text, straight quotes, Oxford comma.
 - Headlines and labels end without a period.
-- Every figure on the page traces to a note or to the résumé.
+- Every figure on the page traces to a note. Company results (customers, revenue, funding, model metrics) stay on the résumé and off the page.

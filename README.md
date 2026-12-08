@@ -2,7 +2,7 @@
 
 Personal site for Jaime Laniado Cohen: Tepper MBA 2027, joining NVIDIA Data Center FP&A. One page, flat HTML, CSS, and JavaScript, no build step, ready for GitHub Pages.
 
-The page opens on a ledger: one canvas of 4,000 dots that re-lays itself for each chapter of the career story, with every dot standing for a real unit (1,000 customers, one business, about $70M of revenue). After that come the full record, four working exhibits, a music section built from setlist.fm and Spotify data, and contact.
+The page opens on a ledger: one canvas of 4,000 dots that re-lays itself for each chapter of the career story, each layout an illustration of how the model in that chapter works, drawn without company data. After that come the full record, four working exhibits, a music section built from setlist.fm and Spotify data, and contact with a message form.
 
 ## Local preview
 
@@ -37,6 +37,7 @@ docs/                      design system, content sources, and open items
 
 - Copy lives in `index.html`. Each figure with a footnote points at a numbered note in the "Notes to the figures" list at the bottom; keep the numbers in step.
 - Chapter captions and dot units are `data-caption` and `data-key` on each `.step`. Layouts are in `ledger.js` under `layouts`.
+- The contact form posts to FormSubmit (formsubmit.co), which forwards messages to the Tepper address. The address is assembled from `data-u` and `data-d` on `#contact-form`.
 - Exhibit data (rules, segment sizes, concert counts, top artists) sits at the top of each block in `exhibits.js`.
 - Colors and type are CSS custom properties at the top of `site.css`. Ink and paper themes swap as sections cross the middle of the screen.
 - Writing rules for the copy are in `docs/DESIGN.md`.

@@ -2,18 +2,11 @@
 
 Every number on the page comes from one of the sources below. If a figure changes, update it in `index.html`, in the matching note, and here.
 
-## Career figures
+## Career copy
 
-| Figure | Where it appears | Source |
-|---|---|---|
-| ~15% of a ~$280B Data Center business, 17 verticals, yearly to monthly refresh | hero, NVIDIA chapter, record, note 1 | résumé, NVIDIA 2026 |
-| $100M credit facility, ~1M customers approved | hero, Klar chapter, record, note 2 | résumé, Klar 2022 to 2023 |
-| CEO review 25 to 4 minutes, 0.78 AUC, $6M a month, defaults down 9% YoY at ~300% growth, 5x fee revenue, 500+ businesses | hero, Kontempo chapter, record, notes 3 and 8 | résumé, Kontempo 2024 to 2025 |
-| 3M+ customers, 16% portfolio growth, 4.8% margin | Nubank 2020 chapter, record, note 5 | résumé, Nubank 2020 to 2022 |
-| 100M+ customer base, four earnings reports, 92% fewer manual hours | Nubank 2023 chapter, record, notes 6 and 7 | résumé, Nubank 2023 to 2024 |
-| Kontempo raised US$32.7M; Klar raised ~US$350M with 3M customers in 4 years | chapter and record copy | résumé |
+The career chapters and the record describe what the work was and how it was built. They carry no company results: no customer counts, revenue, funding, AUC, or percentage improvements. Those stay on the résumé, which is shared directly. The ledger drawings are illustrations from seeded random numbers (note 1).
 
-The Kontempo quote ("Very bright, analytical, asks great questions.") is attributed to Matthew Meehan, Founder and CEO. Confirm he is happy to be quoted before the site goes public.
+The Kontempo quote ("Very bright, analytical, asks great questions.") is from Matthew Meehan's public LinkedIn recommendation (note 7).
 
 ## Exhibits
 
@@ -33,7 +26,8 @@ The Kontempo quote ("Very bright, analytical, asks great questions.") is attribu
 
 Common sense applied to everything pulled from the résumé and personal notes:
 
-- No home address, personal phone, or personal email on the page. Contact is the Tepper address, assembled by script so simple scrapers miss it. (The résumé PDF still carries a phone number; swap in a version without it if you prefer.)
+- No home address, phone, or personal email, on the page or in the résumé PDF. Contact is a message form plus the Tepper address, assembled by script so simple scrapers miss it.
+- No company figures: customers, revenue, funding, or model metrics from past employers.
 - No visa or sponsorship status, health data, family or relationship details, government IDs, or private notes about other people.
 - No dates or venues of upcoming plans. Concert and streaming data appear only as totals and rankings.
 - No salary, compensation, or offer details.

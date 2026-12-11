@@ -16,7 +16,7 @@ Then open http://localhost:8000.
 
 ## Deployment
 
-GitHub Pages from `main`, root folder: Settings, Pages, Source `main` / `(root)`. The site expects to live at `https://jlaniado.github.io/portfolio/` (canonical URL and Open Graph image in `index.html` point there). `.nojekyll` is in place so files are served as is.
+GitHub Pages from `main`, root folder: Settings, Pages, Source `main` / `(root)`. The custom domain is `jlaniado.com` (the `CNAME` file; DNS is on Cloudflare). The canonical URL and Open Graph image in `index.html` point there. `.nojekyll` is in place so files are served as is.
 
 ## Structure
 

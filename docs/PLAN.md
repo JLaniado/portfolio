@@ -15,7 +15,7 @@ The site is live on GitHub Pages from `main`. It is one page: the ledger with se
 1. Activate the forms. The first message sent through it triggers a FormSubmit confirmation email to the Tepper inbox; click the link once. FormSubmit then offers a random alias that can replace the address in `data-u` and `data-d`.
 2. Older commits in this public repository still contain the phone number, the removed figures, and the résumé PDF. Purging them needs a history rewrite and a force push. Back up the full history first (see below), then decide.
 3. Send official SVG logos for Kontempo, Klar, and Deloitte to replace the lettered placeholders in the hero.
-4. Finish the custom domain (jlaniado.com): Cloudflare DNS records, then the custom domain setting in GitHub Pages, then update `og:url`, `og:image`, and the canonical link.
+4. Finish the custom domain (jlaniado.com): GitHub Pages already has it; add the Cloudflare DNS records, wait for the certificate, then turn on Enforce HTTPS.
 5. Check the Open Graph card with a link preview (LinkedIn's Post Inspector works).
 
 ## Next steps worth doing

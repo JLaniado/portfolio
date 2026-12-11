@@ -21,6 +21,7 @@
   <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="assets/css/site.css" />
   <script>document.documentElement.classList.add('js');</script>
+  <link rel="preconnect" href="https://formsubmit.co" crossorigin />
 </head>
 <body>
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -49,7 +50,7 @@
         <a href="#contact" data-section="contact">Contact</a>
       </nav>
       <div class="nav-actions">
-        <a class="btn btn-quiet btn-sm" href="#resume-request"><span class="nav-req-long">Request résumé</span><span class="nav-req-short">Résumé</span></a>
+        <a class="btn btn-quiet btn-sm" href="#message"><span class="nav-req-long">Request résumé</span><span class="nav-req-short">Résumé</span></a>
         <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-sheet" aria-label="Open menu">
           <svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg>
         </button>
@@ -76,7 +77,7 @@
           <span class="ledger-caption-text" id="ledger-caption-text"></span>
         </div>
         <div class="ledger-progress" id="ledger-progress">
-          <span></span><span></span><span></span><span></span><span></span><span></span>
+          <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
         </div>
       </div>
 
@@ -103,12 +104,16 @@
               <a class="btn btn-primary" href="#ch-2020">
                 Read the ledger<svg class="icon" aria-hidden="true"><use href="#i-down"/></svg>
               </a>
-              <a class="btn btn-ghost" href="#resume-request">Request my résumé</a>
+              <a class="btn btn-ghost" href="#message">Request my résumé</a>
             </div>
             <div class="hero-firms">
               <p class="hero-firms-label">Where I've worked</p>
               <ul>
-                <li>NVIDIA</li><li>Kontempo</li><li>Nubank</li><li>Klar</li><li>Deloitte</li>
+                <li><a href="#ch-2026"><svg class="firm-mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.948 8.798v-1.43a6.7 6.7 0 0 1 .424-.018c3.922-.124 6.493 3.374 6.493 3.374s-2.774 3.851-5.75 3.851c-.398 0-.787-.062-1.158-.185v-4.346c1.528.185 1.837.857 2.747 2.385l2.04-1.714s-1.492-1.952-4-1.952a6.016 6.016 0 0 0-.796.035m0-4.735v2.138l.424-.027c5.45-.185 9.01 4.47 9.01 4.47s-4.08 4.964-8.33 4.964c-.37 0-.733-.035-1.095-.097v1.325c.3.035.61.062.91.062 3.957 0 6.82-2.023 9.593-4.408.459.371 2.34 1.263 2.73 1.652-2.633 2.208-8.772 3.984-12.253 3.984-.335 0-.653-.018-.971-.053v1.864H24V4.063zm0 10.326v1.131c-3.657-.654-4.673-4.46-4.673-4.46s1.758-1.944 4.673-2.262v1.237H8.94c-1.528-.186-2.73 1.245-2.73 1.245s.68 2.412 2.739 3.11M2.456 10.9s2.164-3.197 6.5-3.533V6.201C4.153 6.59 0 10.653 0 10.653s2.35 6.802 8.948 7.42v-1.237c-4.84-.6-6.492-5.936-6.492-5.936z"/></svg><span>NVIDIA</span></a></li>
+                <li><a href="#ch-2024"><span class="firm-mark firm-mono" aria-hidden="true">K</span><span>Kontempo</span></a></li>
+                <li><a href="#ch-2020"><svg class="firm-mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.2795 5.4336c-1.1815 0-2.1846.4628-2.9432 1.252h-.002c-.0541-.0022-.1074-.002-.162-.002-1.5436 0-2.9925.8835-3.699 2.2559-.3088.5996-.4234 1.2442-.459 1.9003-.0321.589 0 1.1863 0 1.7696v5.6523H3.184s.0022-2.784 0-5.1777c-.0014-1.6112-.0118-3.0471 0-3.3418.056-1.3937.4372-2.3053 1.1484-3.0508 2.3585.0018 3.8852 1.6091 3.9705 4.168.0196.5874.0254 3.7304.0254 3.7304v3.672h3.1678v-4.965c0-1.5007.0127-2.8006-.0918-3.6952-.292-2.5-1.821-4.168-4.1248-4.168zm8.3903.3008l-3.166.0039v4.9648c0 1.5009-.0127 2.8007.0919 3.6953.2921 2.5001 1.821 4.168 4.1248 4.168 1.1815 0 2.1846-.4628 2.9432-1.252.0003-.0003.0016.0004.002 0 .0542.0023.1093.002.164.002 1.5435 0 2.9905-.8835 3.6971-2.2558.3088-.5997.4233-1.2442.459-1.9004.032-.5889 0-1.1862 0-1.7695V5.7383H20.816s-.0022 2.784 0 5.1777c.0015 1.6113.0119 3.047 0 3.3418-.056 1.3935-.4372 2.3053-1.1483 3.0508-2.3586-.0018-3.8853-1.6091-3.9706-4.168-.0196-.5874-.0273-2.0437-.0273-3.7324Z"/></svg><span>Nubank</span></a></li>
+                <li><a href="#ch-2022"><span class="firm-mark firm-mono" aria-hidden="true">K</span><span>Klar</span></a></li>
+                <li><a href="#record-deloitte"><span class="firm-mark firm-mono" aria-hidden="true">D</span><span>Deloitte</span></a></li>
               </ul>
             </div>
             <p class="sr-only">Visual: a grid of dots that each chapter redraws to illustrate how that model works. The shapes are illustrative and contain no company data.</p>
@@ -125,6 +130,7 @@
             <p>I joined the credit strategy and underwriting squad when Nubank's credit card in Mexico was still new, and developed its first-generation credit risk model.</p>
             <p>I also evaluated a foundational A/B test that extended offers to applicants Nubank had previously rejected, monitored customer cohorts, and proposed underwriting and initial-limit policies.</p>
             <p class="chapter-tools"><span>Tools</span>SQL, Python, Apache Spark</p>
+            <p class="chapter-links"><a class="link" href="https://www.linkedin.com/feed/update/urn:li:ugcPost:6874732289729941504" target="_blank" rel="noopener">See it on LinkedIn<svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a></p>
             <p class="sr-only">Visual: dots sorted by score, with those below the cutoff dimmed and a red band just below the cutoff for the A/B test.</p>
           </div>
         </article>
@@ -139,6 +145,7 @@
             <p>At Klar, a Mexican digital bank, I built a valuation-based underwriting framework: approve an applicant when their expected value to the bank is positive. It ran on ETL pipelines I wrote in SQL and dbt, with curated tables in S3 and Redshift.</p>
             <p>I prepared risk and financial analyses for institutional lenders, and turned A/B test results into pricing and credit-limit elasticity curves, then used DCF-based optimization to maximize risk-adjusted margin.</p>
             <p class="chapter-tools"><span>Tools</span>SQL, dbt, Amazon S3, Redshift, Python</p>
+            <p class="chapter-links"><a class="link" href="https://www.linkedin.com/feed/update/urn:li:ugcPost:6960028684535693312" target="_blank" rel="noopener">See it on LinkedIn<svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a></p>
             <p class="sr-only">Visual: dots of different sizes for expected value, with negative-value applicants shrunk away and the top tenth in red.</p>
           </div>
         </article>
@@ -153,6 +160,7 @@
             <p>I went back to Nubank to own the credit guidance pipeline for the Mexican credit card. My cohort models and driver analyses informed quarterly earnings reports, and I partnered with Finance and Investor Relations on the earnings-call narrative.</p>
             <p>Every month I produced the Risk Appetite Statement KPIs that the CRO and senior leadership reviewed. I also refactored the Scala queries on Databricks into modular, unit-tested functions, which took most of the manual work out of recurring reporting.</p>
             <p class="chapter-tools"><span>Tools</span>Scala, Apache Spark, Databricks, Python</p>
+            <p class="chapter-links"><a class="link" href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7087506557751480320" target="_blank" rel="noopener">See it on LinkedIn<svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a></p>
             <p class="sr-only">Visual: a staircase of dots, one row per monthly cohort, shading toward red as each cohort ages.</p>
           </div>
         </article>
@@ -167,6 +175,7 @@
             <p>Kontempo is an early-stage B2B buy now, pay later fintech. I ran the whole credit function: the KYC and KYB process, the policies and models, and the credit committee that assigned credit lines to small and mid-size businesses.</p>
             <p>I built a multi-agent LLM workflow, with specialist agents and an agentic CRO that reach consensus, to parse unstructured SME financials, which made the CEO's review of each company much faster. My scorecard combined decision-tree cutoffs with logistic regression, and I built the profitability and unit economics forecasts with the CEO and Finance that shaped capital strategy.</p>
             <p class="chapter-tools"><span>Tools</span>Python, LLM agents, logistic regression, decision trees</p>
+            <p class="chapter-links"><a class="link" href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7313308396454060032" target="_blank" rel="noopener">See it on LinkedIn<svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a></p>
             <figure class="quote">
               <blockquote><p>Very bright, analytical, asks great questions.</p></blockquote>
               <figcaption>Matthew Meehan, Founder and CEO, Kontempo, in a LinkedIn recommendation<sup><a class="fn" href="#note-7" data-note="7">7</a></sup></figcaption>
@@ -175,7 +184,23 @@
           </div>
         </article>
 
-        <!-- Step 5: NVIDIA 2026 -->
+        <!-- Step 5: Tepper 2025 -->
+        <article class="step" id="ch-2025" data-layout="tepper"
+                 data-key="1 course"
+                 data-caption="Each block is one course, grouped by term. Red is the last semester, still ahead.">
+          <div class="step-body chapter">
+            <p class="chapter-meta"><span class="chapter-year">2025</span><span>Carnegie Mellon, Pittsburgh</span><span>MBA, Tepper School of Business</span></p>
+            <h2 class="chapter-title">Learning finance, then teaching it</h2>
+            <p>After five years of building credit models, I came to Tepper for the full-time MBA because it treats analytics and AI as part of management. I wanted to add corporate finance, strategy, and leading people to what I already knew about models.</p>
+            <p>I graduate in May 2027 with concentrations in AI in Business and Organizational Behavior, and a track in Business Analytics. Outside class I'm a teaching assistant for Finance I and Finance II and a tutor, president of the Adam Smith Society, and VP of the Jewish Business Association.</p>
+            <p>The lesson I'll take to NVIDIA comes from the organizational side: a better model only changes a decision when the people who own that decision understand it and trust it.</p>
+            <p class="chapter-tools"><span>Courses I lean on</span>Finance I and II, Optimization, Debt Markets, AI Methods for Social and Visual Data, People Analytics, and a Business Analytics capstone</p>
+            <p class="chapter-links"><a class="link" href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7461557250965286913" target="_blank" rel="noopener">See it on LinkedIn<svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a></p>
+            <p class="sr-only">Visual: blocks of dots, one per course, stacked in columns by term, with the final semester in red.</p>
+          </div>
+        </article>
+
+        <!-- Step 6: NVIDIA 2026 -->
         <article class="step" id="ch-2026" data-layout="nvidia"
                  data-key="Illustration"
                  data-caption="Illustration. Quarterly revenue stacked by vertical. The red quarters are the forecast, reconciled so the verticals add up to the total.">
@@ -185,6 +210,7 @@
             <p>I joined the Data Center FP&amp;A team and built a production model that projects quarterly GPU revenue and product mix by enterprise vertical. It uses hierarchical time-series reconciliation, so the vertical forecasts add up to a consistent total.</p>
             <p>I also automated the pipeline that refreshes the long-range forecast. I return full-time in 2027.</p>
             <p class="chapter-tools"><span>Tools</span>Python, hierarchical time-series reconciliation, AI engineering</p>
+            <p class="chapter-links"><a class="link" href="https://www.linkedin.com/feed/update/urn:li:share:7447123093057187840" target="_blank" rel="noopener">See it on LinkedIn<svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a></p>
             <p class="sr-only">Visual: stacked columns of dots by quarter, with the forecast quarters in red.</p>
           </div>
         </article>
@@ -231,6 +257,34 @@
               <div>
                 <h3>Tools</h3>
                 <p>Python, hierarchical time-series reconciliation, AI engineering</p>
+              </div>
+            </div>
+          </details>
+
+          <details class="lt-row" role="listitem">
+            <summary>
+              <span class="lt-years">2025 to 2027</span>
+              <span class="lt-firm">Carnegie Mellon, Tepper</span>
+              <span class="lt-role">MBA Candidate and Graduate Teaching Assistant</span>
+              <span class="lt-loc">Pittsburgh, PA</span>
+              <svg class="icon lt-chev" aria-hidden="true"><use href="#i-chevron"/></svg>
+            </summary>
+            <div class="lt-body">
+              <div>
+                <h3>Scope</h3>
+                <p>Full-time MBA, STEM designated, graduating May 2027. Concentrations in AI in Business and Organizational Behavior, with a track in Business Analytics. Teaching assistant for Finance I and Finance II, and a tutor.</p>
+              </div>
+              <div>
+                <h3>Leadership</h3>
+                <ul>
+                  <li>President, Adam Smith Society, Tepper chapter</li>
+                  <li>VP, Jewish Business Association</li>
+                  <li>MBA Merit Scholarship and LunaCap Foundation Scholar</li>
+                </ul>
+              </div>
+              <div>
+                <h3>Courses</h3>
+                <p>Core: Finance I and II, Accounting, Managerial Accounting, Statistics, Managerial Economics, Operations Management, Marketing Management, Corporate Strategy, Optimization, Managing People and Teams, Negotiations, Ethics and Leadership. Electives so far: Debt Markets, Global Economics, Statistical Decision Making, Data Visualization, AI Methods for Social and Visual Data, End-to-End Business Analytics, People Analytics, Managing Networks and Organizations, Leveraging Intellectual Capital, Technology Strategy, Trade and Investment Strategy, Funding Early Stage Ventures, Acting for Business. Last semester: Investment Analysis, Organizational Power and Influence, Business Language Analytics, AI for Smarter Operations, AI Ethics and Humanity, Product Management Essentials, Health Systems, Web Application Development, and the Business Analytics capstone.</p>
               </div>
             </div>
           </details>
@@ -348,7 +402,7 @@
             </div>
           </details>
 
-          <details class="lt-row" role="listitem">
+          <details class="lt-row" id="record-deloitte" role="listitem">
             <summary>
               <span class="lt-years">2019</span>
               <span class="lt-firm">Deloitte</span>
@@ -370,6 +424,7 @@
               <div>
                 <h3>Tools</h3>
                 <p>Market analysis</p>
+                <p class="lt-link"><a class="link" href="https://www.linkedin.com/feed/update/urn:li:share:6565610123203485696" target="_blank" rel="noopener">See it on LinkedIn<svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a></p>
               </div>
             </div>
           </details>
@@ -381,7 +436,7 @@
             <dl class="edu">
               <div>
                 <dt>Carnegie Mellon University, Tepper School of Business</dt>
-                <dd>MBA, STEM designated, May 2027. Finance, Business Analytics, and Strategy. President of the Adam Smith Society chapter; Graduate Finance Association; Business and Technology Club; Graduate Teaching Assistant. MBA Merit Scholarship and LunaCap Foundation Scholar.</dd>
+                <dd>MBA, STEM designated, May 2027. Concentrations in AI in Business and Organizational Behavior; Business Analytics track. Teaching assistant for Finance I and II. President of the Adam Smith Society chapter; VP of the Jewish Business Association. MBA Merit Scholarship and LunaCap Foundation Scholar.</dd>
               </div>
               <div>
                 <dt>Tecnológico de Monterrey</dt>
@@ -476,19 +531,8 @@
             </p>
           </div>
 
-          <div class="panel frame frame-shot" data-embed="demos/gael.html" data-embed-title="Gael interactive demo" data-embed-height="880">
-            <div class="frame-poster">
-              <picture>
-                <source srcset="assets/img/projects/gael-preview.webp" type="image/webp" />
-                <img class="frame-shot-img" src="assets/img/projects/gael-preview.jpg" alt="Gael's dashboard: portfolio overview across three brokers with total value, unrealized P&amp;L, allocation by strategy, and two strategies flagged for action" width="1600" height="1000" loading="lazy" decoding="async" />
-              </picture>
-              <div class="frame-shot-bar">
-                <p>The full interface, running on a sample ledger of six ETFs across three brokers</p>
-                <button class="btn btn-primary embed-load" type="button">
-                  <svg class="icon" aria-hidden="true"><use href="#i-play"/></svg>Run the demo
-                </button>
-              </div>
-            </div>
+          <div class="panel frame frame-app">
+            <iframe src="demos/gael.html" title="Gael interactive demo" loading="lazy" style="--h: 880px"></iframe>
           </div>
           <p class="panel-note">Interactive recreation with a fabricated sample ledger. The real app is a local-first Electron, FastAPI, and SQLite tool that runs on my machine.</p>
         </article>
@@ -563,26 +607,21 @@
             </dl>
           </div>
 
-          <div class="panel frame frame-tall" data-embed="https://jlaniado.github.io/h1b_analysis/" data-embed-title="H-1B and PERM Sponsorship Explorer" data-embed-height="920">
-            <div class="frame-poster">
-              <div class="frame-poster-inner">
-                <p class="frame-poster-title">Sponsorship Explorer</p>
-                <p class="frame-poster-sub">Employer leaderboard with certification rate, real-new-position share, and H-1B to green card pipeline status</p>
-                <button class="btn btn-primary embed-load" type="button">
-                  <svg class="icon" aria-hidden="true"><use href="#i-play"/></svg>Load it here
-                </button>
-              </div>
-            </div>
+          <div class="panel frame frame-app frame-tall">
+            <iframe src="https://jlaniado.github.io/h1b_analysis/" title="H-1B and PERM Sponsorship Explorer" loading="lazy" style="--h: 920px"></iframe>
           </div>
         </article>
 
         <div class="also reveal">
-          <h3 class="block-title">Also built</h3>
-          <a class="also-row" href="https://jlaniado.github.io/parents-are-human/" target="_blank" rel="noopener">
-            <span class="also-name">Parents Are Human, web edition</span>
-            <span class="also-desc">An unofficial, bilingual web version of a conversation card game, with four shuffled decks and history. React, TypeScript, Vite.</span>
-            <span class="also-go">Play it<svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></span>
-          </a>
+          <div class="also-copy">
+            <h3 class="block-title">Also built</h3>
+            <p class="also-name">Parents Are Human, web edition</p>
+            <p class="also-desc">An unofficial, bilingual web version of a conversation card game, with four shuffled decks and a history of the cards you've drawn. Built with React, TypeScript, and Vite, and made for phones, so it runs here at phone size. Tap a deck to draw.</p>
+            <a class="link" href="https://jlaniado.github.io/parents-are-human/" target="_blank" rel="noopener">Open it full screen<svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a>
+          </div>
+          <div class="phone">
+            <iframe src="https://jlaniado.github.io/parents-are-human/" title="Parents Are Human, web edition" loading="lazy"></iframe>
+          </div>
         </div>
       </div>
     </section>
@@ -623,16 +662,8 @@
             <h3 class="block-title">The band</h3>
             <p class="band-lede">I co-founded an indie rock band and write songs for it. It has more than 10,000 fans.</p>
           </div>
-          <div class="panel frame frame-spotify" data-embed="https://open.spotify.com/embed/playlist/0ehiK06s3d0YIN95HrJzvj?utm_source=generator&amp;theme=0" data-embed-title="The band's playlist on Spotify" data-embed-height="352" data-embed-allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture">
-            <div class="frame-poster">
-              <div class="frame-poster-inner">
-                <p class="frame-poster-title">The band on Spotify</p>
-                <p class="frame-poster-sub">Spotify's player loads only when you ask for it</p>
-                <button class="btn btn-primary embed-load" type="button">
-                  <svg class="icon" aria-hidden="true"><use href="#i-play"/></svg>Load the playlist
-                </button>
-              </div>
-            </div>
+          <div class="panel frame frame-spotify">
+            <iframe src="https://open.spotify.com/embed/playlist/0ehiK06s3d0YIN95HrJzvj?utm_source=generator&amp;theme=0" title="The band's playlist on Spotify" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
           </div>
         </div>
 
@@ -672,12 +703,13 @@
           </figure>
         </div>
 
-        <div class="contact-form reveal" id="resume-request">
+        <div class="contact-form reveal" id="message">
           <div class="contact-form-copy">
-            <h3 class="block-title">Request my résumé</h3>
-            <p>I send my résumé by email. Leave your details and I'll review the request and reply with a copy.</p>
+            <h3 class="block-title">Send me a message</h3>
+            <p>It goes straight to my inbox, and I reply from my Tepper address.</p>
+            <p>I share my résumé by email. Tick the box and I'll review the request and send you a copy.</p>
           </div>
-          <form class="panel cf" id="resume-form" data-u="jlaniado" data-d="tepper.cmu.edu" data-subject="Résumé request from" data-sent="Thanks. I review each request myself and will reply by email." novalidate>
+          <form class="panel cf" id="contact-form" data-u="jlaniado" data-d="tepper.cmu.edu" novalidate>
             <div class="cf-row">
               <label class="cf-field">
                 <span>Name</span>
@@ -690,48 +722,34 @@
             </div>
             <div class="cf-row">
               <label class="cf-field">
-                <span>Company or school</span>
-                <input type="text" name="organization" autocomplete="organization" required maxlength="160" />
+                <span>What's this about?</span>
+                <select name="topic" required>
+                  <option value="" selected disabled>Choose one</option>
+                  <option>A role or recruiting</option>
+                  <option>A copy of my résumé</option>
+                  <option>Coffee chat or advice</option>
+                  <option>Tepper or the MBA</option>
+                  <option>Music or the band</option>
+                  <option>Something else</option>
+                </select>
               </label>
               <label class="cf-field">
-                <span>Role you're hiring for <em>(optional)</em></span>
-                <input type="text" name="role" maxlength="160" />
-              </label>
-            </div>
-            <label class="cf-honey" aria-hidden="true">Leave this empty <input type="text" name="_honey" tabindex="-1" autocomplete="off" /></label>
-            <div class="cf-actions">
-              <button class="btn btn-primary" type="submit">
-                <svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>Send request
-              </button>
-              <p class="cf-status" role="status" aria-live="polite"></p>
-            </div>
-          </form>
-        </div>
-
-        <div class="contact-form contact-form-next reveal">
-          <div class="contact-form-copy">
-            <h3 class="block-title">Send a message</h3>
-            <p>It goes straight to my inbox. Leave an email address if you'd like a reply.</p>
-          </div>
-          <form class="panel cf" id="contact-form" data-u="jlaniado" data-d="tepper.cmu.edu" data-subject="Portfolio message from" data-sent="Sent. It is in my inbox now." novalidate>
-            <div class="cf-row">
-              <label class="cf-field">
-                <span>Name</span>
-                <input type="text" name="name" autocomplete="name" required maxlength="120" />
-              </label>
-              <label class="cf-field">
-                <span>Email</span>
-                <input type="email" name="email" autocomplete="email" required maxlength="200" />
+                <span>Company or school <em>(optional)</em></span>
+                <input type="text" name="organization" autocomplete="organization" maxlength="160" />
               </label>
             </div>
             <label class="cf-field">
-              <span>Message</span>
-              <textarea name="message" rows="5" required maxlength="5000"></textarea>
+              <span>Message <em id="cf-msg-hint">(optional for résumé requests)</em></span>
+              <textarea name="message" rows="5" maxlength="5000"></textarea>
+            </label>
+            <label class="cf-check">
+              <input type="checkbox" name="resume" value="Yes" />
+              <span>Send me a copy of your résumé</span>
             </label>
             <label class="cf-honey" aria-hidden="true">Leave this empty <input type="text" name="_honey" tabindex="-1" autocomplete="off" /></label>
             <div class="cf-actions">
               <button class="btn btn-primary" type="submit">
-                <svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>Send message
+                <svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>Send
               </button>
               <p class="cf-status" role="status" aria-live="polite"></p>
             </div>

@@ -8,6 +8,13 @@ The career chapters and the record describe what the work was and how it was bui
 
 The Kontempo quote ("Very bright, analytical, asks great questions.") is from Matthew Meehan's public LinkedIn recommendation (note 7).
 
+## Tepper chapter
+
+- Concentrations: AI in Business and Organizational Behavior; Business Analytics track. Roles: TA for Finance I and II, tutor, president of the Adam Smith Society chapter, VP of the Jewish Business Association (as stated by Jaime, December 2026).
+- Courses come from the term folders in Drive (MBA, Mini 1 to Mini 4 of year one, Mini 1 and 2 of year two) and the Spring 2027 schedule in SIO. The ledger counts per term are 5, 5, 5, 5, 4, 5, and 9.
+- The "why Tepper" and "what I learned" sentences are a draft for Jaime to confirm or rewrite.
+- Each chapter links to a LinkedIn post from that job, taken from the LinkedIn data export (Shares.csv).
+
 ## Exhibits
 
 - **Credit policy optimization.** The six rules and their segment sizes are illustrative, calibrated so the baseline (182,462 applicants, 45,615 bad, 136,847 good) and the all-rules outcome (FPD 22.9%, 93.0% kept) match the framework's published example. Segments are treated as mutually exclusive. Code: github.com/JLaniado/underwriting_policy_optimization_framework.

@@ -7,6 +7,7 @@
  *   klar22    dots sized by expected value; negative value shrinks, top tenth red
  *   cohorts   vintage triangle, one row per monthly cohort, red deepening with age
  *   kontempo  businesses in five risk grades; the declined grade is red
+ *   tepper    one block per MBA course, stacked by term; the last semester is red
  *   nvidia    quarterly revenue stacked by vertical; forecast quarters red
  *
  * Motion runs only while a transition is in flight, then the loop stops.
@@ -207,6 +208,31 @@
         for (let j = 0; j < n; j++, k++) {
           const c = j % W, r = Math.floor(j / W);
           set(k, gx + (c + 0.5) * cell, base - r * cell, s, declined ? 1 : 0.92, declined ? 1 : 0);
+        }
+      });
+      for (; k < N; k++) hide(k);
+      return 0;
+    },
+    // one block of dots per course, a column per term; the final semester is red
+    tepper() {
+      const TERMS = [5, 5, 5, 5, 4, 5, 9], BW = 6, BH = 3, GAP = 3, VGAP = 1;
+      const cols = TERMS.length * BW + (TERMS.length - 1) * GAP;
+      const rows = Math.max(...TERMS) * (BH + VGAP);
+      const cell = Math.min(R.w / cols, R.h / (rows + 1));
+      const ox = R.x + (R.w - cols * cell) / 2;
+      const base = R.y + R.h - cell * 0.5;
+      const s = cell * 0.62;
+      let k = 0;
+      TERMS.forEach((n, t) => {
+        const tx = ox + t * (BW + GAP) * cell;
+        const last = t === TERMS.length - 1;
+        for (let b = 0; b < n; b++) {
+          const by = base - b * (BH + VGAP) * cell;
+          for (let r = 0; r < BH; r++) {
+            for (let c = 0; c < BW && k < N; c++, k++) {
+              set(k, tx + (c + 0.5) * cell, by - r * cell, s, last ? 1 : 0.9, last ? 1 : 0);
+            }
+          }
         }
       });
       for (; k < N; k++) hide(k);

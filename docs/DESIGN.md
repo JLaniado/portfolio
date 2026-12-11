@@ -53,6 +53,7 @@ Every layout is an illustration of how a model works, drawn from seeded random n
 | Klar 2022 | 1 applicant | dots sized by expected value; the most valuable tenth turns accent |
 | Nubank 2023 | 1 cohort-month | a vintage triangle; accent deepens as losses mature |
 | Kontempo 2024 | 1 business | five risk grades from the scorecard; the declined grade turns accent |
+| Tepper 2025 | 1 course | one block per MBA course, a column per term; the last semester turns accent |
 | NVIDIA 2026 | Illustration | sixteen quarters stacked by vertical; the forecast quarters turn accent |
 
 Each caption starts with "Illustration." so no reader takes a shape for a real number.

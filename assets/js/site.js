@@ -165,12 +165,12 @@
     });
   });
 
-  /* ---------- contact form ---------- */
-  // Static site: messages go through FormSubmit, which forwards them to my inbox.
-  const form = document.getElementById('contact-form');
-  if (form && form.dataset.u && form.dataset.d) {
+  /* ---------- forms: messages and résumé requests ---------- */
+  // Static site: both forms go through FormSubmit, which forwards them to my inbox.
+  document.querySelectorAll('form.cf').forEach((form) => {
+    if (!form.dataset.u || !form.dataset.d) return;
     const to = form.dataset.u + '@' + form.dataset.d;
-    const status = document.getElementById('cf-status');
+    const status = form.querySelector('.cf-status');
     const btn = form.querySelector('button[type="submit"]');
     const say = (html) => { status.innerHTML = html; };
     const fallback = `Couldn't send it from here. Email me at <a href="mailto:${to}">${to}</a> instead.`;
@@ -184,12 +184,12 @@
         f.closest('.cf-field').classList.toggle('is-invalid', bad);
         if (bad && ok) { f.focus(); ok = false; }
       });
-      if (!ok) { say('Please fill in your name, a valid email, and a message.'); return; }
+      if (!ok) { say('Please fill in the required fields with a valid email.'); return; }
       if (form.elements._honey.value) return;
 
       const data = Object.fromEntries(new FormData(form));
       delete data._honey;
-      data._subject = 'Portfolio message from ' + data.name;
+      data._subject = (form.dataset.subject || 'Portfolio message from') + ' ' + data.name;
       data._template = 'table';
       data._replyto = data.email;
 
@@ -204,7 +204,7 @@
         const out = await res.json().catch(() => ({}));
         if (res.ok && String(out.success) === 'true') {
           form.reset();
-          say('Sent. It is in my inbox now.');
+          say(form.dataset.sent || 'Sent.');
         } else {
           say(fallback);
         }
@@ -218,7 +218,7 @@
       const f = e.target.closest('.cf-field');
       if (f) f.classList.remove('is-invalid');
     });
-  }
+  });
 
   /* ---------- email ---------- */
   const mail = document.getElementById('email-link');

@@ -29,7 +29,6 @@ assets/js/exhibits.js      credit policy simulator, fee calculator, concert char
 assets/fonts/              Instrument Serif and Inter, self-hosted woff2
 assets/img/                favicon, Open Graph card, portrait, Gael logo
 demos/gael.html            self-contained Gael demo, loaded in an iframe on request
-resume/                    résumé PDF
 docs/                      design system, content sources, and open items
 ```
 
@@ -37,7 +36,7 @@ docs/                      design system, content sources, and open items
 
 - Copy lives in `index.html`. Each figure with a footnote points at a numbered note in the "Notes to the figures" list at the bottom; keep the numbers in step.
 - Chapter captions and dot units are `data-caption` and `data-key` on each `.step`. Layouts are in `ledger.js` under `layouts`.
-- The contact form posts to FormSubmit (formsubmit.co), which forwards messages to the Tepper address. The address is assembled from `data-u` and `data-d` on `#contact-form`.
+- The résumé is not hosted on the site. Visitors request it through `#resume-form`, and I reply with a copy by email. That form and the message form (`#contact-form`) post to FormSubmit (formsubmit.co), which forwards them to the Tepper address assembled from `data-u` and `data-d`.
 - Exhibit data (rules, segment sizes, concert counts, top artists) sits at the top of each block in `exhibits.js`.
 - Colors and type are CSS custom properties at the top of `site.css`. Ink and paper themes swap as sections cross the middle of the screen.
 - Writing rules for the copy are in `docs/DESIGN.md`.

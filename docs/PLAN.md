@@ -6,16 +6,15 @@ The site is live on GitHub Pages from `main`. It is one page: the ledger with si
 
 ## Privacy pass (December 2026)
 
-- Phone number removed from the résumé PDF.
+- Phone number removed from the résumé, and the résumé is no longer hosted on the site. Visitors request it with a form and get a copy by email after review.
 - Company results removed from the page: customer counts, revenue, funding, and model metrics. The ledger now shows illustrations of each model's method.
 - The Kontempo quote is attributed to Matthew Meehan's public LinkedIn recommendation.
 
 ## Open items
 
-1. Activate the contact form. The first message sent through it triggers a FormSubmit confirmation email to the Tepper inbox; click the link once. FormSubmit then offers a random alias that can replace the address in `data-u` and `data-d`.
-2. The downloadable résumé still lists company results. Decide whether the public copy should be a shorter version.
-3. Older commits in this public repository still contain the phone number and the removed figures. Purging them needs a history rewrite and a force push.
-4. Check the Open Graph card with a link preview (LinkedIn's Post Inspector works).
+1. Activate the forms. The first message sent through it triggers a FormSubmit confirmation email to the Tepper inbox; click the link once. FormSubmit then offers a random alias that can replace the address in `data-u` and `data-d`.
+2. Older commits in this public repository still contain the phone number, the removed figures, and the résumé PDF. Purging them needs a history rewrite and a force push. Back up the full history first (see below), then decide.
+3. Check the Open Graph card with a link preview (LinkedIn's Post Inspector works).
 
 ## Next steps worth doing
 

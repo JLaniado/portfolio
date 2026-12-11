@@ -4,7 +4,7 @@ Every number on the page comes from one of the sources below. If a figure change
 
 ## Career copy
 
-The career chapters and the record describe what the work was and how it was built. They carry no company results: no customer counts, revenue, funding, AUC, or percentage improvements. Those stay on the résumé, which is shared directly. The ledger drawings are illustrations from seeded random numbers (note 1).
+The career chapters and the record describe what the work was and how it was built. They carry no company results: no customer counts, revenue, funding, AUC, or percentage improvements. Those stay on the résumé, which I send by email on request. The ledger drawings are illustrations from seeded random numbers (note 1).
 
 The Kontempo quote ("Very bright, analytical, asks great questions.") is from Matthew Meehan's public LinkedIn recommendation (note 7).
 
@@ -26,7 +26,7 @@ The Kontempo quote ("Very bright, analytical, asks great questions.") is from Ma
 
 Common sense applied to everything pulled from the résumé and personal notes:
 
-- No home address, phone, or personal email, on the page or in the résumé PDF. Contact is a message form plus the Tepper address, assembled by script so simple scrapers miss it.
+- No home address, phone, or personal email on the page. The résumé is not hosted; it goes out by email after a request. Contact is a message form plus the Tepper address, assembled by script so simple scrapers miss it.
 - No company figures: customers, revenue, funding, or model metrics from past employers.
 - No visa or sponsorship status, health data, family or relationship details, government IDs, or private notes about other people.
 - No dates or venues of upcoming plans. Concert and streaming data appear only as totals and rankings.

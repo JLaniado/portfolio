@@ -49,9 +49,7 @@
         <a href="#contact" data-section="contact">Contact</a>
       </nav>
       <div class="nav-actions">
-        <a class="btn btn-quiet btn-sm" href="resume/Jaime_Laniado_Cohen_Resume.pdf" download>
-          <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>Résumé
-        </a>
+        <a class="btn btn-quiet btn-sm" href="#resume-request"><span class="nav-req-long">Request résumé</span><span class="nav-req-short">Résumé</span></a>
         <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-sheet" aria-label="Open menu">
           <svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg>
         </button>
@@ -105,9 +103,7 @@
               <a class="btn btn-primary" href="#ch-2020">
                 Read the ledger<svg class="icon" aria-hidden="true"><use href="#i-down"/></svg>
               </a>
-              <a class="btn btn-ghost" href="resume/Jaime_Laniado_Cohen_Resume.pdf" download>
-                <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>Download résumé
-              </a>
+              <a class="btn btn-ghost" href="#resume-request">Request my résumé</a>
             </div>
             <div class="hero-firms">
               <p class="hero-firms-label">Where I've worked</p>
@@ -666,9 +662,6 @@
               <a class="btn btn-ghost btn-lg" href="https://www.linkedin.com/in/jaimelan/" target="_blank" rel="noopener">
                 LinkedIn<svg class="icon" aria-hidden="true"><use href="#i-out"/></svg>
               </a>
-              <a class="btn btn-ghost btn-lg" href="resume/Jaime_Laniado_Cohen_Resume.pdf" download>
-                <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>Résumé, PDF
-              </a>
             </div>
           </div>
           <figure class="contact-portrait">
@@ -679,12 +672,48 @@
           </figure>
         </div>
 
-        <div class="contact-form reveal">
+        <div class="contact-form reveal" id="resume-request">
+          <div class="contact-form-copy">
+            <h3 class="block-title">Request my résumé</h3>
+            <p>I send my résumé by email. Leave your details and I'll review the request and reply with a copy.</p>
+          </div>
+          <form class="panel cf" id="resume-form" data-u="jlaniado" data-d="tepper.cmu.edu" data-subject="Résumé request from" data-sent="Thanks. I review each request myself and will reply by email." novalidate>
+            <div class="cf-row">
+              <label class="cf-field">
+                <span>Name</span>
+                <input type="text" name="name" autocomplete="name" required maxlength="120" />
+              </label>
+              <label class="cf-field">
+                <span>Email</span>
+                <input type="email" name="email" autocomplete="email" required maxlength="200" />
+              </label>
+            </div>
+            <div class="cf-row">
+              <label class="cf-field">
+                <span>Company or school</span>
+                <input type="text" name="organization" autocomplete="organization" required maxlength="160" />
+              </label>
+              <label class="cf-field">
+                <span>Role you're hiring for <em>(optional)</em></span>
+                <input type="text" name="role" maxlength="160" />
+              </label>
+            </div>
+            <label class="cf-honey" aria-hidden="true">Leave this empty <input type="text" name="_honey" tabindex="-1" autocomplete="off" /></label>
+            <div class="cf-actions">
+              <button class="btn btn-primary" type="submit">
+                <svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>Send request
+              </button>
+              <p class="cf-status" role="status" aria-live="polite"></p>
+            </div>
+          </form>
+        </div>
+
+        <div class="contact-form contact-form-next reveal">
           <div class="contact-form-copy">
             <h3 class="block-title">Send a message</h3>
             <p>It goes straight to my inbox. Leave an email address if you'd like a reply.</p>
           </div>
-          <form class="panel cf" id="contact-form" data-u="jlaniado" data-d="tepper.cmu.edu" novalidate>
+          <form class="panel cf" id="contact-form" data-u="jlaniado" data-d="tepper.cmu.edu" data-subject="Portfolio message from" data-sent="Sent. It is in my inbox now." novalidate>
             <div class="cf-row">
               <label class="cf-field">
                 <span>Name</span>
@@ -704,7 +733,7 @@
               <button class="btn btn-primary" type="submit">
                 <svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>Send message
               </button>
-              <p class="cf-status" id="cf-status" role="status" aria-live="polite"></p>
+              <p class="cf-status" role="status" aria-live="polite"></p>
             </div>
           </form>
         </div>
@@ -712,7 +741,7 @@
         <aside class="notes" id="notes" aria-labelledby="notes-title">
           <h3 class="block-title" id="notes-title">Notes to the figures</h3>
           <ol class="notes-list">
-            <li id="note-1">The ledger visuals illustrate how each model works. The shapes are drawn for this page and contain no company data; results stay on my résumé.</li>
+            <li id="note-1">The ledger visuals illustrate how each model works. The shapes are drawn for this page and contain no company data.</li>
             <li id="note-2">Baseline and final figures match the framework's public example: 182,462 applicants, 45,615 bad and 136,847 good accounts.</li>
             <li id="note-3">Illustrative arithmetic, not investment advice. Ignores taxes, contributions, and trading costs.</li>
             <li id="note-4">DOL OFLC disclosure data, FY2025 and FY2026 through Q3. The explorer covers the highest-volume MBA-relevant occupations.</li>

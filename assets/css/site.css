@@ -120,7 +120,7 @@ body {
 }
 
 img, svg, canvas { display: block; max-width: 100%; }
-h1, h2, h3, h4, p, ul, ol, dl, dd, figure, blockquote { margin: 0; }
+h1, h2, h3, h4, h5, p, ul, ol, dl, dd, figure, blockquote { margin: 0; }
 ul, ol { padding: 0; list-style: none; }
 button, input { font: inherit; color: inherit; }
 button { cursor: pointer; }
@@ -546,34 +546,31 @@ sup { line-height: 0; vertical-align: 0.5em; font-size: 0.62em; }
 .hero-firms-label { font-size: 13px; color: var(--fg3); }
 .hero-firms ul {
   margin-top: 8px;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px 24px;
+  display: grid;
+  grid-template-columns: repeat(3, max-content);
+  gap: 8px 32px;
   list-style: none;
   padding: 0;
 }
 .hero-firms li a {
   display: inline-flex;
   align-items: center;
-  gap: 10px;
+  gap: 8px;
   font-family: var(--serif);
-  font-size: clamp(22px, 2vw, 30px);
+  font-size: clamp(22px, 2vw, 28px);
   line-height: 1.2;
   color: var(--fg);
   transition: color 160ms var(--ease);
 }
 .hero-firms li a:hover,
 .hero-firms li a:focus-visible { color: var(--accent); }
-.firm-mark { flex: none; width: 20px; height: 20px; fill: currentColor; }
-.firm-mono {
-  display: inline-grid;
-  place-items: center;
-  border: 1px solid currentColor;
-  border-radius: 2px;
-  font-family: var(--sans);
-  font-size: 12px;
-  font-weight: 600;
-  line-height: 1;
+.firm-mark {
+  flex: none;
+  display: block;
+  width: 24px;
+  height: 24px;
+  border-radius: 6px;
+  box-shadow: 0 0 0 1px var(--line2);
 }
 .chapter-links { margin-top: 16px; font-size: 14px; }
 .lt-link { margin-top: 12px; font-size: 14px; }
@@ -686,7 +683,9 @@ sup { line-height: 0; vertical-align: 0.5em; font-size: 0.62em; }
 }
 
 /* ---------- record table ---------- */
-.ledger-table { margin-top: 64px; border-top: 1px solid var(--fg); }
+.record-work { margin-top: 64px; }
+.record-work .block-title { border-bottom: 0; }
+.ledger-table { border-top: 1px solid var(--fg); }
 .lt-head,
 .lt-row > summary {
   display: grid;
@@ -795,6 +794,54 @@ sup { line-height: 0; vertical-align: 0.5em; font-size: 0.62em; }
 }
 .kit dt { font-size: 14px; color: var(--fg3); }
 .kit dd { font-size: 15px; color: var(--fg); line-height: 1.55; }
+.edu dd > p { color: var(--fg2); }
+.edu-facts { margin-top: 12px; }
+.edu-facts > div {
+  display: grid;
+  grid-template-columns: 112px minmax(0, 1fr);
+  gap: 16px;
+  padding: 8px 0;
+  border-top: 1px solid var(--line);
+}
+.edu-facts dt { font-family: var(--sans); font-size: 14px; line-height: 1.6; color: var(--fg3); }
+.edu-facts dd { margin-top: 0; font-size: 15px; line-height: 1.6; color: var(--fg); }
+.edu-facts ul { list-style: none; padding: 0; }
+.courses { margin-top: 12px; border-top: 1px solid var(--line); }
+.courses > summary {
+  list-style: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 0 4px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--fg);
+}
+.courses > summary::-webkit-details-marker { display: none; }
+.courses > summary:hover { color: var(--accent); }
+.courses > summary .icon { color: var(--fg3); transition: transform 300ms var(--ease); }
+.courses[open] > summary .icon { transform: rotate(180deg); }
+.courses-grid { display: grid; gap: 20px; padding: 12px 0 8px; }
+.courses-grid h4 {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--fg);
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--line);
+}
+.courses-grid .is-ahead h4 { color: var(--accent); }
+.minis { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 8px 24px; margin-top: 8px; }
+.minis h5 { font-size: 12px; font-weight: 500; color: var(--fg3); margin-bottom: 4px; }
+.minis ul { list-style: none; padding: 0; }
+.minis li { font-size: 14px; line-height: 1.5; color: var(--fg2); padding: 2px 0; }
+.course-span {
+  grid-column: 1 / -1;
+  font-size: 14px !important;
+  color: var(--fg2) !important;
+  padding-top: 6px;
+  border-top: 1px dashed var(--line2);
+}
 
 /* ---------- exhibits ---------- */
 .exhibit {
@@ -1478,6 +1525,7 @@ sup { line-height: 0; vertical-align: 0.5em; font-size: 0.62em; }
   .cf-row { grid-template-columns: minmax(0, 1fr); }
   .cf-actions .btn { width: 100%; }
   .hero-avatar { width: 56px; height: 56px; border-radius: 14px; }
+  .hero-firms ul { grid-template-columns: repeat(2, max-content); gap: 8px 28px; }
   .exhibit { margin-top: 96px; }
   .hero-actions .btn { flex: 1 1 auto; }
 }

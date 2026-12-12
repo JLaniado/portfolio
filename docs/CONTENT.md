@@ -11,7 +11,7 @@ The Kontempo quote ("Very bright, analytical, asks great questions.") is from Ma
 ## Tepper chapter
 
 - Concentrations: AI in Business and Organizational Behavior; Business Analytics track. Roles: TA for Finance I and II, tutor, president of the Adam Smith Society chapter, VP of the Jewish Business Association (as stated by Jaime, December 2026).
-- Courses come from the term folders in Drive (MBA, Mini 1 to Mini 4 of year one, Mini 1 and 2 of year two) and the Spring 2027 schedule in SIO. The ledger counts per term are 5, 5, 5, 5, 4, 5, and 9.
+- Courses come from the term folders in Drive (MBA, Mini 1 to Mini 4 of year one, Mini 1 and 2 of year two) and the Spring 2027 schedule in SIO. Courses are listed by mini in the Education block. Assumptions: Management Presentations counts as a Fall 2025 Mini 1 course; Negotiations and Leveraging Intellectual Capital (folders in both years) count once, in Fall 2026; Investment Analysis counts in Spring 2027 Mini 4 only. Spring 2027 minis follow the SIO section letters (A3/B3 is Mini 3, A4 is Mini 4); the capstone (section A) runs both.
 - The "why Tepper" and "what I learned" sentences are a draft for Jaime to confirm or rewrite.
 - Each chapter links to a LinkedIn post from that job, taken from the LinkedIn data export (Shares.csv).
 

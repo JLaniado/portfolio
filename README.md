@@ -37,7 +37,7 @@ docs/                      design system, content sources, and open items
 - Copy lives in `index.html`. Each figure with a footnote points at a numbered note in the "Notes to the figures" list at the bottom; keep the numbers in step.
 - Chapter captions and dot units are `data-caption` and `data-key` on each `.step`. Layouts are in `ledger.js` under `layouts`.
 - The résumé is not hosted on the site. The contact form (`#contact-form`) has a topic dropdown and a "send me your résumé" checkbox; I review requests and reply with a copy. It posts to FormSubmit (formsubmit.co), which forwards to the Tepper address assembled from `data-u` and `data-d`. The page confirms right away and sends in the background; if sending fails, the typed values come back with an error.
-- Company marks in the hero live inline in `index.html` (`.hero-firms`). NVIDIA and Nubank use their Simple Icons marks; Kontempo, Klar, and Deloitte show a lettered square until official SVGs are added.
+- Company logos in the hero are 96px tiles in `assets/img/logos/`, cropped from the files Jaime supplied. Each links to its chapter (Deloitte opens its record row). The link preview image is `assets/img/og-card.png`, with the photo centered so square crops keep the face.
 - On desktop, `site.js` turns each wheel notch or swipe inside the ledger into one chapter step. Touch devices and reduced-motion settings scroll normally.
 - Exhibit data (rules, segment sizes, concert counts, top artists) sits at the top of each block in `exhibits.js`.
 - Colors and type are CSS custom properties at the top of `site.css`. Ink and paper themes swap as sections cross the middle of the screen.

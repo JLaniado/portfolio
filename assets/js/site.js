@@ -187,6 +187,10 @@
     const el = location.hash && document.getElementById(location.hash.slice(1));
     if (el && el.tagName === 'DETAILS') el.open = true;
   }
+  // phones start with every record row folded
+  if (window.matchMedia('(max-width: 720px)').matches) {
+    document.querySelectorAll('.lt-row[open]').forEach((d) => { d.open = false; });
+  }
   window.addEventListener('hashchange', openTarget);
   openTarget();
 

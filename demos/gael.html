@@ -468,7 +468,7 @@ class Component extends DCLogic {
       c.pos.forEach(function (p) { if (p.ticker === tk) { q += p.qty; v += p.value; cost += p.cost; if (br.indexOf(self.BSHORT[p.broker]) < 0) br.push(self.BSHORT[p.broker]); } });
       if (q <= 0) return null;
       var mv = s.moves[tk];
-      return { tk: tk === 'SGOV' ? 'SGOV' : tk, name: I[tk].name, brokers: br.join(' · '), qty: self.qtyStr(tk, q), px: self.native(tk, s.prices[tk]), move: mv == null ? 'n/a' : self.pct(mv, true), moveFg: mv == null ? 'rgba(0,0,0,0.4)' : self.pos(mv), value: self.money(v), pnl: self.pct(cost > 0 ? (v / cost - 1) * 100 : 0, true), pnlFg: self.pos(v - cost), v: v };
+      return { tk: tk === 'SGOV' ? 'SGOV' : tk, name: I[tk].name, brokers: br.join(' · '), qty: self.qtyStr(tk, q), px: self.native(tk, s.prices[tk]), move: mv == null ? '' : self.pct(mv, true), moveFg: mv == null ? 'rgba(0,0,0,0.4)' : self.pos(mv), value: self.money(v), pnl: self.pct(cost > 0 ? (v / cost - 1) * 100 : 0, true), pnlFg: self.pos(v - cost), v: v };
     }).filter(Boolean).sort(function (a, b) { return b.v - a.v; });
 
     // strategies tab

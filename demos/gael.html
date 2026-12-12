@@ -17,7 +17,7 @@ button{cursor:pointer}
 button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
 .num{font-variant-numeric:tabular-nums}
 .wrap{height:100%;padding:16px;display:flex;align-items:center;justify-content:center}
-.app{display:flex;width:100%;max-width:1200px;height:100%;max-height:880px;border-radius:14px;overflow:hidden;background:var(--app);border:1px solid rgba(15,23,42,0.10);box-shadow:0 40px 80px -40px rgba(30,58,138,0.40),0 14px 30px -18px rgba(15,23,42,0.18)}
+.app{display:flex;width:100%;max-width:1200px;height:100%;max-height:880px;border-radius:14px;overflow:hidden;background:var(--app);border:1px solid rgba(15,23,42,0.10);box-shadow:0 24px 48px -28px rgba(15,23,42,0.22),0 8px 20px -14px rgba(15,23,42,0.14)}
 
 /* sidebar */
 .side{width:224px;flex-shrink:0;background:var(--card);border-right:1px solid rgba(0,0,0,0.08);display:flex;flex-direction:column}
@@ -27,16 +27,16 @@ button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid 
 .brand-row{display:flex;align-items:center;gap:10px}
 .brand-row img{width:32px;height:32px;border-radius:7px;display:block}
 .bn{font-size:16px;font-weight:600;letter-spacing:-0.2px;line-height:1}
-.bs{font-size:10px;color:var(--faint);margin-top:3px;letter-spacing:0.1em;text-transform:uppercase}
+.bs{font-size:11px;color:var(--faint);margin-top:4px}
 .ctl{margin-top:16px;display:flex;gap:6px;align-items:center}
 .seg{flex:1;display:flex;background:var(--field);border-radius:8px;padding:3px;gap:2px}
-.seg button{flex:1;padding:5px 10px;border-radius:6px;border:none;font-size:11px;font-weight:700;letter-spacing:0.04em;transition:all .15s}
-.eye{flex-shrink:0;width:32px;height:32px;display:flex;align-items:center;justify-content:center;border-radius:8px;border:none;transition:all .15s}
-.menu-lbl{padding:0 20px 8px;font-size:9.5px;color:var(--faint);font-weight:500;letter-spacing:0.12em;text-transform:uppercase}
+.seg button{flex:1;padding:5px 10px;border-radius:6px;border:none;font-size:11px;font-weight:600;transition:background-color .15s,color .15s}
+.eye{flex-shrink:0;width:32px;height:32px;display:flex;align-items:center;justify-content:center;border-radius:8px;border:none;transition:background-color .15s,color .15s}
+.menu-lbl{padding:0 20px 8px;font-size:11px;color:var(--faint);font-weight:500}
 .nav{flex:1;padding:0 8px 12px;display:flex;flex-direction:column;gap:1px}
-.nav-i{display:flex;align-items:center;gap:9px;padding:9px 12px;border-radius:5px;border:none;border-left:2px solid transparent;font-size:13px;letter-spacing:0.01em;text-align:left;transition:all .15s;white-space:nowrap}
+.nav-i{display:flex;align-items:center;gap:9px;padding:9px 12px;border-radius:5px;border:none;border-left:2px solid transparent;font-size:13px;text-align:left;transition:background-color .15s,color .15s,border-color .15s;white-space:nowrap}
 .nav-i:hover{color:#1f2937!important}
-.side-foot{padding:16px 20px;border-top:1px solid rgba(0,0,0,0.06);display:flex;align-items:center;gap:6px;font-size:10px;color:var(--faint);letter-spacing:0.04em}
+.side-foot{padding:16px 20px;border-top:1px solid rgba(0,0,0,0.06);display:flex;align-items:center;gap:6px;font-size:11px;color:var(--faint)}
 .side-foot i{width:5px;height:5px;border-radius:50%;background:var(--blue);display:block}
 
 /* main */
@@ -47,7 +47,7 @@ button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid 
 .ph h1{margin:0;font-size:24px;font-weight:400;letter-spacing:-0.3px;line-height:1.2;text-wrap:balance}
 .ph p{margin:6px 0 0;font-size:13px;color:var(--mut);line-height:1.4}
 .acts{display:flex;gap:8px;flex-wrap:wrap}
-.btn{padding:7px 12px;font-size:11px;font-weight:500;letter-spacing:0.06em;text-transform:uppercase;border-radius:4px;display:inline-flex;align-items:center;justify-content:center;gap:6px;transition:opacity .15s;white-space:nowrap}
+.btn{padding:7px 12px;font-size:12px;font-weight:500;border-radius:6px;display:inline-flex;align-items:center;justify-content:center;gap:6px;transition:opacity .15s;white-space:nowrap}
 .btn:hover{opacity:0.78}
 .btn-ghost{background:transparent;color:var(--ink2);border:1px solid rgba(0,0,0,0.15)}
 .btn-dark{background:var(--ink);color:#fff;border:1px solid var(--ink)}
@@ -59,18 +59,18 @@ button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid 
 .clip{overflow:hidden}
 .card-h{padding:14px 20px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:12px}
 .card-t{font-size:13px;font-weight:500;color:rgba(0,0,0,0.65)}
-.lbl{font-size:10px;color:var(--faint);text-transform:uppercase;letter-spacing:0.1em;font-weight:500}
+.lbl{font-size:12px;color:var(--faint);font-weight:500}
 .g4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
 .metric{padding:20px 22px}
 .metric .v{font-size:26px;font-weight:300;margin-top:12px;letter-spacing:-0.5px;line-height:1}
 .metric .s{font-size:12px;color:var(--mut);margin-top:6px}
 .g21{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:16px}
 .tick{font-size:11px;font-weight:600;background:rgba(37,99,235,0.08);color:var(--blue);border-radius:5px;padding:2px 8px;white-space:nowrap}
-.pill{font-size:10px;font-weight:600;letter-spacing:0.04em;padding:3px 8px;border-radius:20px;white-space:nowrap}
+.pill{font-size:11px;font-weight:500;padding:3px 8px;border-radius:20px;white-space:nowrap}
 .dot{width:8px;height:8px;border-radius:50%;display:inline-block;flex-shrink:0}
 .tscroll{overflow-x:auto}
 .tr{display:grid;gap:12px;padding:11px 20px;border-bottom:1px solid var(--line2);align-items:center;font-size:12.5px}
-.tr.hd{padding:10px 20px;background:var(--thead);border-bottom:1px solid rgba(0,0,0,0.06);font-size:10px;font-weight:500;color:var(--faint);letter-spacing:0.08em;text-transform:uppercase}
+.tr.hd{padding:10px 20px;background:var(--thead);border-bottom:1px solid rgba(0,0,0,0.06);font-size:11px;font-weight:500;color:var(--faint)}
 .tr:not(.hd):hover{background:#f9fbff}
 .r{text-align:right}
 .field{display:flex;flex-direction:column;gap:6px}
@@ -152,7 +152,7 @@ class Component extends DCLogic {
     };
     this.nextId = 100;
     this.state = {
-      tab: props.startTab || 'dashboard', ccy: 'USD', priv: false, range: 'ALL', fx: 18.4,
+      tab: props.startTab || 'dashboard', ccy: 'USD', priv: false, range: 'All', fx: 18.4,
       prices: { VOO: 540, QQQ: 480, VXUS: 66, AGG: 99, EWW: 60.8, SGOV: 100.6 },
       moves: {},
       txns: [
@@ -354,7 +354,7 @@ class Component extends DCLogic {
     if (f.type === 'DEPOSIT' || f.type === 'WITHDRAWAL') {
       var a = this.inAmt(f.amt);
       if (!(a > 0)) return err('Enter an amount greater than zero.');
-      if (f.type === 'WITHDRAWAL' && a > S.cash + 0.5) return err(S.name + ' only has ' + this.money(S.cash) + ' in cash. Sell something first (Rebalance → Need liquidity).');
+      if (f.type === 'WITHDRAWAL' && a > S.cash + 0.5) return err(S.name + ' only has ' + this.money(S.cash) + ' in cash. Sell something first (Rebalance, then Need liquidity).');
       tx.amt = a;
       msg = (f.type === 'DEPOSIT' ? 'Deposited ' : 'Withdrew ') + this.money(a) + (f.type === 'DEPOSIT' ? ' into ' : ' from ') + S.name + '.';
     } else {
@@ -410,7 +410,7 @@ class Component extends DCLogic {
     var stepDefs = [
       { tab: 'transactions', title: 'Record a trade', desc: 'Log a buy, sell, deposit or withdrawal at any broker. Your holdings update as soon as you add it.' },
       { tab: 'dashboard', title: 'Move the market', desc: 'Simulate a US tech rally and see how each holding and strategy moves.', rally: true },
-      { tab: 'strategies', title: 'Shape your strategies', desc: 'Set target weights per goal. They don’t depend on which broker holds what.' },
+      { tab: 'strategies', title: 'Shape your strategies', desc: 'Set target weights per goal. They don\'t depend on which broker holds what.' },
       { tab: 'rebalance', title: 'Let Gael rebalance', desc: 'Get exact orders for drift, new cash, or money you need to pull out.' }
     ];
     var steps = stepDefs.map(function (d, i) {
@@ -445,17 +445,17 @@ class Component extends DCLogic {
     // action items
     var actions = [];
     c.strats.forEach(function (x) {
-      if (x.cash > 10000) actions.push({ isCash: true, isDrift: false, name: x.name, color: x.color, text: self.money(x.cash) + ' uninvested', note: '', cta: 'Deploy →', fg: '#b45309', bg: 'rgba(245,158,11,0.08)', bd: 'rgba(245,158,11,0.3)', go: function () { self.setState({ tab: 'rebalance', rb: { strat: x.id, mode: 'DEPOSIT', amt: self.outAmt(x.cash), fromCash: true } }); } });
+      if (x.cash > 10000) actions.push({ isCash: true, isDrift: false, name: x.name, color: x.color, text: self.money(x.cash) + ' uninvested', note: '', cta: 'Deploy', fg: '#b45309', bg: 'rgba(245,158,11,0.08)', bd: 'rgba(245,158,11,0.3)', go: function () { self.setState({ tab: 'rebalance', rb: { strat: x.id, mode: 'DEPOSIT', amt: self.outAmt(x.cash), fromCash: true } }); } });
     });
     c.strats.forEach(function (x) {
-      if (x.drifted) actions.push({ isCash: false, isDrift: true, name: x.name, color: x.color, text: 'drifted ' + self.pct(Math.abs(x.maxDrift)) + ' from target', note: '(threshold ' + x.thr + '.0%)', cta: 'Rebalance →', fg: '#dc2626', bg: 'rgba(239,68,68,0.07)', bd: 'rgba(239,68,68,0.28)', go: function () { self.setState({ tab: 'rebalance', rb: { strat: x.id, mode: 'DRIFT', amt: s.rb.amt, fromCash: false } }); } });
+      if (x.drifted) actions.push({ isCash: false, isDrift: true, name: x.name, color: x.color, text: 'drifted ' + self.pct(Math.abs(x.maxDrift)) + ' from target', note: '(threshold ' + x.thr + '.0%)', cta: 'Rebalance', fg: '#dc2626', bg: 'rgba(239,68,68,0.07)', bd: 'rgba(239,68,68,0.28)', go: function () { self.setState({ tab: 'rebalance', rb: { strat: x.id, mode: 'DRIFT', amt: s.rb.amt, fromCash: false } }); } });
     });
 
     // chart
     var hist = this.history(s, c);
-    var take = { '3M': 14, '6M': 27, '1Y': 53, 'ALL': 9999 }[s.range];
+    var take = { '3M': 14, '6M': 27, '1Y': 53, 'All': 9999 }[s.range];
     var pts = hist.slice(Math.max(0, hist.length - take));
-    var ranges = ['3M', '6M', '1Y', 'ALL'].map(function (r) { var on = s.range === r; return { label: r, bg: on ? 'rgba(0,0,0,0.08)' : 'transparent', fg: on ? '#111111' : 'rgba(0,0,0,0.5)', pick: function () { self.setState({ range: r }); } }; });
+    var ranges = ['3M', '6M', '1Y', 'All'].map(function (r) { var on = s.range === r; return { label: r, bg: on ? 'rgba(0,0,0,0.08)' : 'transparent', fg: on ? '#111111' : 'rgba(0,0,0,0.5)', pick: function () { self.setState({ range: r }); } }; });
 
     // donut
     var C = 2 * Math.PI * 70, off = 0, tot = c.total || 1;
@@ -468,7 +468,7 @@ class Component extends DCLogic {
       c.pos.forEach(function (p) { if (p.ticker === tk) { q += p.qty; v += p.value; cost += p.cost; if (br.indexOf(self.BSHORT[p.broker]) < 0) br.push(self.BSHORT[p.broker]); } });
       if (q <= 0) return null;
       var mv = s.moves[tk];
-      return { tk: tk === 'SGOV' ? 'SGOV' : tk, name: I[tk].name, brokers: br.join(' · '), qty: self.qtyStr(tk, q), px: self.native(tk, s.prices[tk]), move: mv == null ? '—' : self.pct(mv, true), moveFg: mv == null ? 'rgba(0,0,0,0.4)' : self.pos(mv), value: self.money(v), pnl: self.pct(cost > 0 ? (v / cost - 1) * 100 : 0, true), pnlFg: self.pos(v - cost), v: v };
+      return { tk: tk === 'SGOV' ? 'SGOV' : tk, name: I[tk].name, brokers: br.join(' · '), qty: self.qtyStr(tk, q), px: self.native(tk, s.prices[tk]), move: mv == null ? 'n/a' : self.pct(mv, true), moveFg: mv == null ? 'rgba(0,0,0,0.4)' : self.pos(mv), value: self.money(v), pnl: self.pct(cost > 0 ? (v / cost - 1) * 100 : 0, true), pnlFg: self.pos(v - cost), v: v };
     }).filter(Boolean).sort(function (a, b) { return b.v - a.v; });
 
     // strategies tab
@@ -508,7 +508,7 @@ class Component extends DCLogic {
     };
     var types = ['BUY', 'SELL', 'DEPOSIT', 'WITHDRAWAL'].map(function (t) {
       var on = f.type === t;
-      return { label: t === 'WITHDRAWAL' ? 'WITHDRAW' : t, bg: on ? '#2563eb' : 'transparent', fg: on ? '#ffffff' : 'rgba(0,0,0,0.5)', pick: function () { self.setState({ form: Object.assign({}, s.form, { type: t }), formMsg: '' }); } };
+      return { label: { BUY: 'Buy', SELL: 'Sell', DEPOSIT: 'Deposit', WITHDRAWAL: 'Withdraw' }[t] || t, bg: on ? '#2563eb' : 'transparent', fg: on ? '#ffffff' : 'rgba(0,0,0,0.5)', pick: function () { self.setState({ form: Object.assign({}, s.form, { type: t }), formMsg: '' }); } };
     });
     var pf = function (v) { return parseFloat(String(v).replace(/[^0-9.]/g, '')) || 0; };
     var preview;
@@ -517,15 +517,15 @@ class Component extends DCLogic {
       preview = 'Total ≈ ' + this.money(g) + (I[f.ticker].ccy === 'USD' ? ' at ' + s.fx.toFixed(2) + ' MXN/USD' : '') + ' · ' + FS.name + ' cash: ' + this.money(FS.cash);
     } else {
       var a = self.inAmt(f.amt);
-      preview = FS.name + ' cash: ' + this.money(FS.cash) + ' → ' + this.money(FS.cash + (f.type === 'DEPOSIT' ? a : -a));
+      preview = FS.name + ' cash: ' + this.money(FS.cash) + ' to ' + this.money(FS.cash + (f.type === 'DEPOSIT' ? a : -a));
     }
     var ledger = s.txns.slice().sort(function (a, b) { return a.date > b.date ? -1 : a.date < b.date ? 1 : b.id - a.id; }).map(function (t) {
       var st = self.sname(t.strat), col = self.TXC[t.type], trade = t.type === 'BUY' || t.type === 'SELL';
       var tot = trade ? t.qty * t.px * (I[t.ticker].ccy === 'USD' ? t.fx : 1) : t.amt;
       return {
         date: self.prettyDate(t.date), type: t.type === 'WITHDRAWAL' ? 'WITHDRAW' : t.type, fg: col[0], bg: col[1], color: st.color, strat: st.name,
-        broker: trade ? self.BSHORT[t.broker] : '—', ticker: trade ? (t.ticker === 'SGOV' ? 'SGOV' : t.ticker) : '—',
-        qty: trade ? self.qtyStr(t.ticker, t.qty) : '—', px: trade ? self.native(t.ticker, t.px) : '—', total: self.money(tot), rowBg: t.fresh ? 'rgba(37,99,235,0.05)' : 'transparent'
+        broker: trade ? self.BSHORT[t.broker] : '', ticker: trade ? (t.ticker === 'SGOV' ? 'SGOV' : t.ticker) : '',
+        qty: trade ? self.qtyStr(t.ticker, t.qty) : '', px: trade ? self.native(t.ticker, t.px) : '', total: self.money(tot), rowBg: t.fresh ? 'rgba(37,99,235,0.05)' : 'transparent'
       };
     });
 
@@ -555,7 +555,7 @@ class Component extends DCLogic {
       emptyText: rb.mode === 'DRIFT' ? RS.name + ' is within 0.4% of every target.' : 'Enter an amount to see the orders.',
       cta: 'Record ' + pl.orders.length + ' trade' + (pl.orders.length === 1 ? '' : 's'),
       orders: pl.orders.map(function (o) {
-        return { side: o.side, tk: o.tk === 'SGOV' ? 'SGOV' : o.tk, broker: self.BROKERS[o.broker], qty: self.qtyStr(o.tk, o.qty), px: self.native(o.tk, s.prices[o.tk]), amt: self.money(o.amt), fg: o.side === 'BUY' ? '#2563eb' : '#dc2626', bg: o.side === 'BUY' ? 'rgba(37,99,235,0.09)' : 'rgba(239,68,68,0.08)' };
+        return { side: o.side === 'BUY' ? 'Buy' : 'Sell', tk: o.tk === 'SGOV' ? 'SGOV' : o.tk, broker: self.BROKERS[o.broker], qty: self.qtyStr(o.tk, o.qty), px: self.native(o.tk, s.prices[o.tk]), amt: self.money(o.amt), fg: o.side === 'BUY' ? '#2563eb' : '#dc2626', bg: o.side === 'BUY' ? 'rgba(37,99,235,0.09)' : 'rgba(239,68,68,0.08)' };
       }),
       rows: pl.rows.map(function (r) {
         return { tk: r.tk === 'SGOV' ? 'SGOV' : r.tk, before: r.before.toFixed(1) + '%', after: r.after.toFixed(1) + '%', tgt: r.tgt + '%', bw: Math.min(100, r.before).toFixed(1) + '%', aw: Math.min(100, r.after).toFixed(1) + '%', tl: 'calc(' + Math.min(100, r.tgt).toFixed(1) + '% - 1px)' };
@@ -660,16 +660,16 @@ class Component extends DCLogic {
   function dashboard(v) {
     var m = v.m;
     var metric = function (l, val, sub, fg) { return '<div class="card metric"><div class="lbl">' + l + '</div><div class="v num">' + e(val) + '</div><div class="s" style="color:' + (fg || 'var(--mut)') + '">' + e(sub) + '</div></div>'; };
-    var out = '<div class="pad"><div class="g4">' + metric('Total value', m.total, m.totalSub) + metric('Unrealized P&amp;L', m.unrl, m.unrlSub, m.unrlFg) + metric('Return (All-time)', m.ret, m.retSub, m.retFg) + metric('Uninvested cash', m.cash, m.cashSub) + '</div>';
-    if (v.noActions) out += '<div style="background:rgba(16,185,129,0.06);border:1px solid rgba(16,185,129,0.22);border-radius:8px;padding:14px 20px;display:flex;align-items:center;gap:12px;color:var(--green);font-size:13px">' + ic('check', 16) + '<span>Portfolio is on track. Try “US tech rally” to push it off target.</span></div>';
-    else out += '<div class="card clip"><div class="card-h" style="justify-content:flex-start">' + ic('alert', 15, '#d97706') + '<span style="font-size:13px;font-weight:500">What needs your attention</span><span class="pill" style="background:rgba(245,158,11,0.14);color:var(--amber)">' + v.actionCount + '</span></div><div style="padding:12px 20px;display:flex;flex-direction:column;gap:10px">' +
+    var out = '<div class="pad"><div class="g4">' + metric('Total value', m.total, m.totalSub) + metric('Unrealized P&amp;L', m.unrl, m.unrlSub, m.unrlFg) + metric('Return (all time)', m.ret, m.retSub, m.retFg) + metric('Uninvested cash', m.cash, m.cashSub) + '</div>';
+    if (v.noActions) out += '<div style="background:rgba(16,185,129,0.06);border:1px solid rgba(16,185,129,0.22);border-radius:8px;padding:14px 20px;display:flex;align-items:center;gap:12px;color:var(--green);font-size:13px">' + ic('check', 16) + '<span>Portfolio is on track. Try "US tech rally" to push it off target.</span></div>';
+    else out += '<div class="card clip"><div class="card-h" style="justify-content:flex-start">' + ic('alert', 15, '#d97706') + '<span style="font-size:13px;font-weight:500">Needs attention</span><span class="pill" style="background:rgba(245,158,11,0.14);color:var(--amber)">' + v.actionCount + '</span></div><div style="padding:12px 20px;display:flex;flex-direction:column;gap:10px">' +
       v.actions.map(function (a) {
-        return '<div style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap"><div style="display:flex;align-items:center;gap:10px;font-size:13px;color:var(--ink2)">' + (a.isCash ? ic('wallet', 14, '#d97706') : ic('trend', 14, '#dc2626')) + '<span class="dot" style="background:' + a.color + '"></span><span><strong style="color:var(--ink);font-weight:600">' + e(a.name) + '</strong> — ' + e(a.text) + ' <span style="font-size:11px;color:var(--faint);margin-left:4px">' + e(a.note) + '</span></span></div>' +
+        return '<div style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap"><div style="display:flex;align-items:center;gap:10px;font-size:13px;color:var(--ink2)">' + (a.isCash ? ic('wallet', 14, '#d97706') : ic('trend', 14, '#dc2626')) + '<span class="dot" style="background:' + a.color + '"></span><span><strong style="color:var(--ink);font-weight:600">' + e(a.name) + '</strong>: ' + e(a.text) + ' <span style="font-size:11px;color:var(--faint);margin-left:4px">' + e(a.note) + '</span></span></div>' +
           '<button class="btn" data-click="' + on(a.go) + '" style="font-size:10px;font-weight:600;color:' + a.fg + ';background:' + a.bg + ';border:1px solid ' + a.bd + ';padding:6px 12px">' + e(a.cta) + '</button></div>';
       }).join('') + '</div></div>';
     var c = v.chart;
     out += '<div class="g21"><div class="card" style="padding:20px 16px 12px"><div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:8px;padding:0 8px"><div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap"><div class="card-t">Portfolio value</div><div style="display:flex;gap:12px;font-size:11px;color:var(--mut)"><span style="display:flex;align-items:center;gap:5px"><span style="width:12px;height:2px;background:var(--blue);border-radius:2px"></span>Value</span><span style="display:flex;align-items:center;gap:5px"><span style="width:12px;border-top:1.5px dashed #60a5fa"></span>Invested</span></div></div><div style="display:flex;gap:4px">' +
-      v.ranges.map(function (r) { return '<button data-click="' + on(r.pick) + '" style="padding:3px 9px;border-radius:4px;font-size:11px;border:1px solid transparent;letter-spacing:0.05em;background:' + r.bg + ';color:' + r.fg + '">' + r.label + '</button>'; }).join('') +
+      v.ranges.map(function (r) { return '<button data-click="' + on(r.pick) + '" style="padding:3px 9px;border-radius:4px;font-size:11px;border:1px solid transparent;background:' + r.bg + ';color:' + r.fg + '">' + r.label + '</button>'; }).join('') +
       '</div></div><svg class="chart" width="100%" viewBox="0 0 640 226" style="display:block;overflow:visible" role="img" aria-label="Portfolio value over time"><defs><linearGradient id="gvalGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="5%" stop-color="#2563eb" stop-opacity="0.28"/><stop offset="95%" stop-color="#2563eb" stop-opacity="0"/></linearGradient></defs>' +
       [30, 105, 180].map(function (y) { return '<line x1="60" x2="632" y1="' + y + '" y2="' + y + '" stroke="rgba(0,0,0,0.07)" stroke-dasharray="3 3"/>'; }).join('') +
       '<text x="0" y="34">' + e(c.y1) + '</text><text x="0" y="109">' + e(c.y2) + '</text><text x="0" y="184">' + e(c.y3) + '</text>' +
@@ -690,9 +690,9 @@ class Component extends DCLogic {
   function strategies(v) {
     var cols = 'grid-template-columns:1.1fr 1.3fr 2.2fr 0.7fr 1.1fr 0.7fr;min-width:680px;padding:9px 22px';
     return '<div class="pad">' + v.stratCards.map(function (sc) {
-      return '<div class="card clip" style="border-radius:10px"><div style="padding:18px 22px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;border-bottom:1px solid rgba(0,0,0,0.06)"><div style="display:flex;align-items:center;gap:12px;min-width:0"><span class="dot" style="width:10px;height:10px;background:' + sc.color + '"></span><div style="display:flex;flex-direction:column;gap:3px"><div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap"><span style="font-size:16px;font-weight:500">' + e(sc.name) + '</span><span style="font-size:10px;font-weight:500;letter-spacing:0.06em;text-transform:uppercase;padding:2px 7px;border-radius:4px;background:var(--field);color:rgba(0,0,0,0.6)">' + e(sc.kind) + '</span></div><div style="font-size:12px;color:var(--mut)">' + e(sc.goal) + '</div></div></div>' +
-        '<div style="display:flex;align-items:center;gap:10px"><span class="pill" style="font-size:11px;padding:4px 10px;background:' + sc.badgeBg + ';color:' + sc.badgeFg + '">' + e(sc.badge) + '</span><button class="btn btn-ghost" data-click="' + on(sc.rebalance) + '">Rebalance →</button></div></div>' +
-        '<div class="stats"><div><div class="lbl" style="letter-spacing:0.08em">Invested value</div><div class="num" style="font-size:18px;font-weight:300;margin-top:6px">' + e(sc.value) + '</div></div><div><div class="lbl" style="letter-spacing:0.08em">Unrealized P&amp;L</div><div class="num" style="font-size:18px;font-weight:300;margin-top:6px;color:' + sc.pnlFg + '">' + e(sc.pnl) + '</div></div><div><div class="lbl" style="letter-spacing:0.08em">Uninvested cash</div><div class="num" style="font-size:18px;font-weight:300;margin-top:6px">' + e(sc.cash) + '</div></div><div><div class="lbl" style="letter-spacing:0.08em">Held across</div><div style="font-size:13px;margin-top:8px;color:#1e3a8a">' + e(sc.brokers) + '</div></div></div>' +
+      return '<div class="card clip" style="border-radius:10px"><div style="padding:18px 22px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;border-bottom:1px solid rgba(0,0,0,0.06)"><div style="display:flex;align-items:center;gap:12px;min-width:0"><span class="dot" style="width:10px;height:10px;background:' + sc.color + '"></span><div style="display:flex;flex-direction:column;gap:3px"><div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap"><span style="font-size:16px;font-weight:500">' + e(sc.name) + '</span><span style="font-size:11px;font-weight:500;padding:2px 7px;border-radius:4px;background:var(--field);color:rgba(0,0,0,0.6)">' + e(sc.kind) + '</span></div><div style="font-size:12px;color:var(--mut)">' + e(sc.goal) + '</div></div></div>' +
+        '<div style="display:flex;align-items:center;gap:10px"><span class="pill" style="font-size:11px;padding:4px 10px;background:' + sc.badgeBg + ';color:' + sc.badgeFg + '">' + e(sc.badge) + '</span><button class="btn btn-ghost" data-click="' + on(sc.rebalance) + '">Rebalance</button></div></div>' +
+        '<div class="stats"><div><div class="lbl">Invested value</div><div class="num" style="font-size:18px;font-weight:300;margin-top:6px">' + e(sc.value) + '</div></div><div><div class="lbl">Unrealized P&amp;L</div><div class="num" style="font-size:18px;font-weight:300;margin-top:6px;color:' + sc.pnlFg + '">' + e(sc.pnl) + '</div></div><div><div class="lbl">Uninvested cash</div><div class="num" style="font-size:18px;font-weight:300;margin-top:6px">' + e(sc.cash) + '</div></div><div><div class="lbl">Held across</div><div style="font-size:13px;margin-top:8px;color:#1e3a8a">' + e(sc.brokers) + '</div></div></div>' +
         '<div class="tscroll"><div class="tr hd" style="' + cols + '"><div>Instrument</div><div>Broker</div><div>Current vs target</div><div class="r">Current</div><div style="text-align:center">Target</div><div class="r">Drift</div></div>' +
         sc.rows.map(function (r) {
           return '<div class="tr num" style="' + cols + '"><div><span class="tick">' + r.tk + '</span></div><div style="font-size:12px;color:rgba(0,0,0,0.6)">' + e(r.brokers) + '</div><div style="position:relative;height:10px;border-radius:5px;background:var(--field)"><div style="position:absolute;left:0;top:0;bottom:0;border-radius:5px;width:' + r.barW + ';background:' + r.barC + ';transition:width .45s ease"></div><div style="position:absolute;top:-4px;bottom:-4px;width:2px;border-radius:1px;background:#0f172a;left:' + r.tgtL + '"></div></div><div class="r">' + r.cur + '</div>' +
@@ -705,7 +705,7 @@ class Component extends DCLogic {
     var f = v.form;
     var form = '<form class="card" id="g-txform" style="padding:20px;display:flex;flex-direction:column;gap:14px" novalidate><div style="font-size:13px;font-weight:500">Record a transaction</div>' +
       '<div role="group" aria-label="Transaction type" style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;background:var(--field);border-radius:8px;padding:3px">' +
-      v.types.map(function (t) { return '<button type="button" data-click="' + on(t.pick) + '" style="padding:6px 0;border-radius:6px;border:none;font-size:10.5px;font-weight:700;letter-spacing:0.04em;background:' + t.bg + ';color:' + t.fg + '">' + t.label + '</button>'; }).join('') + '</div>' +
+      v.types.map(function (t) { return '<button type="button" data-click="' + on(t.pick) + '" style="padding:6px 0;border-radius:6px;border:none;font-size:11px;font-weight:600;background:' + t.bg + ';color:' + t.fg + '">' + t.label + '</button>'; }).join('') + '</div>' +
       '<div class="field"><label for="g-f-strat">Strategy</label><select class="inp" id="g-f-strat" data-change="' + on(v.fset.strat) + '">' + opts(STRAT_OPTS, f.strat) + '</select></div>';
     if (v.formIsTrade) {
       form += '<div class="g2"><div class="field"><label for="g-f-tk">Ticker</label><select class="inp" id="g-f-tk" data-change="' + on(v.fset.ticker) + '">' + opts([['VOO', 'VOO'], ['QQQ', 'QQQ'], ['VXUS', 'VXUS'], ['AGG', 'AGG'], ['EWW', 'EWW'], ['SGOV', 'SGOV']], f.ticker) + '</select></div>' +
@@ -718,7 +718,7 @@ class Component extends DCLogic {
     form += '<div style="font-size:12px;color:rgba(0,0,0,0.6);background:#f8fafc;border:1px dashed rgba(37,99,235,0.25);border-radius:8px;padding:10px 12px;line-height:1.5">' + e(v.formPreview) + '</div>' +
       '<button type="submit" class="btn btn-dark" style="height:40px;font-size:12px">' + ic('plus', 13) + 'Add transaction</button>' +
       (v.hasFormMsg ? '<div role="status" style="font-size:12px;line-height:1.5;color:' + v.formMsgFg + '">' + e(v.formMsg) + '</div>' : '') +
-      '<div style="font-size:11.5px;line-height:1.55;color:var(--mut);border-top:1px solid rgba(0,0,0,0.06);padding-top:12px">Try buying VOO for Growth at Schwab. Retirement Core already holds VOO there, and Gael keeps each strategy’s shares and cost basis separate.</div></form>';
+      '<div style="font-size:11.5px;line-height:1.55;color:var(--mut);border-top:1px solid rgba(0,0,0,0.06);padding-top:12px">Try buying VOO for Growth at Schwab. Retirement Core already holds VOO there, and Gael keeps each strategy\'s shares and cost basis separate.</div></form>';
     SUBMIT = v.addTxn;
     var cols = 'grid-template-columns:0.95fr 0.9fr 1.3fr 0.7fr 0.9fr 0.7fr 0.9fr 1fr;gap:10px;min-width:700px';
     var led = '<div class="card clip"><div class="card-h"><div class="card-t">Ledger · append-only</div><div style="font-size:11px;color:var(--faint)">' + e(v.ledgerCount) + '</div></div><div class="tscroll"><div class="tr hd" style="' + cols + '"><div>Date</div><div>Type</div><div>Strategy</div><div>Broker</div><div>Ticker</div><div class="r">Qty</div><div class="r">Price</div><div class="r">Total</div></div>' +
@@ -733,19 +733,19 @@ class Component extends DCLogic {
       '<div class="field"><label for="g-r-m">Action</label><select class="inp" id="g-r-m" data-change="' + on(v.rset.mode) + '">' + opts([['DEPOSIT', 'Deposit (Buy)'], ['WITHDRAWAL', 'Need liquidity (Sell)'], ['DRIFT', 'Check drift']], rb.mode) + '</select></div>' +
       (v.rbShowAmt ? '<div class="field"><label for="g-r-a">' + e(v.rbAmtLabel) + '</label><input class="inp" id="g-r-a" type="text" inputmode="decimal" value="' + e(rb.amt) + '" data-input="' + on(v.rset.amt) + '"></div>'
         : '<div style="font-size:12px;line-height:1.5;color:var(--mut);padding-bottom:4px">Compares current weights to your targets. Sales inside the strategy pay for the buys.</div>') + '</div>';
-    if (v.rbCash.show) out += '<div style="background:rgba(245,158,11,0.08);border:1px solid rgba(245,158,11,0.35);border-radius:12px;padding:16px 20px;display:flex;align-items:center;gap:14px;flex-wrap:wrap">' + ic('wallet', 20, '#d97706') + '<div style="flex:1;min-width:200px"><div style="font-size:14px;font-weight:700;color:var(--amber);margin-bottom:2px">' + e(v.rbCash.title) + '</div><div style="font-size:12px;color:#92400e">Gael can invest it in the positions that are below target.</div></div><button class="btn" data-click="' + on(v.rbCash.go) + '" style="padding:8px 16px;font-size:12px;background:var(--amber);color:#fff;border:1px solid var(--amber)">' + e(v.rbCash.cta) + '</button></div>';
-    var st = function (l, val, col) { return '<div><div class="lbl" style="letter-spacing:0.08em;margin-bottom:4px">' + l + '</div><div class="v num" style="color:' + (col || 'var(--ink)') + '">' + val + '</div></div>'; };
+    if (v.rbCash.show) out += '<div style="background:rgba(245,158,11,0.08);border:1px solid rgba(245,158,11,0.35);border-radius:12px;padding:16px 20px;display:flex;align-items:center;gap:14px;flex-wrap:wrap">' + ic('wallet', 20, '#d97706') + '<div style="flex:1;min-width:200px"><div style="font-size:14px;font-weight:600;color:var(--amber);margin-bottom:2px">' + e(v.rbCash.title) + '</div><div style="font-size:12px;color:#92400e">Gael can invest it in the positions that are below target.</div></div><button class="btn" data-click="' + on(v.rbCash.go) + '" style="padding:8px 16px;font-size:12px;background:var(--amber);color:#fff;border:1px solid var(--amber)">' + e(v.rbCash.cta) + '</button></div>';
+    var st = function (l, val, col) { return '<div><div class="lbl" style="margin-bottom:4px">' + l + '</div><div class="v num" style="color:' + (col || 'var(--ink)') + '">' + val + '</div></div>'; };
     out += '<div class="card strip" style="border-radius:10px">' + st('Orders', p.count) + '<div class="vr"></div>' + st('Total buys', e(p.buys), 'var(--blue)') + '<div class="vr"></div>' + st('Total sells', e(p.sells)) + '<div class="vr"></div>' +
-      st('Max drift', '<span style="color:' + p.beforeFg + '">' + p.before + '</span> <span style="font-size:14px;color:rgba(0,0,0,0.4)">→</span> <span style="color:var(--green)">' + p.after + '</span>') + '</div>';
+      st('Max drift', '<span style="color:' + p.beforeFg + '">' + p.before + '</span> <span style="font-size:14px;color:rgba(0,0,0,0.4)">to</span> <span style="color:var(--green)">' + p.after + '</span>') + '</div>';
     var cols = 'grid-template-columns:0.7fr 0.9fr 1.2fr 0.8fr 0.9fr 1fr;gap:10px;min-width:450px';
     var orders = '<div class="card clip" style="border-radius:10px"><div class="card-h" style="font-size:13px;color:rgba(0,0,0,0.6)">' + e(p.headline) + '</div>';
     if (p.empty) orders += '<div style="padding:40px 24px;text-align:center;display:flex;flex-direction:column;gap:6px;align-items:center">' + ic('check', 22, '#047857') + '<div style="font-size:14px;font-weight:500">Nothing to trade</div><div style="font-size:12.5px;color:var(--mut)">' + e(p.emptyText) + '</div></div>';
     else orders += '<div class="tscroll"><div class="tr hd" style="' + cols + '"><div>Action</div><div>Ticker</div><div>Broker</div><div class="r">Qty</div><div class="r">Price</div><div class="r">Amount</div></div>' +
-      p.orders.map(function (o) { return '<div class="tr num" style="' + cols + ';padding:12px 20px"><div><span class="pill" style="font-weight:700;letter-spacing:0.06em;padding:3px 9px;background:' + o.bg + ';color:' + o.fg + '">' + o.side + '</span></div><div><span class="tick">' + o.tk + '</span></div><div style="color:rgba(0,0,0,0.65);font-size:12px">' + e(o.broker) + '</div><div class="r" style="color:var(--ink2)">' + o.qty + '</div><div class="r" style="color:var(--mut)">' + o.px + '</div><div class="r" style="font-weight:700">' + e(o.amt) + '</div></div>'; }).join('') +
+      p.orders.map(function (o) { return '<div class="tr num" style="' + cols + ';padding:12px 20px"><div><span class="pill" style="font-weight:600;padding:3px 9px;background:' + o.bg + ';color:' + o.fg + '">' + o.side + '</span></div><div><span class="tick">' + o.tk + '</span></div><div style="color:rgba(0,0,0,0.65);font-size:12px">' + e(o.broker) + '</div><div class="r" style="color:var(--ink2)">' + o.qty + '</div><div class="r" style="color:var(--mut)">' + o.px + '</div><div class="r" style="font-weight:600">' + e(o.amt) + '</div></div>'; }).join('') +
       '</div><div style="padding:14px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap"><div style="font-size:11.5px;line-height:1.5;color:var(--mut);max-width:300px">Gael never trades for you. Place these at your broker, then record them here.</div><button class="btn btn-dark" data-click="' + on(v.execute) + '" style="padding:9px 16px;font-size:12px">' + e(p.cta) + '</button></div>';
     orders += '</div>';
     var weights = '<div class="card" style="border-radius:10px;padding:16px 20px;display:flex;flex-direction:column;gap:14px"><div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap"><div class="card-t">Weights after these orders</div><div style="display:flex;gap:10px;font-size:10.5px;color:var(--mut)"><span style="display:flex;align-items:center;gap:4px"><span style="width:10px;height:6px;border-radius:2px;background:#bfdbfe"></span>Now</span><span style="display:flex;align-items:center;gap:4px"><span style="width:10px;height:6px;border-radius:2px;background:var(--blue)"></span>After</span><span style="display:flex;align-items:center;gap:4px"><span style="width:2px;height:10px;background:#0f172a"></span>Target</span></div></div>' +
-      p.rows.map(function (w) { return '<div style="display:flex;flex-direction:column;gap:6px"><div class="num" style="display:flex;justify-content:space-between;gap:8px;font-size:12px"><span style="font-weight:600">' + w.tk + '</span><span style="color:var(--mut)">' + w.before + ' → <strong style="color:#1e3a8a;font-weight:600">' + w.after + '</strong> · target ' + w.tgt + '</span></div><div style="position:relative;height:14px"><div style="position:absolute;left:0;top:0;height:6px;border-radius:3px;background:#bfdbfe;width:' + w.bw + ';transition:width .4s ease"></div><div style="position:absolute;left:0;top:8px;height:6px;border-radius:3px;background:var(--blue);width:' + w.aw + ';transition:width .4s ease"></div><div style="position:absolute;top:-2px;bottom:-2px;width:2px;background:#0f172a;border-radius:1px;left:' + w.tl + '"></div></div></div>'; }).join('') + '</div>';
+      p.rows.map(function (w) { return '<div style="display:flex;flex-direction:column;gap:6px"><div class="num" style="display:flex;justify-content:space-between;gap:8px;font-size:12px"><span style="font-weight:600">' + w.tk + '</span><span style="color:var(--mut)">' + w.before + ' to <strong style="color:#1e3a8a;font-weight:600">' + w.after + '</strong> · target ' + w.tgt + '</span></div><div style="position:relative;height:14px"><div style="position:absolute;left:0;top:0;height:6px;border-radius:3px;background:#bfdbfe;width:' + w.bw + ';transition:width .4s ease"></div><div style="position:absolute;left:0;top:8px;height:6px;border-radius:3px;background:var(--blue);width:' + w.aw + ';transition:width .4s ease"></div><div style="position:absolute;top:-2px;bottom:-2px;width:2px;background:#0f172a;border-radius:1px;left:' + w.tl + '"></div></div></div>'; }).join('') + '</div>';
     return out + '<div class="grb">' + orders + weights + '</div></div>';
   }
 

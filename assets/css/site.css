@@ -28,19 +28,6 @@
   unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
 
-/* Registered so the whole page can crossfade between ink and paper. */
-@property --bg      { syntax: "<color>"; inherits: true; initial-value: #100f0d; }
-@property --surface { syntax: "<color>"; inherits: true; initial-value: #171613; }
-@property --raised  { syntax: "<color>"; inherits: true; initial-value: #201e1a; }
-@property --fg      { syntax: "<color>"; inherits: true; initial-value: #efe9de; }
-@property --fg2     { syntax: "<color>"; inherits: true; initial-value: #aba498; }
-@property --fg3     { syntax: "<color>"; inherits: true; initial-value: #878074; }
-@property --line    { syntax: "<color>"; inherits: true; initial-value: rgba(239, 233, 222, 0.1); }
-@property --line2   { syntax: "<color>"; inherits: true; initial-value: rgba(239, 233, 222, 0.18); }
-@property --accent  { syntax: "<color>"; inherits: true; initial-value: #ea6a47; }
-@property --wash    { syntax: "<color>"; inherits: true; initial-value: rgba(234, 106, 71, 0.14); }
-@property --on-fg   { syntax: "<color>"; inherits: true; initial-value: #100f0d; }
-
 :root {
   /* ink (dark) */
   --bg: #100f0d;
@@ -55,7 +42,7 @@
   --wash: rgba(234, 106, 71, 0.14);
   --on-fg: #100f0d;
 
-  /* fixed references for the canvas, which always sits on ink */
+  /* fixed references for the canvas */
   --ink-dot: #efe9de;
   --ink-accent: #ea6a47;
 
@@ -73,24 +60,6 @@
   --r-lg: 16px;
 
   color-scheme: dark;
-  transition: --bg 700ms var(--ease), --surface 700ms var(--ease), --raised 700ms var(--ease),
-    --fg 700ms var(--ease), --fg2 700ms var(--ease), --fg3 700ms var(--ease), --line 700ms var(--ease),
-    --line2 700ms var(--ease), --accent 700ms var(--ease), --wash 700ms var(--ease), --on-fg 700ms var(--ease);
-}
-
-:root[data-theme="paper"] {
-  --bg: #f3efe7;
-  --surface: #fbf9f4;
-  --raised: #eae4d8;
-  --fg: #1c1914;
-  --fg2: #5b5247;
-  --fg3: #6f665a;
-  --line: rgba(28, 25, 20, 0.11);
-  --line2: rgba(28, 25, 20, 0.2);
-  --accent: #b3412a;
-  --wash: rgba(179, 65, 42, 0.1);
-  --on-fg: #f3efe7;
-  color-scheme: light;
 }
 
 /* ---------- base ---------- */
@@ -104,6 +73,9 @@ html {
   scroll-behavior: smooth;
   scroll-padding-top: calc(var(--nav-h) + 16px);
   background: var(--bg);
+  accent-color: var(--accent);
+  caret-color: var(--accent);
+  scrollbar-color: color-mix(in srgb, var(--fg) 22%, transparent) var(--bg);
 }
 
 body {
@@ -638,7 +610,7 @@ sup { line-height: 0; vertical-align: 0.5em; font-size: 0.62em; }
 }
 
 /* ==========================================================================
-   Sections (paper and ink)
+   Sections
    ========================================================================== */
 .section { padding: clamp(96px, 12vw, 160px) 0; position: relative; }
 
@@ -902,7 +874,6 @@ sup { line-height: 0; vertical-align: 0.5em; font-size: 0.62em; }
   background: var(--surface);
   border: 1px solid var(--line);
   border-radius: var(--r-lg);
-  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04), 0 12px 32px rgba(28, 25, 20, 0.05);
 }
 .panel-note {
   margin-top: 16px;
@@ -1148,11 +1119,24 @@ sup { line-height: 0; vertical-align: 0.5em; font-size: 0.62em; }
   display: block;
   width: 100%;
   border: 0;
-  background: #eef2f7;
+  background: var(--surface);
 }
 /* app demos fit the viewport, up to their natural height */
 .frame-app iframe { height: clamp(560px, calc(100vh - 96px), var(--h, 880px)); }
 .frame-spotify iframe { height: 352px; }
+
+/* a light page waits behind a dark gate until someone asks for it */
+.gate {
+  min-height: 360px;
+  padding: 48px 24px;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 20px;
+  text-align: center;
+}
+.gate-lede { max-width: 30em; font-size: 16px; line-height: 1.6; color: var(--fg2); text-wrap: pretty; }
+.gate-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
 
 .h1b-findings .figures { --cols: 4; margin-top: 40px; }
 
@@ -1172,9 +1156,9 @@ sup { line-height: 0; vertical-align: 0.5em; font-size: 0.62em; }
   width: 360px;
   max-width: 100%;
   padding: 12px;
-  background: #100f0d;
+  background: var(--raised);
   border-radius: 44px;
-  box-shadow: 0 1px 2px rgba(16, 15, 13, 0.08), 0 16px 40px -16px rgba(16, 15, 13, 0.28);
+  box-shadow: inset 0 0 0 1px var(--line2);
 }
 .phone iframe {
   display: block;
@@ -1182,7 +1166,7 @@ sup { line-height: 0; vertical-align: 0.5em; font-size: 0.62em; }
   height: 700px;
   border: 0;
   border-radius: 32px;
-  background: #f3efe7;
+  background: var(--surface);
 }
 
 /* ---------- off the clock ---------- */
@@ -1532,7 +1516,6 @@ sup { line-height: 0; vertical-align: 0.5em; font-size: 0.62em; }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  :root { transition: none; }
   *, *::before, *::after {
     transition-duration: 1ms !important;
     animation-duration: 1ms !important;

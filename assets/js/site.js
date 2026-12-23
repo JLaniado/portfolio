@@ -1,13 +1,7 @@
-/* Page chrome: theme by section, nav state, footnote popovers, reveals,
+/* Page chrome: nav state, footnote popovers, reveals,
  * the contact form, and the email link. No dependencies. */
 (() => {
-  const root = document.documentElement;
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
-
-  /* ---------- theme follows the section in the middle of the viewport ---------- */
-  const themed = Array.from(document.querySelectorAll('[data-theme]')).filter((el) => el !== root);
-  const metaTheme = document.querySelector('meta[name="theme-color"]');
-  const THEME_COLOR = { ink: '#100F0D', paper: '#F3EFE7' };
 
   const ledger = document.querySelector('.ledger');
 
@@ -18,17 +12,6 @@
 
   function onScroll() {
     const H = window.innerHeight;
-    const probe = H * 0.5;
-
-    let theme = 'ink';
-    for (const el of themed) {
-      const r = el.getBoundingClientRect();
-      if (r.top <= probe && r.bottom > probe) { theme = el.dataset.theme; break; }
-    }
-    if (root.dataset.theme !== theme) {
-      root.dataset.theme = theme;
-      if (metaTheme) metaTheme.setAttribute('content', THEME_COLOR[theme] || THEME_COLOR.ink);
-    }
 
     nav.classList.toggle('is-scrolled', window.scrollY > 8);
 
@@ -53,6 +36,19 @@
   }, { passive: true });
   window.addEventListener('resize', onScroll);
   onScroll();
+
+  /* ---------- frames that wait to be asked for ---------- */
+  document.querySelectorAll('[data-frame-src]').forEach((box) => {
+    const btn = box.querySelector('[data-frame-load]');
+    if (!btn) return;
+    btn.addEventListener('click', () => {
+      const f = document.createElement('iframe');
+      f.src = box.dataset.frameSrc;
+      f.title = box.dataset.frameTitle || '';
+      box.replaceChildren(f);
+      f.focus();
+    });
+  });
 
   /* mobile sheet */
   const toggle = nav.querySelector('.nav-toggle');

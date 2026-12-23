@@ -1256,7 +1256,7 @@ sup { line-height: 0; vertical-align: 0.5em; font-size: 0.62em; }
   margin: 0;
   padding: 0;
   border: 0;
-  background: transparent;
+  background: #0c0b0a;
   color: var(--fg);
 }
 .lightbox::backdrop { background: rgba(12, 11, 10, 0.97); }

@@ -41,6 +41,8 @@
   --accent: #ea6a47;
   --wash: rgba(234, 106, 71, 0.14);
   --on-fg: #100f0d;
+  /* the ledger rule that opens a table or an exhibit: firm, but never a bright line on dark */
+  --rule: color-mix(in srgb, var(--fg) 42%, var(--bg));
 
   /* fixed references for the canvas */
   --ink-dot: #efe9de;
@@ -657,7 +659,7 @@ sup { line-height: 0; vertical-align: 0.5em; font-size: 0.62em; }
 /* ---------- record table ---------- */
 .record-work { margin-top: 64px; }
 .record-work .block-title { border-bottom: 0; }
-.ledger-table { border-top: 1px solid var(--fg); }
+.ledger-table { border-top: 1px solid var(--rule); }
 .lt-head,
 .lt-row > summary {
   display: grid;
@@ -819,7 +821,7 @@ sup { line-height: 0; vertical-align: 0.5em; font-size: 0.62em; }
 .exhibit {
   margin-top: 128px;
   padding-top: 32px;
-  border-top: 1px solid var(--fg);
+  border-top: 1px solid var(--rule);
 }
 .exhibit-head {
   display: grid;
@@ -1127,7 +1129,7 @@ sup { line-height: 0; vertical-align: 0.5em; font-size: 0.62em; }
 
 /* a light page waits behind a dark gate until someone asks for it */
 .gate {
-  min-height: 360px;
+  min-height: 280px;
   padding: 48px 24px;
   display: grid;
   place-content: center;

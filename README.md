@@ -23,7 +23,7 @@ GitHub Pages from `main`, root folder: Settings, Pages, Source `main` / `(root)`
 ```
 index.html                 the whole site
 assets/css/site.css        design tokens, layout, components, responsive rules
-assets/js/site.js          theme by section, nav, footnote popovers, reveals, click-to-load embeds, email
+assets/js/site.js          nav, footnote popovers, reveals, click-to-load embeds, email
 assets/js/ledger.js        the 4,000-dot canvas and its six layouts
 assets/js/exhibits.js      credit policy simulator, fee calculator, concert chart, streaming bars
 assets/fonts/              Instrument Serif and Inter, self-hosted woff2

@@ -12,17 +12,19 @@ The site should read like a well-made annual report written by one person: quiet
 
 ## Color
 
-Two themes on one set of custom properties. The page cross-fades between them (700ms) as sections with `data-theme` pass the middle of the viewport.
+One dark theme, ink, for the whole page. The page used to cross-fade into a light paper theme for the record and the exhibits, and readers found the jump from black to near-white dazzling, so it never switches now. Depth comes from lightness: panels sit one step lighter than the page, controls one step lighter again.
 
-| Token | Ink | Paper | Use |
-|---|---|---|---|
-| `--bg` | `#100F0D` | `#F3EFE7` | page |
-| `--surface` | `#171613` | `#FBF9F4` | panels |
-| `--raised` | `#201E1A` | `#EAE4D8` | controls, image backgrounds |
-| `--fg` | `#EFE9DE` | `#1C1914` | primary text |
-| `--fg2` | `#ABA498` | `#5B5247` | secondary text |
-| `--fg3` | `#878074` | `#6F665A` | muted text, axes |
-| `--accent` | `#EA6A47` | `#B3412A` | the one accent |
+| Token | Ink | Use |
+|---|---|---|
+| `--bg` | `#100F0D` | page |
+| `--surface` | `#171613` | panels |
+| `--raised` | `#201E1A` | controls, image backgrounds |
+| `--fg` | `#EFE9DE` | primary text |
+| `--fg2` | `#ABA498` | secondary text |
+| `--fg3` | `#878074` | muted text, axes |
+| `--accent` | `#EA6A47` | the one accent |
+
+No large light surfaces. An embed that is itself a light page (the H-1B explorer) waits behind a dark panel and loads only when someone asks for it. The Gael demo is drawn in the same warm dark palette. Shadows stay off on dark; a panel is set apart by its border and its lighter fill.
 
 All text pairs were checked at 4.5:1 or better. The accent marks one thing per view: the active chapter dots, the current policy, the money lost to fees, the busiest concert year. Hairlines are `--line` and `--line2`, the text color at low opacity. No gradients on surfaces, no glows, no colored shadows.
 
@@ -73,7 +75,8 @@ One accent per chart, thin marks, a recessive grid, direct labels only where the
 - One `<h1>`, sections as `<h2>`, landmarks, skip link, visible focus rings.
 - The canvas is `aria-hidden`; each chapter carries a screen-reader description of its visual.
 - Footnotes are real links to the notes list, with a popover on hover, focus, or first tap.
-- Fonts are self-hosted and preloaded. The Gael demo, the H-1B explorer, and the Spotify player load only when someone asks for them.
+- Fonts are self-hosted and preloaded. The Gael demo and the Spotify player load lazily; the H-1B explorer loads only when someone presses its button.
+- Asset links carry a `?v=` date; bump it when CSS or JS changes so returning visitors get the new files.
 
 ## Writing rules
 

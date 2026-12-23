@@ -1505,6 +1505,7 @@ sup { line-height: 0; vertical-align: 0.5em; font-size: 0.62em; }
   .photos { margin-top: 96px; }
   .photo-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
   .photo-grid .is-lead { grid-row: span 1; }
+  .photo-grid li:last-child:nth-child(even) { grid-column: span 2; }
   .lb-figure { padding: 64px 12px 88px; }
   .lb-img { max-width: calc(100vw - 24px); max-height: calc(100vh - 152px); max-height: calc(100dvh - 152px); }
   .lb-prev, .lb-next { top: auto; bottom: 20px; transform: none; }

@@ -1812,9 +1812,9 @@ sup { line-height: 0; vertical-align: 0.5em; font-size: 0.62em; }
   .glance-grid li:first-child { border-top: 0; }
   .glance-fig { font-size: 34px; }
   .glance-cap { font-size: 15px; }
-  .phase b { font-size: 11px; }
-  .phase { padding: 0 6px; }
-  .phase-years span:nth-child(even) { display: none; }
+  /* the stop cards carry the timeline on phones; the bar is too narrow to label */
+  .phases { display: none; }
+  .stops { margin-top: 32px; }
   .hero-avatar { width: 56px; height: 56px; border-radius: 14px; }
   .hero-firms ul { grid-template-columns: repeat(2, max-content); gap: 8px 28px; }
   .exhibit { margin-top: 96px; }

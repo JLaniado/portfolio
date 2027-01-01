@@ -50,7 +50,7 @@ One dark theme, ink, for the whole page. The page used to cross-fade into a ligh
 | `--fg3` | `#878074` | muted text, axes |
 | `--accent` | `#EA6A47` | the one accent |
 
-No large light surfaces. Every embed is dark too: the Gael demo and the H-1B explorer (its own repo) use the same warm dark palette. If an embed ever has to be a light page, put it behind a button so it loads only when someone asks. Shadows stay off on dark; a panel is set apart by its border and its lighter fill.
+No large light surfaces. Every embed is dark too: the Gael demo uses the same warm dark palette, and so does the full H-1B explorer (its own repo) that Exhibit 4 links to. If an embed ever has to be a light page, put it behind a button so it loads only when someone asks. Shadows stay off on dark; a panel is set apart by its border and its lighter fill.
 
 All text pairs were checked at 4.5:1 or better. The accent marks one thing per view: the active chapter dots, the current policy, the money lost to fees, the busiest concert year. Hairlines are `--line` and `--line2`, the text color at low opacity. No gradients on surfaces, no glows, no colored shadows.
 
@@ -91,6 +91,12 @@ A block inside Off the clock: a three-column grid of 3:2 frames, the first one t
 
 To add a photo: export it at 800 and 1600px wide as JPEG and WebP with no metadata into `assets/img/photos/` (`name-800.jpg`, `name-1600.webp`, and so on), copy one `<li>` in `.photo-grid`, and write its alt text. Add `class="is-lead"` to the one that should lead.
 
+## Exhibit 4: who sponsors
+
+The full H-1B explorer is a desktop tool with a sidebar of filters and a wide table, so it is not embedded. A page inside a page reads badly on a phone. The exhibit shows one view of it instead, built here: role tabs (consulting, finance, marketing, operations, analytics, all roles), a one-sentence lede with the role's filings and how much the ten busiest employers file, and the top six employers as ruled rows with a bar, the count, and the share that are first-time hires. The first bar is the accent. On phones each row stacks name and count, then the bar, then the share. A link in the note opens the full explorer.
+
+The data is `assets/data/h1b-snapshot.json`, written by `src/build_portfolio_snapshot.py` in the h1b_analysis repo. Copy it over when the data there changes. Employer names are tidied for reading there (EY, Walmart, McKinsey & Company), with the same rules the explorer uses.
+
 ## Charts
 
 One accent per chart, thin marks, a recessive grid, direct labels only where they help, and a hover tooltip on every plot. The concert chart labels only the peak year. The fee chart labels its two lines at their ends and lets the accent area match the accent "Lost to fees" figure above it. The policy chart shows all 64 rule combinations faintly, the efficiency path, the random-cut baseline, and the current policy; clicking a combination applies it.
@@ -106,7 +112,7 @@ One accent per chart, thin marks, a recessive grid, direct labels only where the
 - One `<h1>`, sections as `<h2>`, landmarks, skip link, visible focus rings.
 - The canvas is `aria-hidden`; each chapter carries a screen-reader description of its visual.
 - Footnotes are real links to the notes list, with a popover on hover, focus, or first tap.
-- Fonts are self-hosted and preloaded. The Gael demo, the H-1B explorer, and the Spotify player load lazily.
+- Fonts are self-hosted and preloaded. The Gael demo and the Spotify player load lazily. Exhibit 4 loads a 4 KB JSON file, not the 5 MB explorer.
 - Asset links carry a `?v=` date; bump it when CSS or JS changes so returning visitors get the new files.
 
 ## Writing rules

@@ -1,0 +1,245 @@
+{
+ "source": "DOL OFLC H-1B (LCA) disclosure data, FY2025 and FY2026 Q1 to Q3, MBA-relevant occupations, employers with 3 or more filings",
+ "roles": [
+  {
+   "key": "all",
+   "label": "All MBA roles",
+   "filings": 184089,
+   "employers": 11302,
+   "new": 0.504,
+   "top10_share": 0.238,
+   "top": [
+    {
+     "name": "Amazon",
+     "filings": 12865,
+     "new": 0.433
+    },
+    {
+     "name": "EY",
+     "filings": 9253,
+     "new": 0.372
+    },
+    {
+     "name": "Deloitte",
+     "filings": 5398,
+     "new": 0.409
+    },
+    {
+     "name": "Infosys",
+     "filings": 3280,
+     "new": 0.137
+    },
+    {
+     "name": "Goldman Sachs",
+     "filings": 2619,
+     "new": 0.658
+    },
+    {
+     "name": "Google",
+     "filings": 2377,
+     "new": 0.597
+    }
+   ]
+  },
+  {
+   "key": "finance",
+   "label": "Finance",
+   "filings": 26892,
+   "employers": 3318,
+   "new": 0.598,
+   "top10_share": 0.327,
+   "top": [
+    {
+     "name": "EY",
+     "filings": 2292,
+     "new": 0.398
+    },
+    {
+     "name": "Goldman Sachs",
+     "filings": 1635,
+     "new": 0.628
+    },
+    {
+     "name": "JPMorgan Chase & Co.",
+     "filings": 1143,
+     "new": 0.541
+    },
+    {
+     "name": "Citigroup",
+     "filings": 797,
+     "new": 0.553
+    },
+    {
+     "name": "Morgan Stanley",
+     "filings": 730,
+     "new": 0.637
+    },
+    {
+     "name": "Bank of America",
+     "filings": 652,
+     "new": 0.557
+    }
+   ]
+  },
+  {
+   "key": "consulting",
+   "label": "Consulting",
+   "filings": 10596,
+   "employers": 1918,
+   "new": 0.526,
+   "top10_share": 0.401,
+   "top": [
+    {
+     "name": "Boston Consulting Group",
+     "filings": 947,
+     "new": 0.717
+    },
+    {
+     "name": "Infosys",
+     "filings": 760,
+     "new": 0.263
+    },
+    {
+     "name": "McKinsey & Company",
+     "filings": 637,
+     "new": 0.482
+    },
+    {
+     "name": "EY",
+     "filings": 533,
+     "new": 0.356
+    },
+    {
+     "name": "Deloitte",
+     "filings": 310,
+     "new": 0.413
+    },
+    {
+     "name": "EXL",
+     "filings": 267,
+     "new": 0.655
+    }
+   ]
+  },
+  {
+   "key": "marketing",
+   "label": "Marketing",
+   "filings": 10477,
+   "employers": 2923,
+   "new": 0.649,
+   "top10_share": 0.262,
+   "top": [
+    {
+     "name": "Amazon",
+     "filings": 1021,
+     "new": 0.544
+    },
+    {
+     "name": "Google",
+     "filings": 377,
+     "new": 0.737
+    },
+    {
+     "name": "Microsoft",
+     "filings": 295,
+     "new": 0.386
+    },
+    {
+     "name": "TT Commerce & Global Services",
+     "filings": 276,
+     "new": 0.986
+    },
+    {
+     "name": "ByteDance",
+     "filings": 192,
+     "new": 0.74
+    },
+    {
+     "name": "TikTok",
+     "filings": 176,
+     "new": 0.886
+    }
+   ]
+  },
+  {
+   "key": "operations",
+   "label": "Operations",
+   "filings": 9740,
+   "employers": 2301,
+   "new": 0.609,
+   "top10_share": 0.338,
+   "top": [
+    {
+     "name": "Amazon",
+     "filings": 1914,
+     "new": 0.528
+    },
+    {
+     "name": "Tesla",
+     "filings": 498,
+     "new": 0.594
+    },
+    {
+     "name": "Apple",
+     "filings": 235,
+     "new": 0.447
+    },
+    {
+     "name": "EY",
+     "filings": 129,
+     "new": 0.147
+    },
+    {
+     "name": "Google",
+     "filings": 114,
+     "new": 0.579
+    },
+    {
+     "name": "Cummins",
+     "filings": 94,
+     "new": 0.564
+    }
+   ]
+  },
+  {
+   "key": "analytics",
+   "label": "Analytics",
+   "filings": 30929,
+   "employers": 4610,
+   "new": 0.508,
+   "top10_share": 0.267,
+   "top": [
+    {
+     "name": "Amazon",
+     "filings": 3510,
+     "new": 0.405
+    },
+    {
+     "name": "Walmart",
+     "filings": 827,
+     "new": 0.427
+    },
+    {
+     "name": "Deloitte",
+     "filings": 810,
+     "new": 0.377
+    },
+    {
+     "name": "EY",
+     "filings": 537,
+     "new": 0.156
+    },
+    {
+     "name": "Google",
+     "filings": 475,
+     "new": 0.474
+    },
+    {
+     "name": "JPMorgan Chase & Co.",
+     "filings": 458,
+     "new": 0.349
+    }
+   ]
+  }
+ ]
+}

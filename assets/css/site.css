@@ -1336,6 +1336,72 @@ sup { line-height: 0; vertical-align: 0.5em; font-size: 0.62em; }
 
 .h1b-findings .figures { --cols: 4; margin-top: 40px; }
 
+/* Exhibit 4: who sponsors, by role. Built for a phone first. */
+.sponsors-head {
+  padding: 24px 24px 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px 32px;
+}
+.sponsors-lede {
+  font-family: var(--serif);
+  font-size: clamp(22px, 2.2vw, 28px);
+  line-height: 1.2;
+  max-width: 30ch;
+  text-wrap: pretty;
+}
+.sponsors-tabs {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.sponsors-tabs::-webkit-scrollbar { display: none; }
+.sponsors-tabs button {
+  flex: none;
+  padding: 6px 0;
+  border: 0;
+  border-bottom: 1px solid transparent;
+  background: none;
+  color: var(--fg3);
+  font-size: 14px;
+  font-weight: 500;
+  white-space: nowrap;
+  transition: color 160ms var(--ease), border-color 160ms var(--ease);
+}
+.sponsors-tabs button:hover { color: var(--fg); }
+.sponsors-tabs button[aria-selected="true"] { color: var(--fg); border-bottom-color: var(--fg); }
+.sponsors-list { margin: 24px 24px 8px; border-top: 1px solid var(--line); }
+.sponsors-list li {
+  display: grid;
+  grid-template-columns: 24px minmax(140px, 240px) minmax(0, 1fr) 64px 148px;
+  gap: 16px;
+  align-items: center;
+  min-height: 52px;
+  border-bottom: 1px solid var(--line);
+  font-size: 15px;
+}
+.sponsors-list li:last-child { border-bottom: 0; }
+.sp-rank { color: var(--fg3); font-size: 13px; }
+.sp-name { color: var(--fg); font-weight: 500; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.sp-track { height: 6px; position: relative; }
+.sp-fill {
+  position: absolute;
+  inset: 0 auto 0 0;
+  border-radius: 0 1px 1px 0;
+  background: var(--fg3);
+  transform-origin: left;
+  transform: scaleX(0);
+  transition: transform 700ms var(--ease);
+}
+.sponsors-list.is-drawn .sp-fill { transform: scaleX(1); }
+.sponsors-list li:first-child .sp-fill { background: var(--accent); }
+.sp-n { text-align: right; color: var(--fg); }
+.sp-new { text-align: right; color: var(--fg3); font-size: 13px; }
+.sponsors-note .link { margin-left: 4px; font-size: 13px; }
+
 .also {
   margin-top: 120px;
   display: grid;
@@ -1739,6 +1805,22 @@ sup { line-height: 0; vertical-align: 0.5em; font-size: 0.62em; }
   .figures-hero dd { margin-top: 0; }
   .figures-hero .fig { font-size: 32px; }
   .h1b-findings .figures { --cols: 1; }
+  .sponsors-head { display: block; padding: 20px 16px 0; }
+  .sponsors-list { margin: 20px 16px 4px; }
+  .sponsors-tabs { margin: 16px -16px 0; padding: 0 16px; gap: 18px; }
+  .sponsors-list li {
+    grid-template-columns: 20px minmax(0, 1fr) auto;
+    grid-template-areas: "rank name n" ". bar bar" ". new new";
+    gap: 4px 12px;
+    padding: 12px 0;
+    min-height: 0;
+  }
+  .sp-rank { grid-area: rank; }
+  .sp-name { grid-area: name; }
+  .sp-n { grid-area: n; }
+  .sp-track { grid-area: bar; margin-top: 6px; }
+  .sp-new { grid-area: new; text-align: left; margin-top: 2px; }
+  .sponsors-note .link { display: flex; margin: 8px 0 0; }
   .h1b-findings .figures > div { display: grid; grid-template-columns: minmax(0, 1fr); }
 
   .stats, .stats-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }

@@ -21,7 +21,7 @@
 
   <link rel="preload" href="assets/fonts/instrument-serif-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="assets/css/site.css?v=20270101-polish" />
+  <link rel="stylesheet" href="assets/css/site.css?v=20270101-h1b" />
   <script>document.documentElement.classList.add('js');</script>
   <link rel="preconnect" href="https://formsubmit.co" crossorigin />
 </head>
@@ -813,8 +813,13 @@
             </dl>
           </div>
 
-          <div class="panel frame frame-app frame-tall">
-            <iframe src="https://jlaniado.github.io/h1b_analysis/" title="Sponsorship explorer for H-1B and green card filings" loading="lazy" style="--h: 920px"></iframe>
+          <div class="panel sponsors" id="sponsors">
+            <div class="sponsors-head">
+              <p class="sponsors-lede" id="sponsors-lede" aria-live="polite">Who files the most H-1B visas for consulting roles</p>
+              <div class="sponsors-tabs" role="tablist" aria-label="Role family" id="sponsors-tabs"></div>
+            </div>
+            <ol class="sponsors-list" id="sponsors-list"></ol>
+            <p class="panel-note sponsors-note">H-1B filings for MBA-type roles, FY2025 through FY2026 Q3. First-time hires are new positions and transfers in from another employer.<sup><a class="fn" href="#note-6" data-note="6">6</a></sup> <a class="link" href="https://jlaniado.github.io/h1b_analysis/" target="_blank" rel="noopener">Filter every employer in the full explorer<svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a></p>
           </div>
         </article>
 
@@ -1049,6 +1054,6 @@
 
   <script src="assets/js/site.js?v=20270101" defer></script>
   <script src="assets/js/ledger.js?v=20270101-3" defer></script>
-  <script src="assets/js/exhibits.js?v=20261223" defer></script>
+  <script src="assets/js/exhibits.js?v=20270101" defer></script>
 </body>
 </html>

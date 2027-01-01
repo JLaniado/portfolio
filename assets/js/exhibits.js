@@ -431,4 +431,71 @@
       list.appendChild(li);
     });
   })();
+  /* ======================================================================
+     Exhibit 4: who sponsors, by role. A small native view of the explorer,
+     built for a phone; the full tool is one link away.
+     ====================================================================== */
+  (function sponsors() {
+    const root = document.getElementById('sponsors');
+    if (!root) return;
+    const tabs = document.getElementById('sponsors-tabs');
+    const list = document.getElementById('sponsors-list');
+    const lede = document.getElementById('sponsors-lede');
+    const ORDER = ['consulting', 'finance', 'marketing', 'operations', 'analytics', 'all'];
+    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+    fetch('assets/data/h1b-snapshot.json?v=20270101')
+      .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
+      .then((data) => {
+        const roles = ORDER.map((k) => data.roles.find((r) => r.key === k)).filter(Boolean);
+        roles.forEach((role, i) => {
+          const b = document.createElement('button');
+          b.type = 'button';
+          b.setAttribute('role', 'tab');
+          b.dataset.key = role.key;
+          b.textContent = role.key === 'all' ? 'All roles' : role.label;
+          b.addEventListener('click', () => show(role));
+          b.addEventListener('keydown', (e) => {
+            if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+            e.preventDefault();
+            const next = roles[(i + (e.key === 'ArrowRight' ? 1 : roles.length - 1)) % roles.length];
+            show(next);
+            tabs.querySelector(`[data-key="${next.key}"]`).focus();
+          });
+          tabs.appendChild(b);
+        });
+        show(roles[0], true);
+      })
+      .catch(() => { root.hidden = true; });
+
+    function show(role, first) {
+      tabs.querySelectorAll('button').forEach((b) => {
+        const on = b.dataset.key === role.key;
+        b.setAttribute('aria-selected', String(on));
+        b.tabIndex = on ? 0 : -1;
+        if (on && !first) b.scrollIntoView({ block: 'nearest', inline: 'nearest', behavior: reduce.matches ? 'auto' : 'smooth' });
+      });
+      const what = role.key === 'all' ? 'MBA-type roles' : role.label.toLowerCase() + ' roles';
+      lede.innerHTML = `<span class="num">${fmtInt(role.filings)}</span> H-1B filings for ${what}. The ten busiest employers file <span class="num">${fmtPct(role.top10_share, 0)}</span> of them.`;
+      const max = role.top[0].filings;
+      list.innerHTML = '';
+      role.top.forEach((t, i) => {
+        const li = document.createElement('li');
+        li.innerHTML =
+          `<span class="sp-rank num">${i + 1}</span>` +
+          `<span class="sp-name">${t.name}</span>` +
+          `<span class="sp-track" aria-hidden="true"><span class="sp-fill" style="width:${((t.filings / max) * 100).toFixed(1)}%;transition-delay:${i * 50}ms"></span></span>` +
+          `<span class="sp-n num">${fmtInt(t.filings)}</span>` +
+          `<span class="sp-new">${fmtPct(t.new, 0)} first-time hires</span>`;
+        li.setAttribute('aria-label', `${t.name}, ${fmtInt(t.filings)} filings, ${fmtPct(t.new, 0)} first-time hires`);
+        list.appendChild(li);
+      });
+      if (!reduce.matches) {
+        list.classList.remove('is-drawn');
+        requestAnimationFrame(() => requestAnimationFrame(() => list.classList.add('is-drawn')));
+      } else {
+        list.classList.add('is-drawn');
+      }
+    }
+  })();
 })();

@@ -282,7 +282,7 @@
       ['Fall 2025', 'Spring 2026', 'Fall 2026', 'Spring 2027'].forEach((t, sem) => {
         note({ kind: 'text', x: (colX(sem * 2) + colX(sem * 2 + 1)) / 2, y: base + u * 0.5 + 10, at: 't', text: t, accent: sem === 3 });
       });
-      note({ kind: 'text', x: (colX(6) + colX(7)) / 2, y: base - 6.6 * u, at: 'b', text: 'Still ahead', accent: true });
+      note({ kind: 'text', x: (colX(6) + colX(7)) / 2, y: base - 5.5 * u - 6, at: 'b', text: 'Still ahead', accent: true });
       return 0;
     },
     // quarterly revenue stacked by vertical; the last four quarters are the forecast

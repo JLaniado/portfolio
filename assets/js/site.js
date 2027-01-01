@@ -8,7 +8,11 @@
   /* ---------- nav ---------- */
   const nav = document.getElementById('nav');
   const navLinks = Array.from(document.querySelectorAll('.nav-links a[data-section]'));
-  const sections = navLinks.map((a) => document.getElementById(a.dataset.section)).filter(Boolean);
+  // a link can stand for several sections ("Career" covers the path and each job)
+  const sections = navLinks.flatMap((a) => a.dataset.section.split(' ').map((id) => {
+    const el = document.getElementById(id);
+    return el && { el, link: a };
+  })).filter(Boolean);
 
   function onScroll() {
     const H = window.innerHeight;
@@ -17,15 +21,10 @@
 
     let active = null;
     for (const s of sections) {
-      const r = s.getBoundingClientRect();
-      if (r.top <= H * 0.4 && r.bottom > H * 0.4) active = s.id;
+      const r = s.el.getBoundingClientRect();
+      if (r.top <= H * 0.4 && r.bottom > H * 0.4) active = s.link;
     }
-    // the top of the ledger is the hero; only mark "Ledger" once the chapters start
-    if (active === 'top') {
-      const first = document.getElementById('ch-2020');
-      if (first && first.getBoundingClientRect().top > H * 0.6) active = null;
-    }
-    navLinks.forEach((a) => a.classList.toggle('is-active', a.dataset.section === active));
+    navLinks.forEach((a) => a.classList.toggle('is-active', a === active));
   }
 
   let queued = false;
@@ -202,7 +201,8 @@
       if (!desktop.matches || reduceMotion.matches || e.ctrlKey) return;
       if (Math.abs(e.deltaY) < Math.abs(e.deltaX)) return;
       const y = window.scrollY, t = tops(), last = t[t.length - 1];
-      const inside = y < last + window.innerHeight - 4;
+      // only inside the chapters: above the first one and below the last, scroll normally
+      const inside = y >= t[0] - 2 && y < last + window.innerHeight - 4;
       if (!inside) return;
       // swallow the tail of a trackpad swipe so it doesn't nudge the page after landing
       if (busy || performance.now() - settledAt < 300) { e.preventDefault(); if (busy) release(); return; }

@@ -1,8 +1,10 @@
 /* The ledger: 4,000 dots that re-lay themselves for each chapter.
  *
- * Every layout illustrates how that job's model works. The shapes are drawn
- * for this page from a seeded random generator and carry no company data:
- *   hero      a plain grid
+ * Every layout illustrates how that job's work operated. The shapes are drawn
+ * for this page from a seeded random generator and carry no company data.
+ * Each layout also places plain labels (chips, a cutoff line, column names)
+ * in the #ledger-notes overlay, so a first-time reader needs no legend:
+ *   hero      a plain grid (unused since the hero left the ledger)
  *   nubank20  applicants ranked by score; below the cutoff dims, the A/B slice turns red
  *   klar22    dots sized by expected value; negative value shrinks, top tenth red
  *   cohorts   vintage triangle, one row per monthly cohort, red deepening with age
@@ -22,6 +24,7 @@
   const caption = document.getElementById('ledger-caption');
   const capText = document.getElementById('ledger-caption-text');
   const keyText = document.getElementById('ledger-key');
+  const notesEl = document.getElementById('ledger-notes');
   const ticks = Array.from(document.querySelectorAll('#ledger-progress span'));
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 
@@ -139,6 +142,18 @@
     fieldReady = true;
   }
 
+  /* ---------- labels ----------
+   * Layouts push plain-language labels here; render() turns them into DOM.
+   *   chip   {x, y, text, at, accent, maxW}    a small tag over or beside the dots
+   *   chips  {x, y, at, items:[{text, accent}], maxW}  a stack of tags
+   *   text   {x, y, text, at, accent}          a bare label, used under columns
+   *   vline  {x, y1, y2, accent}               a thin vertical rule, e.g. a cutoff
+   *   hline  {x1, x2, y, accent}               a thin bracket over or under a group
+   * `at` is the anchor point of the element: c, t, b, l, r, tl, tr, bl, br.
+   */
+  let notes = [];
+  const note = (n) => { notes.push(n); };
+
   /* ---------- layouts ---------- */
   const hide = (i) => set(i, X[i], Y[i], 0, 0, C[i]);
   const layouts = {
@@ -159,6 +174,12 @@
         const declined = c < CUT, test = c >= AB && c < CUT;
         set(i, R.x + (c + 0.5) * cell, R.y + (r + 0.5) * cell, s, test ? 1 : declined ? 0.16 : 0.92, test ? 1 : 0);
       }
+      const cutX = R.x + CUT * cell;
+      note({ kind: 'vline', x: cutX, y1: R.y - 6, y2: R.y + R.h + 6 });
+      note({ kind: 'text', x: cutX, y: R.y - 12, at: 'b', text: 'Cutoff' });
+      note({ kind: 'chip', x: R.x + (AB / 2) * cell, y: R.y + R.h / 2, at: 'c', text: 'Declined', maxW: AB * cell - 8 });
+      note({ kind: 'chip', x: R.x + ((CUT + COLS) / 2) * cell, y: R.y + R.h / 2, at: 'c', text: 'Approved' });
+      note({ kind: 'chip', x: R.x + ((AB + CUT) / 2) * cell, y: R.y + R.h + 14, at: 't', text: 'Offered a card in a test', accent: true });
       return 0;
     },
     // same ranking idea, now by expected value, with size showing the value
@@ -173,6 +194,15 @@
         const s = v <= 0 ? cell * 0.18 : cell * (0.3 + 0.52 * Math.min(v / vmax, 1));
         set(i, R.x + (c + 0.5) * cell, R.y + (r + 0.5) * cell, s, v <= 0 ? 0.18 : top ? 1 : 0.9, top ? 1 : 0);
       }
+      let neg = 0;
+      for (let i = 0; i < N; i++) if (VALUE[i] <= 0) neg++;
+      const cut = Math.floor(neg / ROWS);
+      const cutX = R.x + cut * cell;
+      note({ kind: 'vline', x: cutX, y1: R.y - 6, y2: R.y + R.h + 6 });
+      note({ kind: 'text', x: cutX, y: R.y - 12, at: 'b', text: 'Break-even' });
+      note({ kind: 'chip', x: R.x + (cut / 2) * cell, y: R.y + R.h / 2, at: 'c', text: 'Declined: would cost the bank money', maxW: cut * cell - 16 });
+      note({ kind: 'chip', x: R.x + ((cut + COLS * 0.9) / 2) * cell, y: R.y + R.h / 2, at: 'c', text: 'Approved' });
+      note({ kind: 'chip', x: R.x + COLS * 0.95 * cell, y: R.y + R.h + 14, at: 't', text: 'Most valuable tenth', accent: true });
       return 0;
     },
     // vintage triangle: row = cohort, column = months on book
@@ -190,6 +220,11 @@
         }
       }
       for (; k < N; k++) hide(k);
+      // the empty corner of the staircase holds the legend
+      note({ kind: 'chips', x: R.x + R.w * 0.6, y: R.y + R.h * 0.56, at: 'tl', maxW: R.w * 0.4, items: [
+        { text: 'Each row: customers who joined in the same month' },
+        { text: 'Redder: more of them stopped paying', accent: true }
+      ] });
       return 0;
     },
     // businesses in five risk grades, ten across, stacked from the baseline
@@ -202,6 +237,7 @@
       const base = R.y + R.h - cell * 0.5;
       const s = cell * 0.62;
       let k = 0;
+      const NAMES = ['A', 'B', 'C', 'D', 'E'];
       GRADES.forEach((n, g) => {
         const gx = ox + g * (W + GAP) * cell;
         const declined = g === GRADES.length - 1;
@@ -209,8 +245,15 @@
           const c = j % W, r = Math.floor(j / W);
           set(k, gx + (c + 0.5) * cell, base - r * cell, s, declined ? 1 : 0.92, declined ? 1 : 0);
         }
+        note({ kind: 'text', x: gx + (W / 2) * cell, y: base + cell * 0.5 + 10, at: 't', text: 'Grade ' + NAMES[g], accent: declined });
       });
       for (; k < N; k++) hide(k);
+      const top = base - (maxRows + 1) * cell;
+      const gx = (g) => ox + g * (W + GAP) * cell;
+      note({ kind: 'hline', x1: gx(0), x2: gx(3) + W * cell, y: top });
+      note({ kind: 'text', x: (gx(0) + gx(3) + W * cell) / 2, y: top - 8, at: 'b', text: 'Approved, with a credit line sized to the grade' });
+      note({ kind: 'hline', x1: gx(4), x2: gx(4) + W * cell, y: top, accent: true });
+      note({ kind: 'text', x: gx(4) + (W / 2) * cell, y: top - 8, at: 'b', text: 'Declined', accent: true });
       return 0;
     },
     // one block of dots per course, a column per term; the final semester is red
@@ -236,6 +279,10 @@
       // capstone: one wide block under the last semester's two minis
       set(k++, (colX(6) + colX(7)) / 2, base - 0.5 * u, u * 1.74, 1, 1);
       for (; k < N; k++) hide(k);
+      ['Fall 2025', 'Spring 2026', 'Fall 2026', 'Spring 2027'].forEach((t, sem) => {
+        note({ kind: 'text', x: (colX(sem * 2) + colX(sem * 2 + 1)) / 2, y: base + u * 0.5 + 10, at: 't', text: t, accent: sem === 3 });
+      });
+      note({ kind: 'text', x: (colX(6) + colX(7)) / 2, y: base - 6.6 * u, at: 'b', text: 'Still ahead', accent: true });
       return 0;
     },
     // quarterly revenue stacked by vertical; the last four quarters are the forecast
@@ -262,9 +309,84 @@
         }
       }
       for (; k < N; k++) hide(k);
+      const qx = (q) => ox + q * (W + GAP) * cell;
+      const under = base + cell * 0.5 + 10;
+      note({ kind: 'hline', x1: qx(0), x2: qx(FORECAST - 1) + W * cell, y: under });
+      note({ kind: 'text', x: (qx(0) + qx(FORECAST - 1) + W * cell) / 2, y: under + 8, at: 't', text: 'Past quarters' });
+      note({ kind: 'hline', x1: qx(FORECAST), x2: qx(Q - 1) + W * cell, y: under, accent: true });
+      note({ kind: 'text', x: (qx(FORECAST) + qx(Q - 1) + W * cell) / 2, y: under + 8, at: 't', text: 'Forecast', accent: true });
+      note({ kind: 'chips', x: R.x, y: R.y, at: 'tl', maxW: R.w * 0.5, items: [
+        { text: 'Shades: customer industries' },
+        { text: 'The forecast adds up across industries' }
+      ] });
       return 0;
     }
   };
+
+  function placeNote(el, n) {
+    el.style.left = n.x + 'px';
+    el.style.top = n.y + 'px';
+    el.dataset.at = n.at || 'c';
+    if (n.accent) el.classList.add('is-accent');
+    if (n.maxW) el.style.maxWidth = Math.max(80, n.maxW) + 'px';
+  }
+  function buildNotes() {
+    const frag = document.createDocumentFragment();
+    const clamp = [];
+    notes.forEach((n) => {
+      let el;
+      if (n.kind === 'vline') {
+        el = document.createElement('i');
+        el.className = 'ln-v';
+        el.style.left = n.x + 'px';
+        el.style.top = n.y1 + 'px';
+        el.style.height = (n.y2 - n.y1) + 'px';
+      } else if (n.kind === 'hline') {
+        el = document.createElement('i');
+        el.className = 'ln-h';
+        el.style.left = n.x1 + 'px';
+        el.style.top = n.y + 'px';
+        el.style.width = (n.x2 - n.x1) + 'px';
+      } else if (n.kind === 'chips') {
+        el = document.createElement('span');
+        el.className = 'ln-stack';
+        n.items.forEach((it) => {
+          const c = document.createElement('span');
+          c.className = 'ln-chip' + (it.accent ? ' is-accent' : '');
+          c.textContent = it.text;
+          el.append(c);
+        });
+        placeNote(el, n);
+      } else {
+        el = document.createElement('span');
+        el.className = n.kind === 'chip' ? 'ln-chip' : 'ln-text';
+        el.textContent = n.text;
+        placeNote(el, n);
+        clamp.push(el);
+      }
+      if (n.accent) el.classList.add('is-accent');
+      frag.append(el);
+    });
+    notesEl.replaceChildren(frag);
+    // keep centered labels inside the drawing area
+    clamp.forEach((el) => {
+      const r = el.getBoundingClientRect();
+      const lo = R.x - 4, hi = R.x + R.w + 4;
+      if (r.left < lo) el.style.left = (parseFloat(el.style.left) + lo - r.left) + 'px';
+      else if (r.right > hi) el.style.left = (parseFloat(el.style.left) - (r.right - hi)) + 'px';
+    });
+  }
+  let notesTimer = 0;
+  function renderNotes(instant) {
+    if (!notesEl) return;
+    clearTimeout(notesTimer);
+    if (instant) { buildNotes(); notesEl.classList.remove('is-swapping'); return; }
+    notesEl.classList.add('is-swapping');
+    notesTimer = setTimeout(() => {
+      buildNotes();
+      notesEl.classList.remove('is-swapping');
+    }, 260);
+  }
 
   function set(i, x, y, s, a, c) {
     tX[i] = x; tY[i] = y; tS[i] = s; tA[i] = a; tC[i] = c;
@@ -274,7 +396,9 @@
     if (!layouts[name]) return;
     layout = name;
     field.from = field.a;
+    notes = [];
     field.to = layouts[name]();
+    renderNotes(opts.instant || reduceMotion.matches || opts.entrance);
 
     const instant = opts.instant || reduceMotion.matches;
     if (instant) {
@@ -424,17 +548,26 @@
     field.to = layouts[name]();
     for (let i = 0; i < N; i++) { X[i] = tX[i]; Y[i] = tY[i]; S[i] = 0; A[i] = 0; C[i] = tC[i]; }
     started = false;
-    setChapter(idx, { force: true, entrance: true });
-    started = true;
-    caption.classList.add('is-on');
+    // the ledger sits below the hero now, so the dots ink in when it first
+    // comes into view, not while nobody can see them
+    let entered = false;
+    const enter = () => {
+      if (entered) return;
+      entered = true;
+      setChapter(currentIndex(), { force: true, entrance: true });
+      started = true;
+      caption.classList.add('is-on');
+    };
 
-    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('scroll', () => { if (entered) onScroll(); }, { passive: true });
     window.addEventListener('resize', onResize);
     if ('IntersectionObserver' in window) {
       new IntersectionObserver((entries) => {
         visible = entries[0].isIntersecting;
-        if (visible) draw();
+        if (visible) { enter(); draw(); }
       }).observe(section);
+    } else {
+      enter();
     }
   }
 

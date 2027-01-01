@@ -21,7 +21,7 @@
 
   <link rel="preload" href="assets/fonts/instrument-serif-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="assets/css/site.css?v=20261223-7" />
+  <link rel="stylesheet" href="assets/css/site.css?v=20270101" />
   <script>document.documentElement.classList.add('js');</script>
   <link rel="preconnect" href="https://formsubmit.co" crossorigin />
 </head>
@@ -45,9 +45,10 @@
         <span class="brand-name">Jaime Laniado Cohen</span>
       </a>
       <nav class="nav-links" aria-label="Sections">
-        <a href="#ch-2020" data-section="top">Ledger</a>
+        <a href="#path" data-section="path work-intro work">Career</a>
+        <a href="#edge" data-section="edge">What I bring</a>
         <a href="#record" data-section="record">Record</a>
-        <a href="#exhibits" data-section="exhibits">Exhibits</a>
+        <a href="#exhibits" data-section="exhibits">Projects</a>
         <a href="#off-the-clock" data-section="off-the-clock">Off the clock</a>
         <a href="#contact" data-section="contact">Contact</a>
       </nav>
@@ -59,9 +60,10 @@
       </div>
     </div>
     <div class="nav-sheet" id="nav-sheet" hidden>
-      <a href="#ch-2020">Ledger</a>
+      <a href="#path">Career</a>
+      <a href="#edge">What I bring</a>
       <a href="#record">Record</a>
-      <a href="#exhibits">Exhibits</a>
+      <a href="#exhibits">Projects</a>
       <a href="#off-the-clock">Off the clock</a>
       <a href="#contact">Contact</a>
     </div>
@@ -69,157 +71,356 @@
 
   <main id="main">
     <!-- ============================================================
-         LEDGER: hero + five chapters over one sticky dot canvas (illustrations, no company data)
+         HERO: who I am, in one look
          ============================================================ -->
-    <section class="ledger" id="top" aria-label="Introduction and career">
+    <section class="hero-wrap" id="top" aria-label="Introduction">
+      <div class="wrap hero-grid">
+        <div class="hero">
+          <p class="hero-status">
+            <span>MBA 2027, Carnegie Mellon Tepper School of Business</span>
+            <span>Joining NVIDIA full time in 2027</span>
+          </p>
+          <h1 class="hero-name">Jaime<br />Laniado Cohen</h1>
+          <p class="hero-lede">I build the models companies use to decide who gets credit and what next quarter will look like.</p>
+          <p class="hero-sub">Five years in credit risk at three Mexican fintechs, an MBA at Carnegie Mellon, and next, finance at NVIDIA.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#path">
+              See my path<svg class="icon" aria-hidden="true"><use href="#i-down"/></svg>
+            </a>
+            <a class="btn btn-ghost" href="#message">Request my résumé</a>
+          </div>
+          <div class="hero-firms">
+            <p class="hero-firms-label">Where I've worked and studied</p>
+            <ul>
+              <li><a href="#ch-2026"><img class="firm-mark" src="assets/img/logos/nvidia.png" alt="" width="24" height="24" /><span>NVIDIA</span></a></li>
+              <li><a href="#ch-2025"><img class="firm-mark" src="assets/img/logos/tepper.png" alt="" width="24" height="24" /><span>Tepper</span></a></li>
+              <li><a href="#ch-2024"><img class="firm-mark" src="assets/img/logos/kontempo.png" alt="" width="24" height="24" /><span>Kontempo</span></a></li>
+              <li><a href="#ch-2022"><img class="firm-mark" src="assets/img/logos/klar.png" alt="" width="24" height="24" /><span>Klar</span></a></li>
+              <li><a href="#ch-2020"><img class="firm-mark" src="assets/img/logos/nubank.png" alt="" width="24" height="24" /><span>Nubank</span></a></li>
+              <li><a href="#record-deloitte"><img class="firm-mark" src="assets/img/logos/deloitte.png" alt="" width="24" height="24" /><span>Deloitte</span></a></li>
+            </ul>
+          </div>
+        </div>
+        <figure class="hero-portrait">
+          <picture>
+            <source srcset="assets/img/profile/jaime-portrait-ink.webp" type="image/webp" />
+            <img src="assets/img/profile/jaime-portrait-ink.jpg" alt="Portrait of Jaime Laniado Cohen" width="800" height="1000" fetchpriority="high" decoding="async" />
+          </picture>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         AT A GLANCE: four facts, no reading required
+         ============================================================ -->
+    <section class="glance" id="glance" aria-labelledby="glance-title">
+      <div class="wrap">
+        <h2 class="glance-title reveal" id="glance-title">At a glance</h2>
+        <ul class="glance-grid">
+          <li class="reveal">
+            <span class="glance-fig">5 years</span>
+            <span class="glance-cap">building credit risk models at Nubank, Klar, and Kontempo, in Mexico</span>
+          </li>
+          <li class="reveal">
+            <span class="glance-fig">4 years</span>
+            <span class="glance-cap">from intern to running a startup's entire credit function</span>
+          </li>
+          <li class="reveal">
+            <span class="glance-fig">MBA</span>
+            <span class="glance-cap">from Carnegie Mellon's Tepper School, on a merit scholarship, May 2027</span>
+          </li>
+          <li class="reveal is-next">
+            <span class="glance-fig">NVIDIA</span>
+            <span class="glance-cap">next: full time on the Data Center finance team, after building its revenue forecast as an intern</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         THE PATH: every stop, in plain words
+         ============================================================ -->
+    <section class="section path" id="path" aria-labelledby="path-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="section-index">Career</p>
+          <h2 class="section-title" id="path-title">The path so far</h2>
+          <p class="section-lede">Eight stops since 2019. Each card says what the company is and what I did there.</p>
+        </header>
+
+        <div class="phases reveal" aria-hidden="true">
+          <div class="phase-bar">
+            <span class="phase" style="--from: 0.5; --to: 0.75"><b>Consulting</b></span>
+            <span class="phase" style="--from: 1.0; --to: 6.6"><b>Credit risk at fintechs in Mexico</b></span>
+            <span class="phase" style="--from: 6.6; --to: 8.4"><b>MBA</b></span>
+            <span class="phase is-next" style="--from: 8.4; --to: 9"><b>NVIDIA</b></span>
+          </div>
+          <div class="phase-years">
+            <span style="--at: 0">2019</span><span style="--at: 1">2020</span><span style="--at: 2">2021</span><span style="--at: 3">2022</span><span style="--at: 4">2023</span><span style="--at: 5">2024</span><span style="--at: 6">2025</span><span style="--at: 7">2026</span><span style="--at: 8">2027</span>
+          </div>
+        </div>
+
+        <ol class="stops">
+          <li class="stop reveal">
+            <a href="#record-deloitte">
+              <span class="stop-top"><span class="stop-year">2019</span><img class="firm-mark" src="assets/img/logos/deloitte.png" alt="" width="24" height="24" /></span>
+              <span class="stop-firm">Deloitte</span>
+              <span class="stop-what">Global consulting firm</span>
+              <span class="stop-me">Summer associate on the innovation team in Tel Aviv</span>
+            </a>
+          </li>
+          <li class="stop reveal">
+            <a href="#ch-2020">
+              <span class="stop-top"><span class="stop-year">2020</span><img class="firm-mark" src="assets/img/logos/nubank.png" alt="" width="24" height="24" /></span>
+              <span class="stop-firm">Nubank</span>
+              <span class="stop-what">Digital bank from Brazil, just launching its credit card in Mexico</span>
+              <span class="stop-me">Intern who built its first credit risk model for Mexico</span>
+            </a>
+          </li>
+          <li class="stop reveal">
+            <a href="#ch-2022">
+              <span class="stop-top"><span class="stop-year">2022</span><img class="firm-mark" src="assets/img/logos/klar.png" alt="" width="24" height="24" /></span>
+              <span class="stop-firm">Klar</span>
+              <span class="stop-what">Mexican digital bank</span>
+              <span class="stop-me">Analyst, promoted from junior analyst, approving customers by what they're worth to the bank</span>
+            </a>
+          </li>
+          <li class="stop reveal">
+            <a href="#ch-2023">
+              <span class="stop-top"><span class="stop-year">2023</span><img class="firm-mark" src="assets/img/logos/nubank.png" alt="" width="24" height="24" /></span>
+              <span class="stop-firm">Nubank, again</span>
+              <span class="stop-what">Back to the same bank, in a senior role</span>
+              <span class="stop-me">Senior analyst whose credit forecasts informed its quarterly earnings reports</span>
+            </a>
+          </li>
+          <li class="stop reveal">
+            <a href="#ch-2024">
+              <span class="stop-top"><span class="stop-year">2024</span><img class="firm-mark" src="assets/img/logos/kontempo.png" alt="" width="24" height="24" /></span>
+              <span class="stop-firm">Kontempo</span>
+              <span class="stop-what">Startup that lends to small businesses</span>
+              <span class="stop-me">Credit manager who ran the whole credit function</span>
+            </a>
+          </li>
+          <li class="stop reveal">
+            <a href="#ch-2025">
+              <span class="stop-top"><span class="stop-year">2025</span><img class="firm-mark" src="assets/img/logos/tepper.png" alt="" width="24" height="24" /></span>
+              <span class="stop-firm">Carnegie Mellon</span>
+              <span class="stop-what">Tepper School of Business, in Pittsburgh</span>
+              <span class="stop-me">Full-time MBA on a merit scholarship, and a teaching assistant for Finance I and II</span>
+            </a>
+          </li>
+          <li class="stop reveal">
+            <a href="#ch-2026">
+              <span class="stop-top"><span class="stop-year">2026</span><img class="firm-mark" src="assets/img/logos/nvidia.png" alt="" width="24" height="24" /></span>
+              <span class="stop-firm">NVIDIA</span>
+              <span class="stop-what">The company that makes the chips behind AI</span>
+              <span class="stop-me">Summer finance intern who built the Data Center revenue forecast</span>
+            </a>
+          </li>
+          <li class="stop is-next reveal">
+            <div>
+              <span class="stop-top"><span class="stop-year">2027</span><img class="firm-mark" src="assets/img/logos/nvidia.png" alt="" width="24" height="24" /></span>
+              <span class="stop-firm">NVIDIA, full time</span>
+              <span class="stop-what">Santa Clara, California</span>
+              <span class="stop-me">Joining the Data Center financial planning and analysis team</span>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         EACH JOB IN ONE PICTURE: chapters over one sticky dot canvas
+         (illustrations, no company data)
+         ============================================================ -->
+    <section class="work-intro" id="work-intro" aria-labelledby="work-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="section-index">Each job in one picture</p>
+          <h2 class="section-title" id="work-title">What I actually did</h2>
+          <p class="section-lede">One picture per job. Each square is a person, a business, or a course, and the labels show the decision my work drove. The pictures are drawn for this page, with no company data.<sup><a class="fn" href="#note-1" data-note="1">1</a></sup></p>
+        </header>
+      </div>
+    </section>
+
+    <section class="ledger" id="work" aria-label="Each job in one picture">
       <div class="ledger-sticky" aria-hidden="true">
         <canvas class="ledger-canvas" id="ledger-canvas"></canvas>
+        <div class="ledger-notes" id="ledger-notes"></div>
         <div class="ledger-caption" id="ledger-caption">
-          <span class="key"><i></i><span id="ledger-key">Illustration</span></span>
+          <span class="key"><i></i><span id="ledger-key"></span></span>
           <span class="ledger-caption-text" id="ledger-caption-text"></span>
         </div>
         <div class="ledger-progress" id="ledger-progress">
-          <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+          <span></span><span></span><span></span><span></span><span></span><span></span>
         </div>
       </div>
 
       <div class="ledger-steps">
-        <!-- Step 0: hero -->
-        <div class="step step-hero" data-layout="hero"
-             data-key="Illustration"
-             data-caption="Each chapter redraws these dots to show how the model I built there works. Drawn for this page, with no company data.">
-          <div class="step-body hero">
-            <div class="hero-id">
-              <picture>
-                <source srcset="assets/img/profile/jaime-avatar-ink.webp" type="image/webp" />
-                <img class="hero-avatar" src="assets/img/profile/jaime-avatar-ink.jpg" alt="" width="64" height="64" fetchpriority="high" />
-              </picture>
-              <p class="hero-status">
-                <span>MBA 2027, Carnegie Mellon Tepper School of Business</span>
-                <span>Joining NVIDIA Data Center FP&amp;A in 2027</span>
-              </p>
-            </div>
-            <h1 class="hero-name">Jaime<br />Laniado Cohen</h1>
-            <p class="hero-lede">I like problems where a better model changes a decision, like who gets credit, what a quarter will look like, and where capital should go.</p>
-            <p class="hero-sub">Five years in credit risk at Nubank, Klar, and Kontempo. Last summer I built a revenue forecasting model for NVIDIA's Data Center FP&amp;A team.<sup><a class="fn" href="#note-1" data-note="1">1</a></sup></p>
-            <div class="hero-actions">
-              <a class="btn btn-primary" href="#ch-2020">
-                Read the ledger<svg class="icon" aria-hidden="true"><use href="#i-down"/></svg>
-              </a>
-              <a class="btn btn-ghost" href="#message">Request my résumé</a>
-            </div>
-            <div class="hero-firms">
-              <p class="hero-firms-label">Where I've worked and studied</p>
-              <ul>
-                <li><a href="#ch-2026"><img class="firm-mark" src="assets/img/logos/nvidia.png" alt="" width="24" height="24" /><span>NVIDIA</span></a></li>
-                <li><a href="#ch-2025"><img class="firm-mark" src="assets/img/logos/tepper.png" alt="" width="24" height="24" /><span>Tepper</span></a></li>
-                <li><a href="#ch-2024"><img class="firm-mark" src="assets/img/logos/kontempo.png" alt="" width="24" height="24" /><span>Kontempo</span></a></li>
-                <li><a href="#ch-2022"><img class="firm-mark" src="assets/img/logos/klar.png" alt="" width="24" height="24" /><span>Klar</span></a></li>
-                <li><a href="#ch-2020"><img class="firm-mark" src="assets/img/logos/nubank.png" alt="" width="24" height="24" /><span>Nubank</span></a></li>
-                <li><a href="#record-deloitte"><img class="firm-mark" src="assets/img/logos/deloitte.png" alt="" width="24" height="24" /><span>Deloitte</span></a></li>
-              </ul>
-            </div>
-            <p class="sr-only">Visual: a grid of dots that each chapter redraws to illustrate how that model works. The shapes are illustrative and contain no company data.</p>
-          </div>
-        </div>
-
-        <!-- Step 1: Nubank 2020 -->
+        <!-- Nubank 2020 -->
         <article class="step" id="ch-2020" data-layout="nubank20"
-                 data-key="1 applicant"
-                 data-caption="Illustration. Applicants ranked by model score; the dim ones fall below the cutoff. Red is the slice just under it that an A/B test offered credit to.">
+                 data-key="1 square, 1 applicant"
+                 data-caption="Sorted from least to most likely to pay back. The model draws the cutoff.">
           <div class="step-body chapter">
-            <p class="chapter-meta"><span class="chapter-year">2020</span><span>Nubank, Mexico City</span><span>Business Analyst Intern</span></p>
-            <h2 class="chapter-title">The first model</h2>
-            <p>I joined the credit strategy and underwriting squad when Nubank's credit card in Mexico was still new, and developed its first-generation credit risk model.</p>
-            <p>I also evaluated a foundational A/B test that extended offers to applicants Nubank had previously rejected, monitored customer cohorts, and proposed underwriting and initial-limit policies.</p>
-            <p class="chapter-tools"><span>Tools</span>SQL, Python, Apache Spark</p>
-            <p class="chapter-links"><a class="link" href="https://www.linkedin.com/feed/update/urn:li:ugcPost:6874732289729941504" target="_blank" rel="noopener">See it on LinkedIn<svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a></p>
-            <p class="sr-only">Visual: dots sorted by score, with those below the cutoff dimmed and a red band just below the cutoff for the A/B test.</p>
+            <p class="chapter-meta"><span class="chapter-year">2020</span><span>Nubank, Mexico City</span><span>Intern</span></p>
+            <h2 class="chapter-title">Who should get a credit card?</h2>
+            <p class="chapter-plain">Nubank, a digital bank from Brazil, had just launched its credit card in Mexico. I built its first model to predict who would pay back, so it could decide who to approve.</p>
+            <p class="chapter-impact"><span>Why it mattered</span>It was the first credit risk model for Nubank's card in Mexico. I also evaluated a test that offered cards to people it used to turn down.</p>
+            <details class="chapter-more">
+              <summary>The details<svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+              <div class="chapter-more-body">
+                <p>I joined the credit strategy and underwriting squad as a Business Analyst Intern and developed the card's first-generation credit risk model. I evaluated a foundational A/B test that extended offers to applicants Nubank had previously rejected, monitored customer cohorts, and proposed underwriting and initial-limit policies.</p>
+                <p class="chapter-tools"><span>Tools</span>SQL, Python, Apache Spark</p>
+                <p class="chapter-links"><a class="link" href="https://www.linkedin.com/feed/update/urn:li:ugcPost:6874732289729941504" target="_blank" rel="noopener">See it on LinkedIn<svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a></p>
+              </div>
+            </details>
+            <p class="sr-only">Picture: squares for applicants sorted by how likely they are to pay back. Those left of the cutoff are declined and dimmed; a red slice just below the cutoff was offered a card in a test; the rest are approved.</p>
           </div>
         </article>
 
-        <!-- Step 2: Klar 2022 -->
+        <!-- Klar 2022 -->
         <article class="step" id="ch-2022" data-layout="klar22"
-                 data-key="1 applicant"
-                 data-caption="Illustration. Each dot is sized by the applicant's expected value. Approve where it is positive; red marks the most valuable tenth.">
+                 data-key="1 square, 1 applicant"
+                 data-caption="Bigger squares are worth more to the bank. Sorted from least to most valuable.">
           <div class="step-body chapter">
-            <p class="chapter-meta"><span class="chapter-year">2022</span><span>Klar, Mexico City</span><span>Analyst, promoted from Jr. Analyst</span></p>
-            <h2 class="chapter-title">Underwriting by customer value</h2>
-            <p>At Klar, a Mexican digital bank, I built a valuation-based underwriting framework: approve an applicant when their expected value to the bank is positive. It ran on ETL pipelines I wrote in SQL and dbt, with curated tables in S3 and Redshift.</p>
-            <p>I prepared risk and financial analyses for institutional lenders, and turned A/B test results into pricing and credit-limit elasticity curves, then used DCF-based optimization to maximize risk-adjusted margin.</p>
-            <p class="chapter-tools"><span>Tools</span>SQL, dbt, Amazon S3, Redshift, Python</p>
-            <p class="chapter-links"><a class="link" href="https://www.linkedin.com/feed/update/urn:li:ugcPost:6960028684535693312" target="_blank" rel="noopener">See it on LinkedIn<svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a></p>
-            <p class="sr-only">Visual: dots of different sizes for expected value, with negative-value applicants shrunk away and the top tenth in red.</p>
+            <p class="chapter-meta"><span class="chapter-year">2022</span><span>Klar, Mexico City</span><span>Analyst</span></p>
+            <h2 class="chapter-title">Lending by what a customer is worth</h2>
+            <p class="chapter-plain">Klar is a Mexican digital bank. I built a framework that approves an applicant when they are expected to earn the bank more than they cost.</p>
+            <p class="chapter-impact"><span>Why it mattered</span>Approvals were tied to what each customer is worth to the bank. I also set prices and credit limits from A/B tests, and was promoted from junior analyst.</p>
+            <details class="chapter-more">
+              <summary>The details<svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+              <div class="chapter-more-body">
+                <p>The valuation-based underwriting framework approves an applicant when their expected value to the bank is positive. It ran on ETL pipelines I wrote in SQL and dbt, with curated tables in S3 and Redshift. I prepared risk and financial analyses for institutional lenders, and turned A/B test results into pricing and credit-limit elasticity curves, then used DCF-based optimization to maximize risk-adjusted margin.</p>
+                <p class="chapter-tools"><span>Tools</span>SQL, dbt, Amazon S3, Redshift, Python</p>
+                <p class="chapter-links"><a class="link" href="https://www.linkedin.com/feed/update/urn:li:ugcPost:6960028684535693312" target="_blank" rel="noopener">See it on LinkedIn<svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a></p>
+              </div>
+            </details>
+            <p class="sr-only">Picture: squares for applicants sized by their value to the bank. The ones that would cost the bank money are tiny and declined; the rest are approved, and the most valuable tenth is red.</p>
           </div>
         </article>
 
-        <!-- Step 3: Nubank 2023 (cohorts) -->
+        <!-- Nubank 2023 -->
         <article class="step" id="ch-2023" data-layout="cohorts"
-                 data-key="1 cohort-month"
-                 data-caption="Illustration. Each row is a month of new customers, each column a month on book. Red deepens as losses mature, which is what a cohort model forecasts.">
+                 data-key="1 row, 1 month of new customers"
+                 data-caption="Left to right: months since they joined. Forecasting how each row turns red is what my models did.">
           <div class="step-body chapter">
-            <p class="chapter-meta"><span class="chapter-year">2023</span><span>Nubank, remote</span><span>Credit Risk Management Senior Analyst</span></p>
-            <h2 class="chapter-title">Models that went into the earnings report</h2>
-            <p>I went back to Nubank to own the credit guidance pipeline for the Mexican credit card. My cohort models and driver analyses informed quarterly earnings reports, and I partnered with Finance and Investor Relations on the earnings-call narrative.</p>
-            <p>Every month I produced the Risk Appetite Statement KPIs that the CRO and senior leadership reviewed. I also refactored the Scala queries on Databricks into modular, unit-tested functions, which took most of the manual work out of recurring reporting.</p>
-            <p class="chapter-tools"><span>Tools</span>Scala, Apache Spark, Databricks, Python</p>
-            <p class="chapter-links"><a class="link" href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7087506557751480320" target="_blank" rel="noopener">See it on LinkedIn<svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a></p>
-            <p class="sr-only">Visual: a staircase of dots, one row per monthly cohort, shading toward red as each cohort ages.</p>
+            <p class="chapter-meta"><span class="chapter-year">2023</span><span>Nubank, remote</span><span>Senior Analyst</span></p>
+            <h2 class="chapter-title">Numbers for the earnings report</h2>
+            <p class="chapter-plain">Back at Nubank, I owned the forecasts of how much credit card lending in Mexico would go unpaid.</p>
+            <p class="chapter-impact"><span>Why it mattered</span>My models informed Nubank's quarterly earnings reports, and I worked with Finance and Investor Relations on what it told investors.</p>
+            <details class="chapter-more">
+              <summary>The details<svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+              <div class="chapter-more-body">
+                <p>As Credit Risk Management Senior Analyst I owned the credit guidance pipeline for the Mexican credit card. My cohort models and driver analyses informed quarterly earnings reports, and I partnered with Finance and Investor Relations on the earnings-call narrative.</p>
+                <p>Every month I produced the Risk Appetite Statement KPIs that the CRO and senior leadership reviewed. I also refactored the Scala queries on Databricks into modular, unit-tested functions, which took most of the manual work out of recurring reporting.</p>
+                <p class="chapter-tools"><span>Tools</span>Scala, Apache Spark, Databricks, Python</p>
+                <p class="chapter-links"><a class="link" href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7087506557751480320" target="_blank" rel="noopener">See it on LinkedIn<svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a></p>
+              </div>
+            </details>
+            <p class="sr-only">Picture: a staircase of squares, one row per month of new customers, turning red as each group ages and more of it stops paying.</p>
           </div>
         </article>
 
-        <!-- Step 4: Kontempo 2024 -->
+        <!-- Kontempo 2024 -->
         <article class="step" id="ch-2024" data-layout="kontempo"
-                 data-key="1 business"
-                 data-caption="Illustration. Businesses sorted into five risk grades by the scorecard. Red is the grade the policy declines.">
+                 data-key="1 square, 1 small business"
+                 data-caption="The scorecard I built sorts each business into one of five risk grades.">
           <div class="step-body chapter">
             <p class="chapter-meta"><span class="chapter-year">2024</span><span>Kontempo, Mexico City</span><span>Credit Manager</span></p>
-            <h2 class="chapter-title">Credit, end to end</h2>
-            <p>Kontempo is an early-stage B2B buy now, pay later fintech. I ran the whole credit function: the KYC and KYB process, the policies and models, and the credit committee that assigned credit lines to small and mid-size businesses.</p>
-            <p>To parse unstructured SME financials, I built a multi-agent LLM workflow in which specialist agents and an agentic CRO reach consensus. It made the CEO's review of each company much faster. My scorecard combined decision-tree cutoffs with logistic regression, and I built the profitability and unit economics forecasts with the CEO and Finance that shaped capital strategy.</p>
-            <p class="chapter-tools"><span>Tools</span>Python, LLM agents, logistic regression, decision trees</p>
-            <p class="chapter-links"><a class="link" href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7313308396454060032" target="_blank" rel="noopener">See it on LinkedIn<svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a></p>
-            <figure class="quote">
-              <blockquote><p>Very bright, analytical, asks great questions.</p></blockquote>
-              <figcaption>Matthew Meehan, Founder and CEO, Kontempo, in a LinkedIn recommendation<sup><a class="fn" href="#note-2" data-note="2">2</a></sup></figcaption>
-            </figure>
-            <p class="sr-only">Visual: dots grouped into five columns, one per risk grade, with the declined grade in red.</p>
+            <h2 class="chapter-title">Running credit for a startup</h2>
+            <p class="chapter-plain">Kontempo is a startup that lends to small businesses. I ran its whole credit function: who gets a credit line, how big, and on what terms.</p>
+            <p class="chapter-impact"><span>Why it mattered</span>I built an AI workflow that reads messy company financials, which made the CEO's review of each company much faster.</p>
+            <details class="chapter-more">
+              <summary>The details<svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+              <div class="chapter-more-body">
+                <p>Kontempo is an early-stage B2B buy now, pay later fintech. I ran the KYC and KYB process, the policies and models, and the credit committee that assigned credit lines to small and mid-size businesses.</p>
+                <p>To parse unstructured SME financials, I built a multi-agent LLM workflow in which specialist agents and an agentic CRO reach consensus. My scorecard combined decision-tree cutoffs with logistic regression, and I built the profitability and unit economics forecasts with the CEO and Finance that shaped capital strategy.</p>
+                <p class="chapter-tools"><span>Tools</span>Python, LLM agents, logistic regression, decision trees</p>
+                <p class="chapter-links"><a class="link" href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7313308396454060032" target="_blank" rel="noopener">See it on LinkedIn<svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a></p>
+              </div>
+            </details>
+            <p class="sr-only">Picture: squares for small businesses in five columns, grades A to E. Grades A to D are approved; grade E, in red, is declined.</p>
           </div>
         </article>
 
-        <!-- Step 5: Tepper 2025 -->
+        <!-- Tepper 2025 -->
         <article class="step" id="ch-2025" data-layout="tepper"
-                 data-key="1 course"
-                 data-caption="Each square is one MBA course, in a column for each mini. Red is the last semester, still ahead; the wide block is the capstone, which runs through both minis.">
+                 data-key="1 square, 1 course"
+                 data-caption="36 courses, grouped by semester. Red is the last semester, still ahead.">
           <div class="step-body chapter">
-            <p class="chapter-meta"><span class="chapter-year">2025</span><span>Carnegie Mellon, Pittsburgh</span><span>MBA, Tepper School of Business</span></p>
+            <p class="chapter-meta"><span class="chapter-year">2025</span><span>Carnegie Mellon, Pittsburgh</span><span>MBA</span></p>
             <h2 class="chapter-title">Adding management to the models</h2>
-            <p>After five years of building credit models, I came to Tepper for the full-time MBA because it treats analytics and AI as part of management. I wanted to add corporate finance, strategy, and leading people to what I already knew about models.</p>
-            <p>I graduate in May 2027 with concentrations in AI in Business and Organizational Behavior, and a track in Business Analytics. Outside class I'm a teaching assistant for Finance I and Finance II and a tutor, president of the Adam Smith Society, and VP of the Jewish Business Association.</p>
-            <p>The lesson I'll take to NVIDIA comes from the organizational side. A better model only changes a decision when the people who own that decision understand it and trust it.</p>
-            <p class="chapter-tools"><span>Courses I lean on</span>Finance I and II, Optimization, Debt Markets, AI Methods for Social and Visual Data, People Analytics, and a Business Analytics capstone</p>
-            <p class="chapter-links"><a class="link" href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7461557250965286913" target="_blank" rel="noopener">See it on LinkedIn<svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a></p>
-            <p class="sr-only">Visual: one square per course, stacked in a column for each mini, with the final semester in red.</p>
+            <p class="chapter-plain">After five years building credit models, I came to Carnegie Mellon for an MBA to add corporate finance, strategy, and leading people.</p>
+            <p class="chapter-impact"><span>Why it mattered</span>I'm a teaching assistant for Finance I and II, president of the Adam Smith Society, and VP of the Jewish Business Association. I graduate in May 2027.</p>
+            <details class="chapter-more">
+              <summary>The details<svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+              <div class="chapter-more-body">
+                <p>I chose Tepper's full-time MBA because it treats analytics and AI as part of management. I graduate with concentrations in AI in Business and Organizational Behavior, and a track in Business Analytics. I'm also a tutor.</p>
+                <p>The lesson I'll take to NVIDIA comes from the organizational side. A better model only changes a decision when the people who own that decision understand it and trust it.</p>
+                <p class="chapter-tools"><span>Courses I lean on</span>Finance I and II, Optimization, Debt Markets, AI Methods for Social and Visual Data, People Analytics, and a Business Analytics capstone</p>
+                <p class="chapter-links"><a class="link" href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7461557250965286913" target="_blank" rel="noopener">See it on LinkedIn<svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a></p>
+              </div>
+            </details>
+            <p class="sr-only">Picture: one square per course, in a column for each half-semester, grouped under Fall 2025, Spring 2026, Fall 2026, and Spring 2027. The last semester is red.</p>
           </div>
         </article>
 
-        <!-- Step 6: NVIDIA 2026 -->
+        <!-- NVIDIA 2026 -->
         <article class="step" id="ch-2026" data-layout="nvidia"
-                 data-key="1 GPU"
-                 data-caption="Illustration. GPUs sold each quarter, shaded by enterprise vertical. The red quarters are the forecast, reconciled so the verticals add up to the total.">
+                 data-key="1 column, 1 quarter"
+                 data-caption="Revenue each quarter, split by customer industry. Drawn for this page, not NVIDIA data.">
           <div class="step-body chapter">
-            <p class="chapter-meta"><span class="chapter-year">2026</span><span>NVIDIA, Santa Clara</span><span>FP&amp;A MBA Intern, Data Center</span></p>
-            <h2 class="chapter-title">Forecasting the Data Center business</h2>
-            <p>I joined the Data Center FP&amp;A team and built a production model that projects quarterly GPU revenue and product mix by enterprise vertical. It uses hierarchical time-series reconciliation, so the vertical forecasts add up to a consistent total.</p>
-            <p>I also automated the pipeline that refreshes the long-range forecast. I return full-time in 2027.</p>
-            <p class="chapter-tools"><span>Tools</span>Python, hierarchical time-series reconciliation, AI engineering</p>
-            <p class="chapter-links"><a class="link" href="https://www.linkedin.com/feed/update/urn:li:share:7447123093057187840" target="_blank" rel="noopener">See it on LinkedIn<svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a></p>
-            <p class="sr-only">Visual: stacked columns of dots by quarter, with the forecast quarters in red.</p>
+            <p class="chapter-meta"><span class="chapter-year">2026</span><span>NVIDIA, Santa Clara</span><span>Finance Intern</span></p>
+            <h2 class="chapter-title">Forecasting NVIDIA's data center revenue</h2>
+            <p class="chapter-plain">NVIDIA makes the chips that power AI. As a finance intern, I built the model its Data Center finance team uses to forecast revenue each quarter, by customer industry.</p>
+            <p class="chapter-impact"><span>Why it mattered</span>It runs in production, and I automated the pipeline that refreshes the long-range forecast. I return full time in 2027.</p>
+            <details class="chapter-more">
+              <summary>The details<svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+              <div class="chapter-more-body">
+                <p>As the FP&amp;A MBA Intern on the Data Center team, I built a production model that projects quarterly GPU revenue and product mix by enterprise vertical. It uses hierarchical time-series reconciliation, so the vertical forecasts add up to a consistent total.</p>
+                <p class="chapter-tools"><span>Tools</span>Python, hierarchical time-series reconciliation, AI engineering</p>
+                <p class="chapter-links"><a class="link" href="https://www.linkedin.com/feed/update/urn:li:share:7447123093057187840" target="_blank" rel="noopener">See it on LinkedIn<svg class="icon" aria-hidden="true"><use href="#i-out"/></svg></a></p>
+              </div>
+            </details>
+            <p class="sr-only">Picture: columns of squares, one per quarter, growing over time and shaded by customer industry. The last four, in red, are the forecast.</p>
           </div>
         </article>
       </div>
     </section>
 
+    <!-- ============================================================
+         WHAT I BRING
+         ============================================================ -->
+    <section class="section edge" id="edge" aria-labelledby="edge-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="section-index">What I bring</p>
+          <h2 class="section-title" id="edge-title">Why it adds up</h2>
+        </header>
+        <ul class="edge-grid">
+          <li class="reveal">
+            <h3>I build from zero</h3>
+            <p>Nubank Mexico's first credit risk model, and Kontempo's whole credit process, policies, and models.</p>
+          </li>
+          <li class="reveal">
+            <h3>Leaders rely on my numbers</h3>
+            <p>My forecasts informed Nubank's quarterly earnings reports. NVIDIA's Data Center finance team uses the revenue model I built.</p>
+          </li>
+          <li class="reveal">
+            <h3>I speak both languages</h3>
+            <p>Python, SQL, and machine learning on one side; corporate finance, strategy, and an MBA on the other. I'm a teaching assistant for Finance I and II.</p>
+          </li>
+          <li class="reveal">
+            <h3>I build tools people use</h3>
+            <p>A visa sponsorship explorer for Tepper students on 1.28 million federal filings, and an app that rebalances my investments across brokers.</p>
+          </li>
+        </ul>
+        <figure class="edge-quote reveal">
+          <blockquote><p>"Very bright, analytical, asks great questions."</p></blockquote>
+          <figcaption>Matthew Meehan, Founder and CEO of Kontempo, in a LinkedIn recommendation<sup><a class="fn" href="#note-2" data-note="2">2</a></sup></figcaption>
+        </figure>
+      </div>
+    </section>
     <!-- ============================================================
          THE RECORD
          ============================================================ -->
@@ -474,7 +675,7 @@
     <section class="section exhibits" id="exhibits" aria-labelledby="exhibits-title">
       <div class="wrap">
         <header class="section-head reveal">
-          <p class="section-index">Exhibits</p>
+          <p class="section-index">Projects</p>
           <h2 class="section-title" id="exhibits-title">Built on my own time</h2>
           <p class="section-lede">Three of these run right here in your browser on illustrative data. The fourth runs on 1.28 million real federal filings.</p>
         </header>
@@ -831,7 +1032,7 @@
         <aside class="notes" id="notes" aria-labelledby="notes-title">
           <h3 class="block-title" id="notes-title">Notes to the figures</h3>
           <ol class="notes-list">
-            <li id="note-1">The ledger visuals illustrate how each model works. The shapes are drawn for this page and contain no company data.</li>
+            <li id="note-1">The pictures for each job illustrate how the work operated. The shapes are drawn for this page and contain no company data.</li>
             <li id="note-2">From Matthew Meehan's public recommendation on my LinkedIn profile.</li>
             <li id="note-3">Baseline and final figures match the framework's public example: 182,462 applicants, 45,615 bad and 136,847 good accounts.</li>
             <li id="note-4">Peña et al. (2024), "A Modified CTGAN-Plus-Features Based Method for Optimal Asset Allocation." The paper describes the method Fintual uses.</li>
@@ -843,8 +1044,8 @@
         </aside>
 
         <footer class="footer">
-          <span>&copy; 2026 Jaime Laniado Cohen</span>
-          <span>The ledger shows illustrations, not company data. Exhibits marked illustrative run on sample data.</span>
+          <span>&copy; 2027 Jaime Laniado Cohen</span>
+          <span>The job pictures are illustrations, not company data. Projects marked illustrative run on sample data.</span>
         </footer>
       </div>
     </section>
@@ -852,8 +1053,8 @@
 
   <div class="fn-pop" id="fn-pop" role="tooltip" hidden></div>
 
-  <script src="assets/js/site.js?v=20261223-4" defer></script>
-  <script src="assets/js/ledger.js?v=20261223" defer></script>
+  <script src="assets/js/site.js?v=20270101" defer></script>
+  <script src="assets/js/ledger.js?v=20270101" defer></script>
   <script src="assets/js/exhibits.js?v=20261223" defer></script>
 </body>
 </html>

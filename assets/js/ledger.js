@@ -7,7 +7,7 @@
  *   hero      a plain grid (unused since the hero left the ledger)
  *   nubank20  applicants ranked by score; below the cutoff dims, the A/B slice turns red
  *   klar22    dots sized by expected value; negative value shrinks, top tenth red
- *   cohorts   vintage triangle, one row per monthly cohort, red deepening with age
+ *   cohorts   one group of customers over 24 months: most defaults in the first 3 payments, then a flat tail
  *   kontempo  businesses in five risk grades; the declined grade is red
  *   tepper    one square per MBA course, a column per mini; the last semester is red
  *   nvidia    quarterly revenue stacked by vertical; forecast quarters red
@@ -205,25 +205,40 @@
       note({ kind: 'chip', x: R.x + COLS * 0.95 * cell, y: R.y + R.h + 14, at: 't', text: 'Most valuable tenth', accent: true });
       return 0;
     },
-    // vintage triangle: row = cohort, column = months on book
+    // one group of new customers followed for two years: each column is a month
+    // since they joined, its height how many of them have stopped paying so far.
+    // Most defaults land in the first three payments (red); after that the total
+    // barely grows (light), which is the shape a cohort model forecasts.
     cohorts() {
-      const cell = R.w / COLS, s = cell * 0.6;
-      const cr = seeded(2023);
-      const tilt = new Float32Array(ROWS);
-      for (let r = 0; r < ROWS; r++) tilt[r] = 0.75 + cr() * 0.5;
+      const M = 24, W = 2, GAP = 1, EARLY = 3, MAXR = 30;
+      const cols = M * (W + GAP) - GAP;
+      const cell = Math.min(R.w / cols, R.h / (MAXR + 8));
+      const ox = R.x + (R.w - cols * cell) / 2;
+      const base = R.y + R.h - cell * 0.5;
+      const s = cell * 0.62;
+      // share of the eventual defaulters who have stopped paying by month m
+      const F = (m) => 0.78 * (1 - Math.exp(-m / 1.1)) + 0.22 * Math.pow(m / M, 0.8);
+      const earlyRows = Math.round(MAXR * F(EARLY));
+      const qx = (m) => ox + (m - 1) * (W + GAP) * cell;
       let k = 0;
-      for (let r = 0; r < ROWS; r++) {
-        const len = Math.max(1, Math.round(COLS - r * 1.56));
-        for (let c = 0; c < len && k < N; c++, k++) {
-          const age = Math.min(1, Math.pow(c / 64, 1.25) * tilt[r]);
-          set(k, R.x + (c + 0.5) * cell, R.y + (r + 0.5) * cell, s, 0.3 + 0.7 * age, age);
+      for (let m = 1; m <= M; m++) {
+        const h = Math.max(1, Math.round(MAXR * F(m)));
+        for (let r = 0; r < h; r++) {
+          const early = m <= EARLY || r < earlyRows;
+          for (let c = 0; c < W && k < N; c++, k++) {
+            set(k, qx(m) + (c + 0.5) * cell, base - r * cell, s, early ? 1 : 0.9, early ? 1 : 0);
+          }
         }
       }
       for (; k < N; k++) hide(k);
-      // the empty corner of the staircase holds the legend
-      note({ kind: 'chips', x: R.x + R.w * 0.6, y: R.y + R.h * 0.56, at: 'tl', maxW: R.w * 0.4, items: [
-        { text: 'Each row: customers who joined in the same month' },
-        { text: 'Redder: more of them stopped paying', accent: true }
+      const under = base + cell * 0.5 + 10;
+      note({ kind: 'hline', x1: qx(1), x2: qx(EARLY) + W * cell, y: under, accent: true });
+      note({ kind: 'text', x: qx(1), y: under + 8, at: 'tl', text: 'First 3 payments', accent: true });
+      note({ kind: 'hline', x1: qx(EARLY + 1), x2: qx(M) + W * cell, y: under });
+      note({ kind: 'text', x: (qx(EARLY + 1) + qx(M) + W * cell) / 2, y: under + 8, at: 't', text: 'Months 4 to 24' });
+      note({ kind: 'chips', x: R.x, y: base - (MAXR + 2) * cell, at: 'bl', maxW: R.w * 0.62, items: [
+        { text: 'Red: stopped paying in the first 3 payments', accent: true },
+        { text: 'Light: stopped paying later' }
       ] });
       return 0;
     },

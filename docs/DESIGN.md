@@ -64,7 +64,7 @@ Every layout is an illustration of how a model works, drawn from seeded random n
 |---|---|---|
 | Nubank 2020 | 1 applicant | applicants ranked by score; below the cutoff dims, the A/B test slice turns accent |
 | Klar 2022 | 1 applicant | dots sized by expected value; the most valuable tenth turns accent |
-| Nubank 2023 | 1 cohort-month | a vintage triangle; accent deepens as losses mature |
+| Nubank 2023 | 1 month since joining | one group of customers over 24 months, each column how many have stopped paying so far; the first 3 payments hold most defaults (accent) and the later months add a thin tail |
 | Kontempo 2024 | 1 business | five risk grades from the scorecard; the declined grade turns accent |
 | Tepper 2025 | 1 course | one square per MBA course, a column per mini; the last semester turns accent, the capstone is one wide block under both of its minis |
 | NVIDIA 2026 | 1 GPU | sixteen quarters stacked by vertical; the forecast quarters turn accent |

@@ -1349,7 +1349,7 @@ sup { line-height: 0; vertical-align: 0.5em; font-size: 0.62em; }
   font-family: var(--serif);
   font-size: clamp(22px, 2.2vw, 28px);
   line-height: 1.2;
-  max-width: 30ch;
+  max-width: 38ch;
   text-wrap: pretty;
 }
 .sponsors-tabs {

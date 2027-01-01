@@ -251,7 +251,7 @@
       const top = base - (maxRows + 1) * cell;
       const gx = (g) => ox + g * (W + GAP) * cell;
       note({ kind: 'hline', x1: gx(0), x2: gx(3) + W * cell, y: top });
-      note({ kind: 'text', x: (gx(0) + gx(3) + W * cell) / 2, y: top - 8, at: 'b', text: 'Approved, with a credit line sized to the grade' });
+      note({ kind: 'text', x: (gx(0) + gx(3) + W * cell) / 2, y: top - 8, at: 'b', text: 'Approved' });
       note({ kind: 'hline', x1: gx(4), x2: gx(4) + W * cell, y: top, accent: true });
       note({ kind: 'text', x: gx(4) + (W / 2) * cell, y: top - 8, at: 'b', text: 'Declined', accent: true });
       return 0;
@@ -385,7 +385,7 @@
     notesTimer = setTimeout(() => {
       buildNotes();
       notesEl.classList.remove('is-swapping');
-    }, 260);
+    }, 900); // the labels land as the dots settle
   }
 
   function set(i, x, y, s, a, c) {

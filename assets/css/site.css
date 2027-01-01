@@ -739,7 +739,7 @@ sup { line-height: 0; vertical-align: 0.5em; font-size: 0.62em; }
 /* ==========================================================================
    The path: a time bar and one card per stop
    ========================================================================== */
-.path { padding-top: clamp(56px, 7vw, 96px); }
+.section.path { padding-top: clamp(24px, 3vw, 48px); padding-bottom: 0; }
 .phases { margin-top: 56px; }
 .phase-bar {
   position: relative;
@@ -801,6 +801,7 @@ sup { line-height: 0; vertical-align: 0.5em; font-size: 0.62em; }
 
 /* intro to the job pictures */
 .work-intro { padding: clamp(96px, 12vw, 160px) 0 0; }
+/* on desktop the first chapter starts right under its intro */
 
 /* ==========================================================================
    What I bring

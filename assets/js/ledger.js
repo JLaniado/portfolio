@@ -398,7 +398,7 @@
     field.from = field.a;
     notes = [];
     field.to = layouts[name]();
-    renderNotes(opts.instant || reduceMotion.matches || opts.entrance);
+    renderNotes(opts.instant || reduceMotion.matches);
 
     const instant = opts.instant || reduceMotion.matches;
     if (instant) {

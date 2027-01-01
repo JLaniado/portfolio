@@ -22,6 +22,20 @@ The site should read like a well-made annual report written by one person: quiet
 Plain words on the page: "career", "path", and "each job in one picture". The word "ledger" is for this file and the code only.
 - **Signature:** squares. The brand mark, the favicon, the section markers, the dots, and the footnote style all come from the same 2px-radius square.
 
+## Shape and detail
+
+The page should look set by a designer, not assembled from a kit. These rules came out of a pass that removed the usual giveaways.
+
+- **Corners stay near square.** Radii are 2px (photos, logos, labels), 4px (buttons, fields, switches), and 6px (panels). No pill shapes and no 16px cards. Photographs are prints, so they get 2px.
+- **Rules, not cards.** Lists of things (the path stops, What I bring) sit in columns under a hairline, with no boxes, fills, or icon bullets. Panels are kept only for the working exhibits and the form.
+- **Sections open on a rule.** Each section label sits under a full-width hairline. No colored marker before it.
+- **One accent per view, for data.** The red marks the thing a picture or chart is about, and the next step on the path. Labels, years, exhibit numbers, toggles, and note numbers stay in the text colors. The footnote markers in running text are the one standing exception, the red pen.
+- **No callout bars.** "Why it mattered" is a small label over plain text, not a block with a colored left border.
+- **Labels on the pictures are set type,** knocked out of the dots with the page color, not bordered chips.
+- **No fake chrome.** No window dots on app demos, no glows, no drop shadows.
+- **One portrait.** The headshot appears once, in the hero. Its ink version is cropped to drop the dark edge (`jaime-portrait-ink-v2`).
+- **Vertical rhythm.** Sections are 72 to 112px apart, exhibits and blocks inside a section 120px. Grid gaps are 32px across and 48px down.
+
 ## Color
 
 One dark theme, ink, for the whole page. The page used to cross-fade into a light paper theme for the record and the exhibits, and readers found the jump from black to near-white dazzling, so it never switches now. Depth comes from lightness: panels sit one step lighter than the page, controls one step lighter again.

@@ -828,7 +828,7 @@ sup { line-height: 0; vertical-align: 0.5em; font-size: 0.62em; }
 /* ==========================================================================
    Sections
    ========================================================================== */
-.section { padding: clamp(80px, 9vw, 128px) 0; position: relative; }
+.section { padding: clamp(72px, 8vw, 112px) 0; position: relative; }
 
 .section-head > :not(.section-index) { max-width: 880px; }
 .section-index {
@@ -1528,7 +1528,7 @@ sup { line-height: 0; vertical-align: 0.5em; font-size: 0.62em; }
   font-size: clamp(48px, 7vw, 112px);
   line-height: 0.98;
   letter-spacing: -0.015em;
-  max-width: 12em;
+  max-width: 10em;
   text-wrap: balance;
 }
 .contact-actions {

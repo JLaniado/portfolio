@@ -1775,6 +1775,7 @@ sup { line-height: 0; vertical-align: 0.5em; font-size: 0.62em; }
   .stops, .edge-grid { gap: 32px; }
   .glance-grid li, .glance-grid li + li { padding: 20px 0; border-left: 0; border-top: 1px solid var(--line); margin-top: 0; display: grid; grid-template-columns: 132px minmax(0, 1fr); gap: 16px; align-items: baseline; }
   .glance-grid li:first-child { border-top: 0; }
+  .glance-grid li:nth-child(n) { margin-top: 0; padding-left: 0; }
   .glance-fig { font-size: 34px; }
   .glance-cap { font-size: 15px; }
   /* the stop cards carry the timeline on phones; the bar is too narrow to label */
